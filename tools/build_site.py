@@ -33,6 +33,8 @@ CHAPTERS = [
      "Case: the infection-control committee of a public maternity unit reviews a register of 5,000 deliveries.", "chapters/ch11/ch11_probability_en.ipynb"),
     ("ch11_pt", "pt", "Capítulo 11", "Probabilidade: a linguagem da incerteza",
      "Caso: o comitê de controle de infecção de uma maternidade pública revisa um registro de 5.000 partos.", "chapters/ch11/ch11_probabilidade_pt.ipynb"),
+    ("ch12_pt", "pt", "Capítulo 12", "Variáveis aleatórias e distribuições",
+     "Caso: a diretora da central de emergências de uma cidade estuda 90 dias de ligações: contagens por hora, ambulâncias e esperas.", "chapters/ch12/ch12_variaveis_aleatorias_pt.ipynb"),
     ("ch13_pt", "pt", "Capítulo 13", "Amostragem e estimação",
      "Caso: uma secretaria de saúde sorteia escolares para um levantamento de saúde bucal, a partir de uma lista de 14.299 crianças em 48 escolas.", "chapters/ch13/ch13_amostragem_estimacao_pt.ipynb"),
 ]

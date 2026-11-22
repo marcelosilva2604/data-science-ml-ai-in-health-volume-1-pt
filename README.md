@@ -23,6 +23,7 @@ Todos os dados são **sintéticos**; nenhum paciente real aparece. Cada capítul
 | 9. Avaliação de testes diagnósticos e rastreamento | Rede de doze hospitais: um teste rápido de ferida para infecção de sítio cirúrgico, 1.200 visitas de seguimento | `chapters/ch09/ch09_testes_diagnosticos_pt.ipynb` | `docs/ch09_pt.html` |
 | 10. Delineamentos experimentais e quase-experimentais em saúde | Serviço de hipertensão com dez ambulatórios: pílula única ou comprimidos separados | `chapters/ch10/ch10_delineamentos_experimentais_pt.ipynb` | `docs/ch10_pt.html` |
 | 11. Probabilidade: a linguagem da incerteza | Comitê de controle de infecção de uma maternidade pública, 5.000 partos | `chapters/ch11/ch11_probabilidade_pt.ipynb` | `docs/ch11_pt.html` |
+| 12. Variáveis aleatórias e distribuições | Central de emergências de uma cidade: 90 dias de ligações, contagens por hora, ambulâncias e esperas | `chapters/ch12/ch12_variaveis_aleatorias_pt.ipynb` | `docs/ch12_pt.html` |
 | 13. Amostragem e estimação | Secretaria de saúde faz levantamento de saúde bucal de escolares: lista de 14.299 crianças em 48 escolas | `chapters/ch13/ch13_amostragem_estimacao_pt.ipynb` | `docs/ch13_pt.html` |
 | 14. Teste de hipóteses: lógica e os testes padrão | Comitê de qualidade de um departamento de cirurgia com dois hospitais: 800 pacientes operados, metas de permanência e reinternação | `chapters/ch14/ch14_testes_hipoteses_pt.ipynb` | `docs/ch14_pt.html` |
 
