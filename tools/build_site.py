@@ -67,6 +67,8 @@ def build(ch, lang, label, title, blurb, rel):
     body = body.replace("<body", "<body", 1)
     i = body.find(">", body.find("<body")) + 1
     body = body[:i] + bar(f"{label}. {title}", lang) + body[i:]
+    ("ch14_pt", "pt", "Capítulo 14", "Teste de hipóteses: lógica e os testes padrão",
+     "Caso: o comitê de qualidade de um departamento de cirurgia com dois hospitais testa suas metas em um registro de 800 pacientes operados.", "chapters/ch14/ch14_testes_hipoteses_pt.ipynb"),
     (DOCS / f"{ch}.html").write_text(body, encoding="utf-8")
     print("built", ch)
 
