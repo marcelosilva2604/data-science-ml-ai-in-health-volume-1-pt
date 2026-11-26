@@ -71,6 +71,8 @@ def build(ch, lang, label, title, blurb, rel):
     body = body[:i] + bar(f"{label}. {title}", lang) + body[i:]
     ("ch14_pt", "pt", "Capítulo 14", "Teste de hipóteses: lógica e os testes padrão",
      "Caso: o comitê de qualidade de um departamento de cirurgia com dois hospitais testa suas metas em um registro de 800 pacientes operados.", "chapters/ch14/ch14_testes_hipoteses_pt.ipynb"),
+    ("ch15_pt", "pt", "Capítulo 15", "O significado de um valor de p: intervalos, não inferioridade e análises interinas",
+     "Caso: a comissão de uso racional de antimicrobianos de uma rede hospitalar lê um ensaio randomizado de 7 contra 14 dias de antibiótico em 1.200 pacientes.", "chapters/ch15/ch15_significado_valor_p_pt.ipynb"),
     (DOCS / f"{ch}.html").write_text(body, encoding="utf-8")
     print("built", ch)
 

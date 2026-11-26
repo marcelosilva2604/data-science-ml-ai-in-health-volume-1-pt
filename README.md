@@ -26,6 +26,7 @@ Todos os dados são **sintéticos**; nenhum paciente real aparece. Cada capítul
 | 12. Variáveis aleatórias e distribuições | Central de emergências de uma cidade: 90 dias de ligações, contagens por hora, ambulâncias e esperas | `chapters/ch12/ch12_variaveis_aleatorias_pt.ipynb` | `docs/ch12_pt.html` |
 | 13. Amostragem e estimação | Secretaria de saúde faz levantamento de saúde bucal de escolares: lista de 14.299 crianças em 48 escolas | `chapters/ch13/ch13_amostragem_estimacao_pt.ipynb` | `docs/ch13_pt.html` |
 | 14. Teste de hipóteses: lógica e os testes padrão | Comitê de qualidade de um departamento de cirurgia com dois hospitais: 800 pacientes operados, metas de permanência e reinternação | `chapters/ch14/ch14_testes_hipoteses_pt.ipynb` | `docs/ch14_pt.html` |
+| 15. O significado de um valor de p: intervalos, não inferioridade e análises interinas | Comissão de uso racional de antimicrobianos de uma rede hospitalar: ensaio randomizado de 7 contra 14 dias de antibiótico em 1.200 pacientes | `chapters/ch15/ch15_significado_valor_p_pt.ipynb` | `docs/ch15_pt.html` |
 
 ## Estrutura
 
