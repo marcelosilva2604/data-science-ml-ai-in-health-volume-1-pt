@@ -37,6 +37,12 @@ CHAPTERS = [
      "Caso: a diretora da central de emergências de uma cidade estuda 90 dias de ligações: contagens por hora, ambulâncias e esperas.", "chapters/ch12/ch12_variaveis_aleatorias_pt.ipynb"),
     ("ch13_pt", "pt", "Capítulo 13", "Amostragem e estimação",
      "Caso: uma secretaria de saúde sorteia escolares para um levantamento de saúde bucal, a partir de uma lista de 14.299 crianças em 48 escolas.", "chapters/ch13/ch13_amostragem_estimacao_pt.ipynb"),
+    ("ch14_pt", "pt", "Capítulo 14", "Teste de hipóteses: lógica e os testes padrão",
+     "Caso: o comitê de qualidade de um departamento de cirurgia com dois hospitais testa suas metas em um registro de 800 pacientes operados.", "chapters/ch14/ch14_testes_hipoteses_pt.ipynb"),
+    ("ch15_pt", "pt", "Capítulo 15", "O significado de um valor de p: intervalos, não inferioridade e análises interinas",
+     "Caso: a comissão de uso racional de antimicrobianos de uma rede hospitalar lê um ensaio randomizado de 7 contra 14 dias de antibiótico em 1.200 pacientes.", "chapters/ch15/ch15_significado_valor_p_pt.ipynb"),
+    ("ch16_pt", "pt", "Capítulo 16", "Comparando vários grupos: análise de variância",
+     "Caso: um serviço de fisioterapia compara três programas de exercício para osteoartrite do joelho em 180 adultos.", "chapters/ch16/ch16_anova_pt.ipynb"),
 ]
 PARTS = {"en": ("Part A. The case", "Part B. Exercise solutions", "#Part-A.-The-case", "#Part-B.-Exercise-solutions"),
          "pt": ("Parte A. O caso", "Parte B. Soluções dos exercícios", "#Parte-A.-O-caso", "#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios")}
@@ -69,10 +75,6 @@ def build(ch, lang, label, title, blurb, rel):
     body = body.replace("<body", "<body", 1)
     i = body.find(">", body.find("<body")) + 1
     body = body[:i] + bar(f"{label}. {title}", lang) + body[i:]
-    ("ch14_pt", "pt", "Capítulo 14", "Teste de hipóteses: lógica e os testes padrão",
-     "Caso: o comitê de qualidade de um departamento de cirurgia com dois hospitais testa suas metas em um registro de 800 pacientes operados.", "chapters/ch14/ch14_testes_hipoteses_pt.ipynb"),
-    ("ch15_pt", "pt", "Capítulo 15", "O significado de um valor de p: intervalos, não inferioridade e análises interinas",
-     "Caso: a comissão de uso racional de antimicrobianos de uma rede hospitalar lê um ensaio randomizado de 7 contra 14 dias de antibiótico em 1.200 pacientes.", "chapters/ch15/ch15_significado_valor_p_pt.ipynb"),
     (DOCS / f"{ch}.html").write_text(body, encoding="utf-8")
     print("built", ch)
 
