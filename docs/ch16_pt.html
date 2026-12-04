@@ -7803,7 +7803,7 @@ a.anchor-link {
 </style></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><div class="vol-bar"><a href="index.html"><b>Volume 1</b></a><span>Capítulo 16. Comparando vários grupos: análise de variância</span><span class="grow"></span><a href="#Parte-A.-O-caso">Parte A. O caso</a><a href="#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios">Parte B. Soluções dos exercícios</a></div>
 <main>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a8aaafff">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3ba8bf05">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7819,7 +7819,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a87d496b">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=36e95d71">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7829,7 +7829,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=aaf68c59">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=14ca1a98">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7840,8 +7840,8 @@ a.anchor-link {
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Ler o arquivo do joelho: cada linha é um paciente</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">sqrt</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">scipy</span><span class="w"> </span><span class="kn">import</span> <span class="n">stats</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">sqrt</span><span class="p">,</span> <span class="n">ceil</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">scipy</span><span class="w"> </span><span class="kn">import</span> <span class="n">stats</span><span class="p">,</span> <span class="n">integrate</span><span class="p">,</span> <span class="n">optimize</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">statsmodels.api</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">sm</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">statsmodels.formula.api</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">smf</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">statsmodels.stats.multicomp</span><span class="w"> </span><span class="kn">import</span> <span class="n">pairwise_tukeyhsd</span>
@@ -7959,7 +7959,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d2d987cd">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1537a385">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7969,7 +7969,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=697ebf4f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8011f3bb">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8025,7 +8025,7 @@ Testes independentes: 3 pares 0.143 ; 10 grupos (45 pares) 0.901
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=335d5167">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f908c1d5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8035,7 +8035,7 @@ Testes independentes: 3 pares 0.143 ; 10 grupos (45 pares) 0.901
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=97984190">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f3fe126b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8080,7 +8080,7 @@ Parcela entre: 0.08
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3d6b2b82">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b39d087b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8090,7 +8090,7 @@ Parcela entre: 0.08
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=27399c47">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=0be4c651">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8131,7 +8131,7 @@ Dois grupos: t ao quadrado = 1.0126 ; F = 1.0126 ; mesmo p: 0.338 0.338
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=48972a1a">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=623f359f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8141,7 +8141,7 @@ Dois grupos: t ao quadrado = 1.0126 ; F = 1.0126 ; mesmo p: 0.338 0.338
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=713aa52f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c7ff2d08">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8186,7 +8186,7 @@ QM dentro: 204.63 ; desvio padrão agrupado: 14.31 ; F crítico (2, 177): 3.047 
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=50db06c2">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7724fa43">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8196,7 +8196,7 @@ QM dentro: 204.63 ; desvio padrão agrupado: 14.31 ; F crítico (2, 177): 3.047 
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b8f2f1e9">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d9859fe2">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8267,7 +8267,7 @@ F de Welch = 9.019 ; graus de liberdade 2.0 104.9 ; p = 0.00024
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=930ac3ce">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3f299d52">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8277,7 +8277,7 @@ F de Welch = 9.019 ; graus de liberdade 2.0 104.9 ; p = 0.00024
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2d9affe0">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=680c89eb">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8317,9 +8317,27 @@ F de Welch = 9.019 ; graus de liberdade 2.0 104.9 ; p = 0.00024
 <span class="n">threshold</span> <span class="o">=</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">stats</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">ppf</span><span class="p">(</span><span class="mf">0.95</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">177</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Scheffé: t ao quadrado ="</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">t_contrast</span> <span class="o">**</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"; limiar:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">threshold</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"; IC simultâneo de 95%"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">contrast</span> <span class="o">-</span> <span class="n">sqrt</span><span class="p">(</span><span class="n">threshold</span><span class="p">)</span> <span class="o">*</span> <span class="n">se_contrast</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"to"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">contrast</span> <span class="o">+</span> <span class="n">sqrt</span><span class="p">(</span><span class="n">threshold</span><span class="p">)</span> <span class="o">*</span> <span class="n">se_contrast</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
 
-<span class="c1"># 5. O teste de Dunnett contra o programa domiciliar</span>
+<span class="c1"># 5. O teste de Dunnett contra o programa domiciliar: valores de p do scipy, intervalo pelo valor crítico exato</span>
 <span class="n">dunnett</span> <span class="o">=</span> <span class="n">stats</span><span class="o">.</span><span class="n">dunnett</span><span class="p">(</span><span class="n">groups</span><span class="p">[</span><span class="s2">"land"</span><span class="p">],</span> <span class="n">groups</span><span class="p">[</span><span class="s2">"water"</span><span class="p">],</span> <span class="n">control</span><span class="o">=</span><span class="n">groups</span><span class="p">[</span><span class="s2">"home"</span><span class="p">])</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Valores de p de Dunnett (solo, água):"</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">dunnett</span><span class="o">.</span><span class="n">pvalue</span><span class="p">,</span> <span class="mi">5</span><span class="p">),</span> <span class="s2">"; intervalos:"</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">dunnett</span><span class="o">.</span><span class="n">confidence_interval</span><span class="p">()</span><span class="o">.</span><span class="n">low</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">dunnett</span><span class="o">.</span><span class="n">confidence_interval</span><span class="p">()</span><span class="o">.</span><span class="n">high</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Valores de p de Dunnett (solo, água):"</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">dunnett</span><span class="o">.</span><span class="n">pvalue</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+<span class="n">lam</span> <span class="o">=</span> <span class="p">[</span><span class="n">sqrt</span><span class="p">(</span><span class="mi">70</span> <span class="o">/</span> <span class="p">(</span><span class="mi">70</span> <span class="o">+</span> <span class="mi">48</span><span class="p">)),</span> <span class="n">sqrt</span><span class="p">(</span><span class="mi">62</span> <span class="o">/</span> <span class="p">(</span><span class="mi">62</span> <span class="o">+</span> <span class="mi">48</span><span class="p">))]</span>
+<span class="n">nodes</span><span class="p">,</span> <span class="n">wts</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">polynomial</span><span class="o">.</span><span class="n">hermite_e</span><span class="o">.</span><span class="n">hermegauss</span><span class="p">(</span><span class="mi">80</span><span class="p">)</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">coverage</span><span class="p">(</span><span class="n">c</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">inner</span><span class="p">(</span><span class="n">s</span><span class="p">):</span>
+        <span class="n">prob</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">ones_like</span><span class="p">(</span><span class="n">nodes</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">l</span> <span class="ow">in</span> <span class="n">lam</span><span class="p">:</span>
+            <span class="n">r</span> <span class="o">=</span> <span class="n">sqrt</span><span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">l</span> <span class="o">*</span> <span class="n">l</span><span class="p">)</span>
+            <span class="n">prob</span> <span class="o">=</span> <span class="n">prob</span> <span class="o">*</span> <span class="p">(</span><span class="n">stats</span><span class="o">.</span><span class="n">norm</span><span class="o">.</span><span class="n">cdf</span><span class="p">((</span><span class="n">c</span> <span class="o">*</span> <span class="n">s</span> <span class="o">-</span> <span class="n">l</span> <span class="o">*</span> <span class="n">nodes</span><span class="p">)</span> <span class="o">/</span> <span class="n">r</span><span class="p">)</span> <span class="o">-</span> <span class="n">stats</span><span class="o">.</span><span class="n">norm</span><span class="o">.</span><span class="n">cdf</span><span class="p">((</span><span class="o">-</span><span class="n">c</span> <span class="o">*</span> <span class="n">s</span> <span class="o">-</span> <span class="n">l</span> <span class="o">*</span> <span class="n">nodes</span><span class="p">)</span> <span class="o">/</span> <span class="n">r</span><span class="p">))</span>
+        <span class="k">return</span> <span class="p">(</span><span class="n">wts</span> <span class="o">*</span> <span class="n">prob</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="n">sqrt</span><span class="p">(</span><span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">pi</span><span class="p">)</span> <span class="o">*</span> <span class="n">stats</span><span class="o">.</span><span class="n">chi</span><span class="o">.</span><span class="n">pdf</span><span class="p">(</span><span class="n">s</span> <span class="o">*</span> <span class="n">sqrt</span><span class="p">(</span><span class="mi">177</span><span class="p">),</span> <span class="mi">177</span><span class="p">)</span> <span class="o">*</span> <span class="n">sqrt</span><span class="p">(</span><span class="mi">177</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">integrate</span><span class="o">.</span><span class="n">quad</span><span class="p">(</span><span class="n">inner</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mf">1.6</span><span class="p">,</span> <span class="n">epsabs</span><span class="o">=</span><span class="mf">1e-10</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+<span class="n">c_dunnett</span> <span class="o">=</span> <span class="n">optimize</span><span class="o">.</span><span class="n">brentq</span><span class="p">(</span><span class="k">lambda</span> <span class="n">c</span><span class="p">:</span> <span class="n">coverage</span><span class="p">(</span><span class="n">c</span><span class="p">)</span> <span class="o">-</span> <span class="mf">0.95</span><span class="p">,</span> <span class="mf">1.5</span><span class="p">,</span> <span class="mf">3.5</span><span class="p">,</span> <span class="n">xtol</span><span class="o">=</span><span class="mf">1e-8</span><span class="p">)</span>
+<span class="n">diff_wh</span> <span class="o">=</span> <span class="n">groups</span><span class="p">[</span><span class="s2">"water"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">-</span> <span class="n">groups</span><span class="p">[</span><span class="s2">"home"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="n">se_wh</span> <span class="o">=</span> <span class="n">sqrt</span><span class="p">(</span><span class="n">ms_within</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="mi">62</span> <span class="o">+</span> <span class="mi">1</span> <span class="o">/</span> <span class="mi">48</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Valor crítico de Dunnett:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">c_dunnett</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="s2">"; água menos domicílio: IC de 95%"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">diff_wh</span> <span class="o">-</span> <span class="n">c_dunnett</span> <span class="o">*</span> <span class="n">se_wh</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"to"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">diff_wh</span> <span class="o">+</span> <span class="n">c_dunnett</span> <span class="o">*</span> <span class="n">se_wh</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
+
+<span class="c1"># 6. Intervalos de Games-Howell (sem variância agrupada): água - solo, água - domicílio, solo - domicílio</span>
+<span class="n">gh</span> <span class="o">=</span> <span class="n">stats</span><span class="o">.</span><span class="n">tukey_hsd</span><span class="p">(</span><span class="n">groups</span><span class="p">[</span><span class="s2">"water"</span><span class="p">],</span> <span class="n">groups</span><span class="p">[</span><span class="s2">"land"</span><span class="p">],</span> <span class="n">groups</span><span class="p">[</span><span class="s2">"home"</span><span class="p">],</span> <span class="n">equal_var</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Limites inferiores de Games-Howell:"</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">gh</span><span class="o">.</span><span class="n">confidence_interval</span><span class="p">()</span><span class="o">.</span><span class="n">low</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">triu_indices</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">1</span><span class="p">)],</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"; limites superiores:"</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">gh</span><span class="o">.</span><span class="n">confidence_interval</span><span class="p">()</span><span class="o">.</span><span class="n">high</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">triu_indices</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">1</span><span class="p">)],</span> <span class="mi">2</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -8346,14 +8364,22 @@ water minus land : p bruto = 0.00331 ; Bonferroni 0.00994 ; Holm 0.00663
 water minus home : p bruto = 1e-05 ; Bonferroni 4e-05 ; Holm 4e-05
 land minus home : p bruto = 0.07037 ; Bonferroni 0.21111 ; Holm 0.07037
 Scheffé: t ao quadrado = 12.69 ; limiar: 6.09 ; IC simultâneo de 95% -14.55 to -2.64
-Valores de p de Dunnett (solo, água): [1.2213e-01 3.0000e-05] ; intervalos: [-10.83 -18.41] [ 1.07 -6.21]
+Valores de p de Dunnett (solo, água): [1.2212e-01 2.0000e-05]
+Valor crítico de Dunnett: 2.2195 ; água menos domicílio: IC de 95% -18.41 to -6.2
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Limites inferiores de Games-Howell: [-13.1  -19.49 -11.47] ; limites superiores: [-1.76 -5.12  1.7 ]
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e3699539">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c05d1b92">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8363,7 +8389,7 @@ Valores de p de Dunnett (solo, água): [1.2213e-01 3.0000e-05] ; intervalos: [-1
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ac78fa69">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=62622169">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8395,7 +8421,7 @@ Valores de p de Dunnett (solo, água): [1.2213e-01 3.0000e-05] ; intervalos: [-1
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e1696754">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=625d76d1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8405,7 +8431,7 @@ Valores de p de Dunnett (solo, água): [1.2213e-01 3.0000e-05] ; intervalos: [-1
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a1f0ba7f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=48c577e2">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8464,7 +8490,7 @@ under65 : n = 99 ; F = 4.72 ; p = 0.01112
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ebace847">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3838b6ce">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8474,7 +8500,7 @@ under65 : n = 99 ; F = 4.72 ; p = 0.01112
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b2af13ac">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c95f3c8b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8525,7 +8551,17 @@ under65 : n = 99 ; F = 4.72 ; p = 0.01112
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Tempo por programa: F ="</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">f_tg</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"; graus de liberdade"</span><span class="p">,</span> <span class="n">df_tg</span><span class="p">,</span> <span class="n">df_err</span><span class="p">,</span> <span class="s2">"; p ="</span><span class="p">,</span> <span class="n">stats</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">sf</span><span class="p">(</span><span class="n">f_tg</span><span class="p">,</span> <span class="n">df_tg</span><span class="p">,</span> <span class="n">df_err</span><span class="p">))</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"program"</span><span class="p">)[</span><span class="n">weeks</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
 
-<span class="c1"># 5. Uma medida-resumo: variação da semana 0 à semana 12</span>
+<span class="c1"># 5. Delineamento misto: epsilon a partir da covariância após remover o perfil médio de cada programa</span>
+<span class="n">Rmat</span> <span class="o">=</span> <span class="n">Y</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">program</span> <span class="ow">in</span> <span class="n">programs</span><span class="p">:</span>
+    <span class="n">mask</span> <span class="o">=</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"program"</span><span class="p">]</span> <span class="o">==</span> <span class="n">program</span><span class="p">)</span><span class="o">.</span><span class="n">values</span>
+    <span class="n">Rmat</span><span class="p">[</span><span class="n">mask</span><span class="p">]</span> <span class="o">=</span> <span class="n">Y</span><span class="p">[</span><span class="n">mask</span><span class="p">]</span> <span class="o">-</span> <span class="n">Y</span><span class="p">[</span><span class="n">mask</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+<span class="n">Sy_mixed</span> <span class="o">=</span> <span class="n">H</span> <span class="o">@</span> <span class="p">(</span><span class="n">Rmat</span><span class="o">.</span><span class="n">T</span> <span class="o">@</span> <span class="n">Rmat</span> <span class="o">/</span> <span class="p">(</span><span class="n">N</span> <span class="o">-</span> <span class="mi">3</span><span class="p">))</span> <span class="o">@</span> <span class="n">H</span><span class="o">.</span><span class="n">T</span>
+<span class="n">eps_mixed</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">trace</span><span class="p">(</span><span class="n">Sy_mixed</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span> <span class="o">/</span> <span class="p">((</span><span class="n">k</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">trace</span><span class="p">(</span><span class="n">Sy_mixed</span> <span class="o">@</span> <span class="n">Sy_mixed</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Epsilon misto:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">eps_mixed</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; graus de liberdade corrigidos"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">df_tg</span> <span class="o">*</span> <span class="n">eps_mixed</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">df_err</span> <span class="o">*</span> <span class="n">eps_mixed</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"; p ="</span><span class="p">,</span> <span class="n">stats</span><span class="o">.</span><span class="n">f</span><span class="o">.</span><span class="n">sf</span><span class="p">(</span><span class="n">f_tg</span><span class="p">,</span> <span class="n">df_tg</span> <span class="o">*</span> <span class="n">eps_mixed</span><span class="p">,</span> <span class="n">df_err</span> <span class="o">*</span> <span class="n">eps_mixed</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Correlações entre semanas:"</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">corrcoef</span><span class="p">(</span><span class="n">Y</span><span class="o">.</span><span class="n">T</span><span class="p">)[</span><span class="n">np</span><span class="o">.</span><span class="n">triu_indices</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="mi">1</span><span class="p">)],</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+
+<span class="c1"># 6. Uma medida-resumo: variação da semana 0 à semana 12</span>
 <span class="n">change</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"pain_w0"</span><span class="p">]</span> <span class="o">-</span> <span class="n">df</span><span class="p">[</span><span class="s2">"pain_w12"</span><span class="p">]</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Variação média:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">change</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"; t pareado ="</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">stats</span><span class="o">.</span><span class="n">ttest_rel</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"pain_w0"</span><span class="p">],</span> <span class="n">df</span><span class="p">[</span><span class="s2">"pain_w12"</span><span class="p">])</span><span class="o">.</span><span class="n">statistic</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
 </pre></div>
@@ -8551,6 +8587,8 @@ program
 home        61.1     55.6     54.1      54.4
 land        59.8     54.9     51.3      49.6
 water       63.1     55.3     47.0      42.1
+Epsilon misto: 0.917 ; graus de liberdade corrigidos 5.5 487.0 ; p = 4.153362335863564e-13
+Correlações entre semanas: [0.75, 0.68, 0.61, 0.67, 0.64, 0.69]
 Variação média: 12.99 ; t pareado = 14.66
 </pre>
 </div>
@@ -8558,7 +8596,7 @@ Variação média: 12.99 ; t pareado = 14.66
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6fbd9cf7">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=bb9a6477">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8568,7 +8606,7 @@ Variação média: 12.99 ; t pareado = 14.66
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=59d19fad">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1e56decc">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8584,7 +8622,8 @@ Variação média: 12.99 ; t pareado = 14.66
 <span class="c1"># 2. Tamanho total da amostra para 80% de poder para efeitos pequeno, médio e grande</span>
 <span class="n">analysis</span> <span class="o">=</span> <span class="n">FTestAnovaPower</span><span class="p">()</span>
 <span class="k">for</span> <span class="n">f_effect</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">0.10</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mf">0.40</span><span class="p">):</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"f ="</span><span class="p">,</span> <span class="n">f_effect</span><span class="p">,</span> <span class="s2">": total de pacientes"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">analysis</span><span class="o">.</span><span class="n">solve_power</span><span class="p">(</span><span class="n">effect_size</span><span class="o">=</span><span class="n">f_effect</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.05</span><span class="p">,</span> <span class="n">power</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span> <span class="n">k_groups</span><span class="o">=</span><span class="mi">3</span><span class="p">)))</span>
+    <span class="n">total</span> <span class="o">=</span> <span class="n">ceil</span><span class="p">(</span><span class="n">analysis</span><span class="o">.</span><span class="n">solve_power</span><span class="p">(</span><span class="n">effect_size</span><span class="o">=</span><span class="n">f_effect</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.05</span><span class="p">,</span> <span class="n">power</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span> <span class="n">k_groups</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"f ="</span><span class="p">,</span> <span class="n">f_effect</span><span class="p">,</span> <span class="s2">": total de pacientes"</span><span class="p">,</span> <span class="n">total</span><span class="p">,</span> <span class="s2">"; grupos iguais:"</span><span class="p">,</span> <span class="mi">3</span> <span class="o">*</span> <span class="n">ceil</span><span class="p">(</span><span class="n">total</span> <span class="o">/</span> <span class="mi">3</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -8598,16 +8637,16 @@ Variação média: 12.99 ; t pareado = 14.66
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>Não centralidade: 11.25 ; poder: 0.855
-f = 0.1 : total de pacientes 966
-f = 0.25 : total de pacientes 157
-f = 0.4 : total de pacientes 63
+f = 0.1 : total de pacientes 967 ; grupos iguais: 969
+f = 0.25 : total de pacientes 158 ; grupos iguais: 159
+f = 0.4 : total de pacientes 64 ; grupos iguais: 66
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0e3f27f0">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=234f78fd">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8618,7 +8657,7 @@ f = 0.4 : total de pacientes 63
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a65b0d44">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=08042c13">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8628,7 +8667,7 @@ f = 0.4 : total de pacientes 63
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e798148f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=369f0bae">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8666,7 +8705,7 @@ f = 0.4 : total de pacientes 63
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=84c42962">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ca5e841f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8676,7 +8715,7 @@ f = 0.4 : total de pacientes 63
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=dad3853b">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=737bd6b8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8712,7 +8751,7 @@ Eta quadrado: 0.0006 ; ômega quadrado: -0.0107
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6d0ddf6e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c12c36d5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8722,7 +8761,7 @@ Eta quadrado: 0.0006 ; ômega quadrado: -0.0107
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=133953f0">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=79a24234">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8753,7 +8792,7 @@ Eta quadrado: 0.0006 ; ômega quadrado: -0.0107
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a3ade7e2">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ab238d4e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8763,7 +8802,7 @@ Eta quadrado: 0.0006 ; ômega quadrado: -0.0107
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=00cbb5fc">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5fd619d1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8798,7 +8837,7 @@ F de Welch = 3.758 ; graus de liberdade 107.1 ; p = 0.02647 ; desvios padrão: [
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cec8652e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f09e240b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8808,7 +8847,7 @@ F de Welch = 3.758 ; graus de liberdade 107.1 ; p = 0.02647 ; desvios padrão: [
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e0aaf54b">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a55bf447">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8851,7 +8890,7 @@ F de Welch = 3.758 ; graus de liberdade 107.1 ; p = 0.02647 ; desvios padrão: [
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=caee9937">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8c564588">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8861,7 +8900,7 @@ F de Welch = 3.758 ; graus de liberdade 107.1 ; p = 0.02647 ; desvios padrão: [
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=12b8f4ca">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cbeca851">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8912,7 +8951,7 @@ p bruto: [0.06236 0.00538 0.25346] ; Bonferroni: [0.18709 0.01614 0.76039] ; Hol
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=07c71e2e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=327ee298">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8922,7 +8961,7 @@ p bruto: [0.06236 0.00538 0.25346] ; Bonferroni: [0.18709 0.01614 0.76039] ; Hol
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=003ac878">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=39593b5b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8946,7 +8985,7 @@ p bruto: [0.06236 0.00538 0.25346] ; Bonferroni: [0.18709 0.01614 0.76039] ; Hol
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Valores de p de Dunnett (água, domicílio): [0.00645 0.128  ] ; limites inferiores: [-13.01  -1.12] ; limites superiores: [-1.85 10.88]
+<pre>Valores de p de Dunnett (água, domicílio): [0.00646 0.12798] ; limites inferiores: [-13.01  -1.12] ; limites superiores: [-1.85 10.88]
 Intervalos de Tukey para os mesmos pares (água - solo, solo - domicílio): (-13,32; -1,53) e (-11,22; 1,46)
 </pre>
 </div>
@@ -8954,7 +8993,7 @@ Intervalos de Tukey para os mesmos pares (água - solo, solo - domicílio): (-13
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=77cc9b89">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=758fe234">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8964,7 +9003,7 @@ Intervalos de Tukey para os mesmos pares (água - solo, solo - domicílio): (-13
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=81cd1777">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2d77371d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8996,7 +9035,7 @@ Intervalos de Tukey para os mesmos pares (água - solo, solo - domicílio): (-13
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=38fbf23f">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d04d48d5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9006,7 +9045,7 @@ Intervalos de Tukey para os mesmos pares (água - solo, solo - domicílio): (-13
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=eb6d69a5">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cba5356f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9038,7 +9077,7 @@ Intervalos de Tukey para os mesmos pares (água - solo, solo - domicílio): (-13
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9d009f22">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d66087c1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9048,7 +9087,7 @@ Intervalos de Tukey para os mesmos pares (água - solo, solo - domicílio): (-13
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b0ee1945">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=9d197c02">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9092,7 +9131,7 @@ Name: change, dtype: float64
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=76517fdf">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f05a7216">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9102,7 +9141,7 @@ Name: change, dtype: float64
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=25fa3de7">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b554bd80">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9144,7 +9183,7 @@ W de Mauchly = 0.72 ; p = 0.0015 ; epsilon de Greenhouse-Geisser: 0.854 ; p corr
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ea9c7ca9">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=977e39e5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9154,7 +9193,7 @@ W de Mauchly = 0.72 ; p = 0.0015 ; epsilon de Greenhouse-Geisser: 0.854 ; p corr
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=fc535914">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e2dc366d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9165,7 +9204,7 @@ W de Mauchly = 0.72 ; p = 0.0015 ; epsilon de Greenhouse-Geisser: 0.854 ; p corr
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Poder para vários f com 180 pacientes, e tamanho total da amostra para 80% e 90% de poder</span>
 <span class="k">for</span> <span class="n">f_effect</span> <span class="ow">in</span> <span class="p">(</span><span class="mf">0.15</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mf">0.35</span><span class="p">):</span>
     <span class="n">lam_f</span> <span class="o">=</span> <span class="n">f_effect</span> <span class="o">**</span> <span class="mi">2</span> <span class="o">*</span> <span class="mi">180</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"f ="</span><span class="p">,</span> <span class="n">f_effect</span><span class="p">,</span> <span class="s2">": poder com 180 pacientes"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">stats</span><span class="o">.</span><span class="n">ncf</span><span class="o">.</span><span class="n">sf</span><span class="p">(</span><span class="n">f_crit</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">177</span><span class="p">,</span> <span class="n">lam_f</span><span class="p">),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; total para 80%:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">analysis</span><span class="o">.</span><span class="n">solve_power</span><span class="p">(</span><span class="n">effect_size</span><span class="o">=</span><span class="n">f_effect</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.05</span><span class="p">,</span> <span class="n">power</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span> <span class="n">k_groups</span><span class="o">=</span><span class="mi">3</span><span class="p">)),</span> <span class="s2">"; para 90%:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">analysis</span><span class="o">.</span><span class="n">solve_power</span><span class="p">(</span><span class="n">effect_size</span><span class="o">=</span><span class="n">f_effect</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.05</span><span class="p">,</span> <span class="n">power</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span> <span class="n">k_groups</span><span class="o">=</span><span class="mi">3</span><span class="p">)))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"f ="</span><span class="p">,</span> <span class="n">f_effect</span><span class="p">,</span> <span class="s2">": poder com 180 pacientes"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">stats</span><span class="o">.</span><span class="n">ncf</span><span class="o">.</span><span class="n">sf</span><span class="p">(</span><span class="n">f_crit</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">177</span><span class="p">,</span> <span class="n">lam_f</span><span class="p">),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; total para 80%:"</span><span class="p">,</span> <span class="n">ceil</span><span class="p">(</span><span class="n">analysis</span><span class="o">.</span><span class="n">solve_power</span><span class="p">(</span><span class="n">effect_size</span><span class="o">=</span><span class="n">f_effect</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.05</span><span class="p">,</span> <span class="n">power</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span> <span class="n">k_groups</span><span class="o">=</span><span class="mi">3</span><span class="p">)),</span> <span class="s2">"; para 90%:"</span><span class="p">,</span> <span class="n">ceil</span><span class="p">(</span><span class="n">analysis</span><span class="o">.</span><span class="n">solve_power</span><span class="p">(</span><span class="n">effect_size</span><span class="o">=</span><span class="n">f_effect</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.05</span><span class="p">,</span> <span class="n">power</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span> <span class="n">k_groups</span><span class="o">=</span><span class="mi">3</span><span class="p">)))</span>
 </pre></div>
 </div>
 </div>
@@ -9178,16 +9217,16 @@ W de Mauchly = 0.72 ; p = 0.0015 ; epsilon de Greenhouse-Geisser: 0.854 ; p corr
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>f = 0.15 : poder com 180 pacientes 0.414 ; total para 80%: 431 ; para 90%: 565
-f = 0.25 : poder com 180 pacientes 0.855 ; total para 80%: 157 ; para 90%: 205
-f = 0.35 : poder com 180 pacientes 0.991 ; total para 80%: 82 ; para 90%: 106
+<pre>f = 0.15 : poder com 180 pacientes 0.414 ; total para 80%: 432 ; para 90%: 566
+f = 0.25 : poder com 180 pacientes 0.855 ; total para 80%: 158 ; para 90%: 206
+f = 0.35 : poder com 180 pacientes 0.991 ; total para 80%: 82 ; para 90%: 107
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9d8a9a4a">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d2067293">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
