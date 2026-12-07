@@ -43,6 +43,8 @@ CHAPTERS = [
      "Caso: a comissão de uso racional de antimicrobianos de uma rede hospitalar lê um ensaio randomizado de 7 contra 14 dias de antibiótico em 1.200 pacientes.", "chapters/ch15/ch15_significado_valor_p_pt.ipynb"),
     ("ch16_pt", "pt", "Capítulo 16", "Comparando vários grupos: análise de variância",
      "Caso: um serviço de fisioterapia compara três programas de exercício para osteoartrite do joelho em 180 adultos.", "chapters/ch16/ch16_anova_pt.ipynb"),
+    ("ch17_pt", "pt", "Capítulo 17", "Quando os pressupostos falham: testes não paramétricos",
+     "Caso: a unidade de diabetes de uma rede hospitalar avalia um programa de educação em 120 adultos com diabetes tipo 2 em três centros.", "chapters/ch17/ch17_nao_parametricos_pt.ipynb"),
 ]
 PARTS = {"en": ("Part A. The case", "Part B. Exercise solutions", "#Part-A.-The-case", "#Part-B.-Exercise-solutions"),
          "pt": ("Parte A. O caso", "Parte B. Soluções dos exercícios", "#Parte-A.-O-caso", "#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios")}
