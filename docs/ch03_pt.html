@@ -3,7 +3,7 @@
 <html lang="pt">
 <head><meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Capítulo 2. Variáveis e escalas de medida</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
+<title>Capítulo 3. Descrevendo uma variável</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
 <style type="text/css">
     pre { line-height: 125%; }
 td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
@@ -7801,35 +7801,35 @@ a.anchor-link {
 .vol-bar .grow{flex:1}
 .jp-Notebook{max-width:980px;margin:0 auto}
 </style></head>
-<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><div class="vol-bar"><a href="index.html"><b>Volume 1</b></a><span>Capítulo 2. Variáveis e escalas de medida</span><span class="grow"></span><a href="#Parte-A.-O-caso">Parte A. O caso</a><a href="#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios">Parte B. Soluções dos exercícios</a></div>
+<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><div class="vol-bar"><a href="index.html"><b>Volume 1</b></a><span>Capítulo 3. Descrevendo uma variável</span><span class="grow"></span><a href="#Parte-A.-O-caso">Parte A. O caso</a><a href="#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios">Parte B. Soluções dos exercícios</a></div>
 <main>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9f2fb3a8">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=64da297a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Cap%C3%ADtulo-2-%C2%B7-Vari%C3%A1veis-e-escalas-de-medida:-caderno-complementar">Capítulo 2 · Variáveis e escalas de medida: caderno complementar<a class="anchor-link" href="#Cap%C3%ADtulo-2-%C2%B7-Vari%C3%A1veis-e-escalas-de-medida:-caderno-complementar">¶</a></h1><p><em>Ciência de Dados e Inteligência Artificial em Saúde, Volume 1</em></p>
+<h1 id="Cap%C3%ADtulo-3-%C2%B7-Descrevendo-uma-vari%C3%A1vel:-caderno-complementar">Capítulo 3 · Descrevendo uma variável: caderno complementar<a class="anchor-link" href="#Cap%C3%ADtulo-3-%C2%B7-Descrevendo-uma-vari%C3%A1vel:-caderno-complementar">¶</a></h1><p><em>Ciência de Dados e Inteligência Artificial em Saúde, Volume 1</em></p>
 <blockquote>
 <p><strong>Este caderno acompanha o capítulo do livro; não o reproduz.</strong> Definições, deduções e explicações estão no livro. Aqui você executa os cálculos do caso e confere os números. Todos os dados são <strong>sintéticos</strong> e os valores têm apenas finalidade didática.</p>
 </blockquote>
-<p>A <strong>Parte A</strong> percorre o caso do capítulo, um dia sintético do registro de triagem de um pronto-socorro de adultos, pelas perguntas da equipe clínica; aparecem só as seções com cálculo (2.1 e 2.7). A <strong>Parte B</strong> traz a resolução escrita de todos os exercícios do capítulo (1 a 13; os enunciados estão no livro) e, nos exercícios cuja resolução precisa de cálculo (12 e 13), o código e o resultado. O código é Python 3 simples, só com a biblioteca padrão. Execute as células em ordem.</p>
-<h2 id="Parte-A.-O-caso">Parte A. O caso<a class="anchor-link" href="#Parte-A.-O-caso">¶</a></h2><p><strong>Dados.</strong> <code>data/triage.csv</code>: 200 linhas, uma por atendimento de 9 de março de 2026, e 12 colunas: <code>visit_id</code>, <code>arrived_at</code>, <code>seen_at</code> (vazio quando o paciente saiu antes de ser atendido), <code>arrival_route</code> (1 demanda espontânea, 2 ambulância, 3 transferência), <code>sex</code>, <code>age_years</code>, <code>triage_level</code> (1 mais urgente a 5 menos urgente), <code>pain</code> (nenhuma, leve, moderada, intensa), <code>temp_c</code> (vazia quando não registrada), <code>heart_rate</code>, <code>prior_visits</code> e <code>admitted</code>. <code>data/triage_check.csv</code>: os 12 primeiros atendimentos como foram digitados pela primeira vez, com três problemas de registro plantados para a etapa de validação. Cada célula traz o número da seção do livro a que pertence.</p>
+<p>A <strong>Parte A</strong> percorre o caso do capítulo, uma coorte de 300 adultos internados com pneumonia adquirida na comunidade, pelas perguntas do autor; aparecem só as seções com cálculo (3.2, 3.4 a 3.15, 3.21, 3.22 e 3.23). O livro desenha as figuras; o caderno imprime os mesmos números. A <strong>Parte B</strong> traz a resolução escrita de todos os exercícios do capítulo (1 a 19; os enunciados estão no livro) e, nos exercícios cuja resolução precisa de cálculo (16, 17 e 19), o código e o resultado. O código é Python 3 com pandas. Execute as células em ordem.</p>
+<h2 id="Parte-A.-O-caso">Parte A. O caso<a class="anchor-link" href="#Parte-A.-O-caso">¶</a></h2><p><strong>Dados.</strong> <code>data/cohort.csv</code>: 300 linhas, uma por paciente internado em 2025, e 11 colunas: <code>patient_id</code>, <code>admitted_on</code>, <code>sex</code>, <code>age_years</code>, <code>ward</code> (medicine, respiratory, geriatrics, intensive care), <code>severity</code> (low, moderate, high), <code>comorbidities</code>, <code>sbp_mmhg</code>, <code>spo2_pct</code>, <code>crp_mg_l</code> e <code>los_days</code> (permanência). <code>data/triage.csv</code> é uma cópia do registro de triagem do Capítulo 2, usada só pelo Exercício 17. Cada célula traz o número da seção do livro a que pertence.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c42d1d36">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b226467f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.1-Introdu%C3%A7%C3%A3o:-os-dados">2.1 Introdução: os dados<a class="anchor-link" href="#2.1-Introdu%C3%A7%C3%A3o:-os-dados">¶</a></h3>
+<h3 id="3.2-Um-primeiro-olhar-sobre-os-dados-com-o-pandas">3.2 Um primeiro olhar sobre os dados com o pandas<a class="anchor-link" href="#3.2-Um-primeiro-olhar-sobre-os-dados-com-o-pandas">¶</a></h3><p><em>Como o arquivo da coorte pode ser lido e inspecionado, e o que a biblioteca supõe sobre cada coluna?</em></p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=767d666a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d57d24e4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7837,20 +7837,20 @@ a.anchor-link {
 <div class="jp-InputPrompt jp-InputArea-prompt">In [1]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Ler o registro: toda célula chega como texto, inclusive a idade</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. O caminho da biblioteca padrão: um dicionário reúne as permanências de cada enfermaria, e cada valor é convertido de texto para número inteiro</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">csv</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span>
 
-<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"data/triage.csv"</span><span class="p">,</span> <span class="n">newline</span><span class="o">=</span><span class="s2">""</span><span class="p">)</span> <span class="k">as</span> <span class="n">stream</span><span class="p">:</span>
-    <span class="n">visits</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">csv</span><span class="o">.</span><span class="n">DictReader</span><span class="p">(</span><span class="n">stream</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"O arquivo tem"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">visits</span><span class="p">),</span> <span class="s2">"registros (um por atendimento) e"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">visits</span><span class="p">[</span><span class="mi">0</span><span class="p">]),</span> <span class="s2">"campos."</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Tipo de age_years ao ler:"</span><span class="p">,</span> <span class="nb">type</span><span class="p">(</span><span class="n">visits</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="s2">"age_years"</span><span class="p">])</span><span class="o">.</span><span class="vm">__name__</span><span class="p">)</span>
+<span class="n">stays</span> <span class="o">=</span> <span class="p">{}</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"data/cohort.csv"</span><span class="p">,</span> <span class="n">newline</span><span class="o">=</span><span class="s2">""</span><span class="p">)</span> <span class="k">as</span> <span class="n">file</span><span class="p">:</span>
+    <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">csv</span><span class="o">.</span><span class="n">DictReader</span><span class="p">(</span><span class="n">file</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">"ward"</span><span class="p">]</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">stays</span><span class="p">:</span>
+            <span class="n">stays</span><span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">"ward"</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="n">stays</span><span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">"ward"</span><span class="p">]]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]))</span>
 
-<span class="c1"># 2. O identificador distingue os registros e encontra qualquer um deles; ele não mede nada</span>
-<span class="n">by_id</span> <span class="o">=</span> <span class="p">{}</span>
-<span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">visits</span><span class="p">:</span>
-    <span class="n">by_id</span><span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">"visit_id"</span><span class="p">]]</span> <span class="o">=</span> <span class="n">row</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"visit_id distintos:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">by_id</span><span class="p">))</span>
+<span class="c1"># 2. Um laço calcula a média de cada lista</span>
+<span class="k">for</span> <span class="n">ward</span> <span class="ow">in</span> <span class="n">stays</span><span class="p">:</span>
+    <span class="n">days</span> <span class="o">=</span> <span class="n">stays</span><span class="p">[</span><span class="n">ward</span><span class="p">]</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Enfermaria"</span><span class="p">,</span> <span class="n">ward</span> <span class="o">+</span> <span class="s2">":"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">days</span><span class="p">),</span> <span class="s2">"pacientes, permanência média"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">days</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">days</span><span class="p">),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"dias"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -7863,26 +7863,16 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>O arquivo tem 200 registros (um por atendimento) e 12 campos.
-Tipo de age_years ao ler: str
-visit_id distintos: 200
+<pre>Enfermaria medicine: 136 pacientes, permanência média 7.46 dias
+Enfermaria geriatrics: 49 pacientes, permanência média 7.98 dias
+Enfermaria respiratory: 88 pacientes, permanência média 6.97 dias
+Enfermaria intensive care: 27 pacientes, permanência média 11.37 dias
 </pre>
 </div>
 </div>
 </div>
 </div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ab1850b8">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.7-O-registro-de-triagem-e-seu-dicion%C3%A1rio">2.7 O registro de triagem e seu dicionário<a class="anchor-link" href="#2.7-O-registro-de-triagem-e-seu-dicion%C3%A1rio">¶</a></h3><p><em>O que significa a média de códigos do relatório, e como a escala de cada variável é registrada para que um programa possa aplicá-la?</em></p>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f06c5ab3">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a31726f2">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7890,27 +7880,15 @@ visit_id distintos: 200
 <div class="jp-InputPrompt jp-InputArea-prompt">In [2]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 3. A média do relatório: o que o sistema fez com os códigos da via de chegada (duas numerações das mesmas categorias)</span>
-<span class="n">route_a</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"1"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"2"</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"3"</span><span class="p">:</span> <span class="mi">3</span><span class="p">}</span>
-<span class="n">route_b</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"1"</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">"2"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"3"</span><span class="p">:</span> <span class="mi">2</span><span class="p">}</span>
-<span class="n">total_a</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="n">total_b</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">visits</span><span class="p">:</span>
-    <span class="n">total_a</span> <span class="o">=</span> <span class="n">total_a</span> <span class="o">+</span> <span class="n">route_a</span><span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">"arrival_route"</span><span class="p">]]</span>
-    <span class="n">total_b</span> <span class="o">=</span> <span class="n">total_b</span> <span class="o">+</span> <span class="n">route_b</span><span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">"arrival_route"</span><span class="p">]]</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Média da via com a numeração 1-2-3:"</span><span class="p">,</span> <span class="n">total_a</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">visits</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Média da via com a numeração 3-1-2:"</span><span class="p">,</span> <span class="n">total_b</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">visits</span><span class="p">))</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 3. O caminho do pandas: a tabela inteira em um objeto (um DataFrame), uma linha por paciente e uma coluna por variável</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
 
-<span class="c1"># 4. O mesmo para o nível de triagem, que é ordinal: a ordem é mantida, o espaçamento muda</span>
-<span class="n">level_a</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"1"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"2"</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"3"</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">"4"</span><span class="p">:</span> <span class="mi">4</span><span class="p">,</span> <span class="s2">"5"</span><span class="p">:</span> <span class="mi">5</span><span class="p">}</span>
-<span class="n">level_b</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"1"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"2"</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"3"</span><span class="p">:</span> <span class="mi">4</span><span class="p">,</span> <span class="s2">"4"</span><span class="p">:</span> <span class="mi">8</span><span class="p">,</span> <span class="s2">"5"</span><span class="p">:</span> <span class="mi">16</span><span class="p">}</span>
-<span class="n">total_a</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="n">total_b</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">visits</span><span class="p">:</span>
-    <span class="n">total_a</span> <span class="o">=</span> <span class="n">total_a</span> <span class="o">+</span> <span class="n">level_a</span><span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">"triage_level"</span><span class="p">]]</span>
-    <span class="n">total_b</span> <span class="o">=</span> <span class="n">total_b</span> <span class="o">+</span> <span class="n">level_b</span><span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">"triage_level"</span><span class="p">]]</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Média do nível com o espaçamento 1-2-3-4-5:"</span><span class="p">,</span> <span class="n">total_a</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">visits</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Média do nível com o espaçamento 1-2-4-8-16:"</span><span class="p">,</span> <span class="n">total_b</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">visits</span><span class="p">))</span>
+<span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"data/cohort.csv"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"A coorte tem"</span><span class="p">,</span> <span class="n">df</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="s2">"linhas (uma por paciente) e"</span><span class="p">,</span> <span class="n">df</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="s2">"colunas."</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Tipo de armazenamento de los_days:"</span><span class="p">,</span> <span class="n">df</span><span class="o">.</span><span class="n">dtypes</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">],</span> <span class="s2">"; de severity:"</span><span class="p">,</span> <span class="n">df</span><span class="o">.</span><span class="n">dtypes</span><span class="p">[</span><span class="s2">"severity"</span><span class="p">])</span>
+
+<span class="c1"># 4. Os três primeiros registros</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -7923,16 +7901,34 @@ visit_id distintos: 200
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Média da via com a numeração 1-2-3: 1.29
-Média da via com a numeração 3-1-2: 2.615
-Média do nível com o espaçamento 1-2-3-4-5: 3.345
-Média do nível com o espaçamento 1-2-4-8-16: 6.035
+<pre>A coorte tem 300 linhas (uma por paciente) e 11 colunas.
+Tipo de armazenamento de los_days: int64 ; de severity: str
+  patient_id admitted_on sex  age_years         ward  severity  comorbidities  \
+0       C001  2025-02-18   F         69     medicine       low              0   
+1       C002  2025-03-28   M         73   geriatrics  moderate              0   
+2       C003  2025-12-28   M         86  respiratory       low              3   
+
+   sbp_mmhg  spo2_pct  crp_mg_l  los_days  
+0       134        96       116         1  
+1        93        93        69         8  
+2        97        95        51         4  
 </pre>
 </div>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=aa6f461c">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a5494181">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.4-Distribui%C3%A7%C3%A3o-de-frequ%C3%AAncias">3.4 Distribuição de frequências<a class="anchor-link" href="#3.4-Distribui%C3%A7%C3%A3o-de-frequ%C3%AAncias">¶</a></h3><p><em>Com que frequência cada valor ocorre?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a3f3e544">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7940,27 +7936,18 @@ Média do nível com o espaçamento 1-2-4-8-16: 6.035
 <div class="jp-InputPrompt jp-InputArea-prompt">In [3]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 5. Variáveis derivadas: tempo até ser atendido (minutos) e febre; um atendimento sem horário de atendimento é de quem saiu antes de ser atendido</span>
-<span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">visits</span><span class="p">:</span>
-    <span class="n">row</span><span class="p">[</span><span class="s2">"wait_min"</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span>
-    <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">"seen_at"</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">""</span><span class="p">:</span>
-        <span class="n">arrived</span> <span class="o">=</span> <span class="n">datetime</span><span class="o">.</span><span class="n">fromisoformat</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">"arrived_at"</span><span class="p">])</span>
-        <span class="n">seen</span> <span class="o">=</span> <span class="n">datetime</span><span class="o">.</span><span class="n">fromisoformat</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">"seen_at"</span><span class="p">])</span>
-        <span class="n">row</span><span class="p">[</span><span class="s2">"wait_min"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">seen</span> <span class="o">-</span> <span class="n">arrived</span><span class="p">)</span><span class="o">.</span><span class="n">total_seconds</span><span class="p">()</span> <span class="o">/</span> <span class="mi">60</span>
-    <span class="n">row</span><span class="p">[</span><span class="s2">"fever"</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span>
-    <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">"temp_c"</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">""</span><span class="p">:</span>
-        <span class="k">if</span> <span class="nb">float</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">"temp_c"</span><span class="p">])</span> <span class="o">&gt;=</span> <span class="mf">38.0</span><span class="p">:</span>
-            <span class="n">row</span><span class="p">[</span><span class="s2">"fever"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"yes"</span>
-        <span class="k">else</span><span class="p">:</span>
-            <span class="n">row</span><span class="p">[</span><span class="s2">"fever"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"no"</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Tempo até ser atendido, V0001:"</span><span class="p">,</span> <span class="n">by_id</span><span class="p">[</span><span class="s2">"V0001"</span><span class="p">][</span><span class="s2">"wait_min"</span><span class="p">],</span> <span class="s2">"minutos; V0002:"</span><span class="p">,</span> <span class="n">by_id</span><span class="p">[</span><span class="s2">"V0002"</span><span class="p">][</span><span class="s2">"wait_min"</span><span class="p">],</span> <span class="s2">"minutos"</span><span class="p">)</span>
-<span class="n">left</span> <span class="o">=</span> <span class="p">[]</span>
-<span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">visits</span><span class="p">:</span>
-    <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">"wait_min"</span><span class="p">]</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
-        <span class="n">left</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">"visit_id"</span><span class="p">])</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Saíram antes de ser atendidos:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">left</span><span class="p">),</span> <span class="s2">"atendimentos"</span><span class="p">,</span> <span class="n">left</span><span class="p">)</span>
-<span class="k">for</span> <span class="n">visit_id</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"V0074"</span><span class="p">,</span> <span class="s2">"V0026"</span><span class="p">,</span> <span class="s2">"V0174"</span><span class="p">]:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Atendimento"</span><span class="p">,</span> <span class="n">visit_id</span><span class="p">,</span> <span class="s2">"- temperatura"</span><span class="p">,</span> <span class="n">by_id</span><span class="p">[</span><span class="n">visit_id</span><span class="p">][</span><span class="s2">"temp_c"</span><span class="p">],</span> <span class="s2">"- febre:"</span><span class="p">,</span> <span class="n">by_id</span><span class="p">[</span><span class="n">visit_id</span><span class="p">][</span><span class="s2">"fever"</span><span class="p">])</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Distribuição de frequências da gravidade, na ordem da escala: absoluta (F), relativa em % (Fr), acumulada (Fac) e relativa acumulada em % (Frac)</span>
+<span class="n">order</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"low"</span><span class="p">,</span> <span class="s2">"moderate"</span><span class="p">,</span> <span class="s2">"high"</span><span class="p">]</span>
+<span class="n">table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">"F"</span><span class="p">:</span> <span class="n">df</span><span class="p">[</span><span class="s2">"severity"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">order</span><span class="p">)})</span>
+<span class="n">table</span><span class="p">[</span><span class="s2">"Fr"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">table</span><span class="p">[</span><span class="s2">"F"</span><span class="p">]</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">))</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">table</span><span class="p">[</span><span class="s2">"Fac"</span><span class="p">]</span> <span class="o">=</span> <span class="n">table</span><span class="p">[</span><span class="s2">"F"</span><span class="p">]</span><span class="o">.</span><span class="n">cumsum</span><span class="p">()</span>
+<span class="n">table</span><span class="p">[</span><span class="s2">"Frac"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">table</span><span class="p">[</span><span class="s2">"Fac"</span><span class="p">]</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">))</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">table</span><span class="p">)</span>
+
+<span class="c1"># 2. Idades agrupadas em classes de dez anos, fechadas à esquerda: 30-39, 40-49 e assim por diante</span>
+<span class="n">limits</span> <span class="o">=</span> <span class="p">[</span><span class="mi">30</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">50</span><span class="p">,</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">70</span><span class="p">,</span> <span class="mi">80</span><span class="p">,</span> <span class="mi">90</span><span class="p">,</span> <span class="mi">100</span><span class="p">]</span>
+<span class="n">age_class</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">cut</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"age_years"</span><span class="p">],</span> <span class="n">bins</span><span class="o">=</span><span class="n">limits</span><span class="p">,</span> <span class="n">right</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Pacientes em cada classe de idade:"</span><span class="p">,</span> <span class="n">age_class</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
 </pre></div>
 </div>
 </div>
@@ -7973,17 +7960,29 @@ Média do nível com o espaçamento 1-2-4-8-16: 6.035
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Tempo até ser atendido, V0001: 87.0 minutos; V0002: 25.0 minutos
-Saíram antes de ser atendidos: 3 atendimentos ['V0025', 'V0050', 'V0093']
-Atendimento V0074 - temperatura 37.6 - febre: no
-Atendimento V0026 - temperatura 38.2 - febre: yes
-Atendimento V0174 - temperatura 40.0 - febre: yes
+<pre>            F     Fr  Fac    Frac
+severity                         
+low        97  32.33   97   32.33
+moderate  129  43.00  226   75.33
+high       74  24.67  300  100.00
+Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </pre>
 </div>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=69a94c9f">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d10be08f">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.5-Desenhando-com-o-matplotlib">3.5 Desenhando com o matplotlib<a class="anchor-link" href="#3.5-Desenhando-com-o-matplotlib">¶</a></h3><p><em>Como uma variável é desenhada em Python?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=64737cf4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7991,40 +7990,9 @@ Atendimento V0174 - temperatura 40.0 - febre: yes
 <div class="jp-InputPrompt jp-InputArea-prompt">In [4]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 6. A escala de cada variável decide o resumo: contagens para categorias</span>
-<span class="n">SCALE</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"visit_id"</span><span class="p">:</span> <span class="s2">"identificador"</span><span class="p">,</span> <span class="s2">"arrival_route"</span><span class="p">:</span> <span class="s2">"nominal"</span><span class="p">,</span> <span class="s2">"sex"</span><span class="p">:</span> <span class="s2">"nominal"</span><span class="p">,</span>
-         <span class="s2">"admitted"</span><span class="p">:</span> <span class="s2">"nominal"</span><span class="p">,</span> <span class="s2">"fever"</span><span class="p">:</span> <span class="s2">"nominal"</span><span class="p">,</span> <span class="s2">"triage_level"</span><span class="p">:</span> <span class="s2">"ordinal"</span><span class="p">,</span>
-         <span class="s2">"pain"</span><span class="p">:</span> <span class="s2">"ordinal"</span><span class="p">,</span> <span class="s2">"arrived_at"</span><span class="p">:</span> <span class="s2">"intervalar"</span><span class="p">,</span> <span class="s2">"seen_at"</span><span class="p">:</span> <span class="s2">"intervalar"</span><span class="p">,</span>
-         <span class="s2">"temp_c"</span><span class="p">:</span> <span class="s2">"intervalar"</span><span class="p">,</span> <span class="s2">"age_years"</span><span class="p">:</span> <span class="s2">"razão"</span><span class="p">,</span> <span class="s2">"heart_rate"</span><span class="p">:</span> <span class="s2">"razão"</span><span class="p">,</span>
-         <span class="s2">"prior_visits"</span><span class="p">:</span> <span class="s2">"razão"</span><span class="p">,</span> <span class="s2">"wait_min"</span><span class="p">:</span> <span class="s2">"razão"</span><span class="p">}</span>
-<span class="k">for</span> <span class="n">scale</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"identificador"</span><span class="p">,</span> <span class="s2">"nominal"</span><span class="p">,</span> <span class="s2">"ordinal"</span><span class="p">,</span> <span class="s2">"intervalar"</span><span class="p">,</span> <span class="s2">"razão"</span><span class="p">]:</span>
-    <span class="n">names</span> <span class="o">=</span> <span class="p">[]</span>
-    <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">SCALE</span><span class="p">:</span>
-        <span class="k">if</span> <span class="n">SCALE</span><span class="p">[</span><span class="n">name</span><span class="p">]</span> <span class="o">==</span> <span class="n">scale</span><span class="p">:</span>
-            <span class="n">names</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">scale</span> <span class="o">+</span> <span class="s2">":"</span><span class="p">,</span> <span class="s2">", "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">names</span><span class="p">))</span>
-
-<span class="c1"># As contagens das variáveis nominais e ordinais, na ordem da escala (valores faltantes são contados à parte)</span>
-<span class="n">ORDER</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"arrival_route"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"1"</span><span class="p">,</span> <span class="s2">"2"</span><span class="p">,</span> <span class="s2">"3"</span><span class="p">],</span> <span class="s2">"sex"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"F"</span><span class="p">,</span> <span class="s2">"M"</span><span class="p">],</span>
-         <span class="s2">"admitted"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="s2">"fever"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span>
-         <span class="s2">"triage_level"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"1"</span><span class="p">,</span> <span class="s2">"2"</span><span class="p">,</span> <span class="s2">"3"</span><span class="p">,</span> <span class="s2">"4"</span><span class="p">,</span> <span class="s2">"5"</span><span class="p">],</span>
-         <span class="s2">"pain"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"none"</span><span class="p">,</span> <span class="s2">"mild"</span><span class="p">,</span> <span class="s2">"moderate"</span><span class="p">,</span> <span class="s2">"severe"</span><span class="p">]}</span>
-<span class="k">for</span> <span class="n">variable</span> <span class="ow">in</span> <span class="n">SCALE</span><span class="p">:</span>
-    <span class="k">if</span> <span class="n">SCALE</span><span class="p">[</span><span class="n">variable</span><span class="p">]</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"nominal"</span><span class="p">,</span> <span class="s2">"ordinal"</span><span class="p">):</span>
-        <span class="n">counts</span> <span class="o">=</span> <span class="p">{}</span>
-        <span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">ORDER</span><span class="p">[</span><span class="n">variable</span><span class="p">]:</span>
-            <span class="n">counts</span><span class="p">[</span><span class="n">value</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>
-        <span class="n">counts</span><span class="p">[</span><span class="s2">"faltante"</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>
-        <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">visits</span><span class="p">:</span>
-            <span class="n">value</span> <span class="o">=</span> <span class="n">row</span><span class="p">[</span><span class="n">variable</span><span class="p">]</span>
-            <span class="k">if</span> <span class="n">value</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">value</span> <span class="o">==</span> <span class="s2">""</span><span class="p">:</span>
-                <span class="n">value</span> <span class="o">=</span> <span class="s2">"faltante"</span>
-            <span class="n">counts</span><span class="p">[</span><span class="n">value</span><span class="p">]</span> <span class="o">=</span> <span class="n">counts</span><span class="p">[</span><span class="n">value</span><span class="p">]</span> <span class="o">+</span> <span class="mi">1</span>
-        <span class="n">shown</span> <span class="o">=</span> <span class="p">{}</span>
-        <span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">counts</span><span class="p">:</span>
-            <span class="k">if</span> <span class="n">counts</span><span class="p">[</span><span class="n">value</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
-                <span class="n">shown</span><span class="p">[</span><span class="n">value</span><span class="p">]</span> <span class="o">=</span> <span class="n">counts</span><span class="p">[</span><span class="n">value</span><span class="p">]</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">"Contagens de"</span><span class="p">,</span> <span class="n">variable</span><span class="p">,</span> <span class="s2">"("</span> <span class="o">+</span> <span class="n">SCALE</span><span class="p">[</span><span class="n">variable</span><span class="p">]</span> <span class="o">+</span> <span class="s2">"):"</span><span class="p">,</span> <span class="n">shown</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. As alturas das barras do gráfico de gravidade são as contagens de cada classe, na ordem da escala (o livro as desenha)</span>
+<span class="n">counts</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"severity"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">order</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Alturas das barras:"</span><span class="p">,</span> <span class="n">counts</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
 </pre></div>
 </div>
 </div>
@@ -8037,23 +8005,24 @@ Atendimento V0174 - temperatura 40.0 - febre: yes
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>identificador: visit_id
-nominal: arrival_route, sex, admitted, fever
-ordinal: triage_level, pain
-intervalar: arrived_at, seen_at, temp_c
-razão: age_years, heart_rate, prior_visits, wait_min
-Contagens de arrival_route (nominal): {'1': 155, '2': 32, '3': 13}
-Contagens de sex (nominal): {'F': 102, 'M': 98}
-Contagens de admitted (nominal): {'yes': 54, 'no': 146}
-Contagens de fever (nominal): {'yes': 44, 'no': 152, 'faltante': 4}
-Contagens de triage_level (ordinal): {'1': 5, '2': 23, '3': 85, '4': 72, '5': 15}
-Contagens de pain (ordinal): {'none': 38, 'mild': 80, 'moderate': 51, 'severe': 31}
+<pre>Alturas das barras: [97, 129, 74]
 </pre>
 </div>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1090bf94">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=121df423">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.6-Gr%C3%A1fico-de-barras">3.6 Gráfico de barras<a class="anchor-link" href="#3.6-Gr%C3%A1fico-de-barras">¶</a></h3><p><em>Como as categorias devem ser mostradas em um gráfico de barras?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1f4690e8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8061,17 +8030,9 @@ Contagens de pain (ordinal): {'none': 38, 'mild': 80, 'moderate': 51, 'severe': 
 <div class="jp-InputPrompt jp-InputArea-prompt">In [5]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 7. Intervalar e razão: as mesmas três temperaturas em três unidades e as mesmas duas idades em duas unidades</span>
-<span class="n">celsius</span> <span class="o">=</span> <span class="p">[</span><span class="mf">37.0</span><span class="p">,</span> <span class="mf">38.0</span><span class="p">,</span> <span class="mf">39.0</span><span class="p">]</span>
-<span class="n">fahrenheit</span> <span class="o">=</span> <span class="p">[]</span>
-<span class="n">kelvin</span> <span class="o">=</span> <span class="p">[]</span>
-<span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">celsius</span><span class="p">:</span>
-    <span class="n">fahrenheit</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">round</span><span class="p">(</span><span class="mf">1.8</span> <span class="o">*</span> <span class="n">c</span> <span class="o">+</span> <span class="mi">32</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
-    <span class="n">kelvin</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">round</span><span class="p">(</span><span class="n">c</span> <span class="o">+</span> <span class="mf">273.15</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Celsius"</span><span class="p">,</span> <span class="n">celsius</span><span class="p">,</span> <span class="s2">"- razão do último para o primeiro:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">celsius</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">/</span> <span class="n">celsius</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="mi">3</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Fahrenheit"</span><span class="p">,</span> <span class="n">fahrenheit</span><span class="p">,</span> <span class="s2">"- razão do último para o primeiro:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">fahrenheit</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">/</span> <span class="n">fahrenheit</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="mi">3</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Kelvin"</span><span class="p">,</span> <span class="n">kelvin</span><span class="p">,</span> <span class="s2">"- razão do último para o primeiro:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">kelvin</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">/</span> <span class="n">kelvin</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="mi">3</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Razão de idades, 80 anos contra 40 anos:"</span><span class="p">,</span> <span class="mi">80</span> <span class="o">/</span> <span class="mi">40</span><span class="p">,</span> <span class="s2">"; em meses:"</span><span class="p">,</span> <span class="p">(</span><span class="mi">80</span> <span class="o">*</span> <span class="mi">12</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mi">40</span> <span class="o">*</span> <span class="mi">12</span><span class="p">))</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. As barras das enfermarias, da mais à menos frequente (o livro as desenha)</span>
+<span class="n">wards_count</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ward"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Pacientes por enfermaria, da mais à menos frequente:"</span><span class="p">,</span> <span class="n">wards_count</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
 </pre></div>
 </div>
 </div>
@@ -8084,16 +8045,24 @@ Contagens de pain (ordinal): {'none': 38, 'mild': 80, 'moderate': 51, 'severe': 
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Celsius [37.0, 38.0, 39.0] - razão do último para o primeiro: 1.054
-Fahrenheit [98.6, 100.4, 102.2] - razão do último para o primeiro: 1.037
-Kelvin [310.15, 311.15, 312.15] - razão do último para o primeiro: 1.006
-Razão de idades, 80 anos contra 40 anos: 2.0 ; em meses: 2.0
+<pre>Pacientes por enfermaria, da mais à menos frequente: [136, 88, 49, 27]
 </pre>
 </div>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5b7274e0">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9fbf702d">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.7-Gr%C3%A1fico-de-Pareto">3.7 Gráfico de Pareto<a class="anchor-link" href="#3.7-Gr%C3%A1fico-de-Pareto">¶</a></h3><p><em>Quais motivos respondem pela maior parte dos atrasos?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=81faec55">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8101,38 +8070,12 @@ Razão de idades, 80 anos contra 40 anos: 2.0 ; em meses: 2.0
 <div class="jp-InputPrompt jp-InputArea-prompt">In [6]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 8. As regras do dicionário, aplicadas a um arquivo pequeno digitado à mão</span>
-<span class="n">rules</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s2">"age_years"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"converter"</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="s2">"minimo"</span><span class="p">:</span> <span class="mi">18</span><span class="p">,</span> <span class="s2">"maximo"</span><span class="p">:</span> <span class="mi">110</span><span class="p">},</span>
-    <span class="s2">"triage_level"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"converter"</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="s2">"minimo"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"maximo"</span><span class="p">:</span> <span class="mi">5</span><span class="p">},</span>
-    <span class="s2">"temp_c"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"converter"</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="s2">"minimo"</span><span class="p">:</span> <span class="mf">30.0</span><span class="p">,</span> <span class="s2">"maximo"</span><span class="p">:</span> <span class="mf">43.0</span><span class="p">},</span>
-<span class="p">}</span>
-<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"data/triage_check.csv"</span><span class="p">,</span> <span class="n">newline</span><span class="o">=</span><span class="s2">""</span><span class="p">)</span> <span class="k">as</span> <span class="n">stream</span><span class="p">:</span>
-    <span class="n">check</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">csv</span><span class="o">.</span><span class="n">DictReader</span><span class="p">(</span><span class="n">stream</span><span class="p">))</span>
-
-<span class="n">validated</span> <span class="o">=</span> <span class="p">[]</span>
-<span class="n">issues</span> <span class="o">=</span> <span class="p">[]</span>
-<span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">check</span><span class="p">:</span>
-    <span class="n">clean</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"visit_id"</span><span class="p">:</span> <span class="n">row</span><span class="p">[</span><span class="s2">"visit_id"</span><span class="p">]}</span>
-    <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">rules</span><span class="p">:</span>
-        <span class="n">rule</span> <span class="o">=</span> <span class="n">rules</span><span class="p">[</span><span class="n">name</span><span class="p">]</span>
-        <span class="n">text</span> <span class="o">=</span> <span class="n">row</span><span class="p">[</span><span class="n">name</span><span class="p">]</span>
-        <span class="n">clean</span><span class="p">[</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span>
-        <span class="k">if</span> <span class="n">text</span> <span class="o">==</span> <span class="s2">""</span><span class="p">:</span>
-            <span class="nb">print</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">"visit_id"</span><span class="p">],</span> <span class="n">name</span><span class="p">,</span> <span class="s2">"faltante"</span><span class="p">)</span>
-        <span class="k">else</span><span class="p">:</span>
-            <span class="n">value</span> <span class="o">=</span> <span class="n">rule</span><span class="p">[</span><span class="s2">"converter"</span><span class="p">](</span><span class="n">text</span><span class="p">)</span>
-            <span class="k">if</span> <span class="n">rule</span><span class="p">[</span><span class="s2">"minimo"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">value</span> <span class="o">&lt;=</span> <span class="n">rule</span><span class="p">[</span><span class="s2">"maximo"</span><span class="p">]:</span>
-                <span class="n">clean</span><span class="p">[</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="n">value</span>
-            <span class="k">else</span><span class="p">:</span>
-                <span class="n">issues</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">row</span><span class="p">[</span><span class="s2">"visit_id"</span><span class="p">],</span> <span class="n">name</span><span class="p">,</span> <span class="n">text</span><span class="p">))</span>
-                <span class="nb">print</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">"visit_id"</span><span class="p">],</span> <span class="n">name</span><span class="p">,</span> <span class="s2">"não permitido:"</span><span class="p">,</span> <span class="n">value</span><span class="p">)</span>
-    <span class="n">validated</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">clean</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Para revisão:"</span><span class="p">,</span> <span class="n">issues</span><span class="p">)</span>
-<span class="n">checked</span> <span class="o">=</span> <span class="p">{}</span>
-<span class="k">for</span> <span class="n">record</span> <span class="ow">in</span> <span class="n">validated</span><span class="p">:</span>
-    <span class="n">checked</span><span class="p">[</span><span class="n">record</span><span class="p">[</span><span class="s2">"visit_id"</span><span class="p">]]</span> <span class="o">=</span> <span class="n">record</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Nível de triagem de V0004 após a validação:"</span><span class="p">,</span> <span class="n">checked</span><span class="p">[</span><span class="s2">"V0004"</span><span class="p">][</span><span class="s2">"triage_level"</span><span class="p">])</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Motivos de atraso, do mais ao menos frequente, e suas porcentagens acumuladas (o livro desenha o gráfico)</span>
+<span class="n">reasons</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">({</span><span class="s2">"radiograph"</span><span class="p">:</span> <span class="mi">31</span><span class="p">,</span> <span class="s2">"not suspected"</span><span class="p">:</span> <span class="mi">19</span><span class="p">,</span>
+                     <span class="s2">"late assessment"</span><span class="p">:</span> <span class="mi">14</span><span class="p">,</span> <span class="s2">"drug unavailable"</span><span class="p">:</span> <span class="mi">9</span><span class="p">,</span>
+                     <span class="s2">"venous access"</span><span class="p">:</span> <span class="mi">6</span><span class="p">,</span> <span class="s2">"other"</span><span class="p">:</span> <span class="mi">3</span><span class="p">})</span>
+<span class="n">cumulative</span> <span class="o">=</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">reasons</span><span class="o">.</span><span class="n">cumsum</span><span class="p">()</span> <span class="o">/</span> <span class="n">reasons</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Porcentagens acumuladas:"</span><span class="p">,</span> <span class="n">cumulative</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
 </pre></div>
 </div>
 </div>
@@ -8145,18 +8088,24 @@ Razão de idades, 80 anos contra 40 anos: 2.0 ; em meses: 2.0
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>V0004 triage_level não permitido: 6
-V0007 temp_c faltante
-V0008 age_years não permitido: 430
-V0010 temp_c faltante
-Para revisão: [('V0004', 'triage_level', '6'), ('V0008', 'age_years', '430')]
-Nível de triagem de V0004 após a validação: None
+<pre>Porcentagens acumuladas: [37.8, 61.0, 78.0, 89.0, 96.3, 100.0]
 </pre>
 </div>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b19a36b0">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3fe3db96">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.8-Histograma">3.8 Histograma<a class="anchor-link" href="#3.8-Histograma">¶</a></h3><p><em>Que forma a permanência toma?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c0067966">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8164,29 +8113,11 @@ Nível de triagem de V0004 após a validação: None
 <div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 9. Os resumos que a próxima seção relata</span>
-<span class="n">n</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">visits</span><span class="p">)</span>
-<span class="n">urgent</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="n">ambulance</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="n">admitted</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="n">fever_yes</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="n">fever_no</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">visits</span><span class="p">:</span>
-    <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">"triage_level"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"1"</span> <span class="ow">or</span> <span class="n">row</span><span class="p">[</span><span class="s2">"triage_level"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"2"</span><span class="p">:</span>
-        <span class="n">urgent</span> <span class="o">=</span> <span class="n">urgent</span> <span class="o">+</span> <span class="mi">1</span>
-    <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">"arrival_route"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"2"</span><span class="p">:</span>
-        <span class="n">ambulance</span> <span class="o">=</span> <span class="n">ambulance</span> <span class="o">+</span> <span class="mi">1</span>
-    <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">"admitted"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span><span class="p">:</span>
-        <span class="n">admitted</span> <span class="o">=</span> <span class="n">admitted</span> <span class="o">+</span> <span class="mi">1</span>
-    <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">"fever"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span><span class="p">:</span>
-        <span class="n">fever_yes</span> <span class="o">=</span> <span class="n">fever_yes</span> <span class="o">+</span> <span class="mi">1</span>
-    <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">"fever"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"no"</span><span class="p">:</span>
-        <span class="n">fever_no</span> <span class="o">=</span> <span class="n">fever_no</span> <span class="o">+</span> <span class="mi">1</span>
-<span class="n">known</span> <span class="o">=</span> <span class="n">fever_yes</span> <span class="o">+</span> <span class="n">fever_no</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Níveis de triagem 1 e 2:"</span><span class="p">,</span> <span class="n">urgent</span><span class="p">,</span> <span class="s2">"de"</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="s2">"atendimentos ="</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">urgent</span> <span class="o">/</span> <span class="n">n</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Ambulância direta:"</span><span class="p">,</span> <span class="n">ambulance</span><span class="p">,</span> <span class="s2">"de"</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="s2">"atendimentos ="</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">ambulance</span> <span class="o">/</span> <span class="n">n</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Internados:"</span><span class="p">,</span> <span class="n">admitted</span><span class="p">,</span> <span class="s2">"de"</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="s2">"atendimentos ="</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">admitted</span> <span class="o">/</span> <span class="n">n</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Febre:"</span><span class="p">,</span> <span class="n">fever_yes</span><span class="p">,</span> <span class="s2">"de"</span><span class="p">,</span> <span class="n">known</span><span class="p">,</span> <span class="s2">"atendimentos com temperatura registrada ="</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">fever_yes</span> <span class="o">/</span> <span class="n">known</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Contagens da permanência em classes de cinco dias: 1-5, 6-10 e assim por diante até 66 (o livro desenha o histograma)</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="n">counts</span><span class="p">,</span> <span class="n">limits</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">histogram</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">],</span> <span class="n">bins</span><span class="o">=</span><span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">67</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Contagens das seis primeiras classes:"</span><span class="p">,</span> <span class="n">counts</span><span class="p">[:</span><span class="mi">6</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
 </pre></div>
 </div>
 </div>
@@ -8199,17 +8130,488 @@ Nível de triagem de V0004 após a validação: None
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Níveis de triagem 1 e 2: 28 de 200 atendimentos = 14.0 %
-Ambulância direta: 32 de 200 atendimentos = 16.0 %
-Internados: 54 de 200 atendimentos = 27.0 %
-Febre: 44 de 196 atendimentos com temperatura registrada = 22.4 %
+<pre>Contagens das seis primeiras classes: [148, 93, 32, 10, 5, 5]
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1eed80e1">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b84724e6">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.9-Diagrama-de-ramo-e-folhas">3.9 Diagrama de ramo e folhas<a class="anchor-link" href="#3.9-Diagrama-de-ramo-e-folhas">¶</a></h3><p><em>Os próprios valores podem ser mostrados mantendo a forma?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e223e56e">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [8]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Diagrama de ramo e folhas das 30 primeiras pressões sistólicas: o ramo é a dezena, a folha é a unidade</span>
+<span class="n">values</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"sbp_mmhg"</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">30</span><span class="p">))</span>
+<span class="n">stems</span> <span class="o">=</span> <span class="p">{}</span>
+<span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="n">values</span><span class="p">:</span>
+    <span class="n">stem</span> <span class="o">=</span> <span class="n">value</span> <span class="o">//</span> <span class="mi">10</span>
+    <span class="k">if</span> <span class="n">stem</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">stems</span><span class="p">:</span>
+        <span class="n">stems</span><span class="p">[</span><span class="n">stem</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">stems</span><span class="p">[</span><span class="n">stem</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">value</span> <span class="o">%</span> <span class="mi">10</span><span class="p">)</span>
+
+<span class="c1"># 2. Uma linha por ramo</span>
+<span class="k">for</span> <span class="n">stem</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">stems</span><span class="p">):</span>
+    <span class="n">leaves</span> <span class="o">=</span> <span class="s2">""</span>
+    <span class="k">for</span> <span class="n">leaf</span> <span class="ow">in</span> <span class="n">stems</span><span class="p">[</span><span class="n">stem</span><span class="p">]:</span>
+        <span class="n">leaves</span> <span class="o">=</span> <span class="n">leaves</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">leaf</span><span class="p">)</span> <span class="o">+</span> <span class="s2">" "</span>
+    <span class="nb">print</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">stem</span><span class="p">)</span><span class="o">.</span><span class="n">rjust</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span> <span class="s2">"|"</span><span class="p">,</span> <span class="n">leaves</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>  9 | 3 7 
+ 10 | 5 
+ 11 | 1 7 
+ 12 | 0 3 3 4 5 6 6 7 8 9 
+ 13 | 3 3 4 6 7 9 
+ 14 | 0 0 4 6 7 
+ 15 | 0 5 9 
+ 16 | 1 
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4edef734">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.10-M%C3%A9dia-aritm%C3%A9tica">3.10 Média aritmética<a class="anchor-link" href="#3.10-M%C3%A9dia-aritm%C3%A9tica">¶</a></h3><p><em>Qual é o centro das permanências, medido pela média aritmética?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ce80139f">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Permanência média: os dez primeiros pacientes (cálculo manual) e os 300 pacientes</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Média das dez primeiras permanências:"</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="s2">"dias; das 300 permanências:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"dias"</span><span class="p">)</span>
+
+<span class="c1"># 2. Por enfermaria: a média simples das médias das enfermarias contra a média ponderada (a média da coorte)</span>
+<span class="n">wards</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"ward"</span><span class="p">)[</span><span class="s2">"los_days"</span><span class="p">]</span><span class="o">.</span><span class="n">agg</span><span class="p">([</span><span class="s2">"count"</span><span class="p">,</span> <span class="s2">"mean"</span><span class="p">])</span>
+<span class="n">weighted</span> <span class="o">=</span> <span class="p">(</span><span class="n">wards</span><span class="p">[</span><span class="s2">"count"</span><span class="p">]</span> <span class="o">*</span> <span class="n">wards</span><span class="p">[</span><span class="s2">"mean"</span><span class="p">])</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="n">wards</span><span class="p">[</span><span class="s2">"count"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Média simples das médias das enfermarias:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">wards</span><span class="p">[</span><span class="s2">"mean"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"dias; média ponderada:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">weighted</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"dias"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Média das dez primeiras permanências: 5.8 dias; das 300 permanências: 7.75 dias
+Média simples das médias das enfermarias: 8.44 dias; média ponderada: 7.75 dias
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=af07a7cc">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.11-Mediana">3.11 Mediana<a class="anchor-link" href="#3.11-Mediana">¶</a></h3><p><em>Qual é a mediana da permanência, e ela resiste a valores incomuns?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f9641b32">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Mediana da permanência: os dez primeiros pacientes (cálculo manual) e os 300 pacientes</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Mediana das dez primeiras permanências:"</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span><span class="o">.</span><span class="n">median</span><span class="p">(),</span> <span class="s2">"dias; das 300 permanências:"</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span><span class="o">.</span><span class="n">median</span><span class="p">(),</span> <span class="s2">"dias"</span><span class="p">)</span>
+
+<span class="c1"># 2. Um erro de digitação em uma cópia da coluna: 620 dias digitados no lugar de 62</span>
+<span class="n">typo</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="mi">62</span><span class="p">,</span> <span class="mi">620</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Com o erro de digitação: média"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">typo</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"dias; mediana"</span><span class="p">,</span> <span class="n">typo</span><span class="o">.</span><span class="n">median</span><span class="p">(),</span> <span class="s2">"dias"</span><span class="p">)</span>
+
+<span class="c1"># 3. Pacientes cujas permanências são menores que a média</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Pacientes com permanência menor que a média:"</span><span class="p">,</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span> <span class="o">&lt;</span> <span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Mediana das dez primeiras permanências: 5.5 dias; das 300 permanências: 6.0 dias
+Com o erro de digitação: média 9.61 dias; mediana 6.0 dias
+Pacientes com permanência menor que a média: 196
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0e5d0ce0">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.12-Gr%C3%A1fico-de-linhas">3.12 Gráfico de linhas<a class="anchor-link" href="#3.12-Gr%C3%A1fico-de-linhas">¶</a></h3><p><em>Como as internações variaram ao longo dos doze meses?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=fdd597f7">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [11]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Internações em cada mês de 2025 e sua mediana (o livro desenha o gráfico de linhas)</span>
+<span class="n">month</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_datetime</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"admitted_on"</span><span class="p">])</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">month</span>
+<span class="n">monthly</span> <span class="o">=</span> <span class="n">month</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">sort_index</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Internações por mês, de janeiro a dezembro:"</span><span class="p">,</span> <span class="n">monthly</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Mediana das doze contagens mensais:"</span><span class="p">,</span> <span class="n">monthly</span><span class="o">.</span><span class="n">median</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Internações por mês, de janeiro a dezembro: [39, 40, 32, 16, 7, 14, 8, 19, 13, 29, 33, 50]
+Mediana das doze contagens mensais: 24.0
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e2dac832">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.13-Moda">3.13 Moda<a class="anchor-link" href="#3.13-Moda">¶</a></h3><p><em>Qual valor ocorre com mais frequência?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ab50aca6">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. A moda da enfermaria e da permanência (um método que devolve todos os valores empatados na maior frequência)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Enfermaria modal:"</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ward"</span><span class="p">]</span><span class="o">.</span><span class="n">mode</span><span class="p">()</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span> <span class="s2">"; permanência modal:"</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span><span class="o">.</span><span class="n">mode</span><span class="p">()</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span> <span class="s2">"dias"</span><span class="p">)</span>
+
+<span class="c1"># 2. A moda de uma variável medida com precisão contra a sua mediana</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Pressão sistólica modal:"</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"sbp_mmhg"</span><span class="p">]</span><span class="o">.</span><span class="n">mode</span><span class="p">()</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span> <span class="s2">"mmHg; mediana:"</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"sbp_mmhg"</span><span class="p">]</span><span class="o">.</span><span class="n">median</span><span class="p">(),</span> <span class="s2">"mmHg"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Enfermaria modal: ['medicine'] ; permanência modal: [3] dias
+Pressão sistólica modal: [133] mmHg; mediana: 126.0 mmHg
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=87091e91">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.14-Quantis:-quartis,-decis-e-percentis">3.14 Quantis: quartis, decis e percentis<a class="anchor-link" href="#3.14-Quantis:-quartis,-decis-e-percentis">¶</a></h3><p><em>Quais valores dividem as permanências em quartos e décimos?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=90f4968b">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Quartis e percentil 90 das dez primeiras permanências (cálculo manual)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Dez primeiras permanências - quartil 1, quartil 3 e percentil 90:"</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span><span class="o">.</span><span class="n">quantile</span><span class="p">([</span><span class="mf">0.25</span><span class="p">,</span> <span class="mf">0.75</span><span class="p">,</span> <span class="mf">0.90</span><span class="p">])</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+
+<span class="c1"># 2. Os percentis 10, 25, 50, 75 e 90 das 300 permanências</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"300 permanências - percentis 10, 25, 50, 75 e 90:"</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span><span class="o">.</span><span class="n">quantile</span><span class="p">([</span><span class="mf">0.10</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mf">0.50</span><span class="p">,</span> <span class="mf">0.75</span><span class="p">,</span> <span class="mf">0.90</span><span class="p">])</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Dez primeiras permanências - quartil 1, quartil 3 e percentil 90: [4.0, 7.75, 11.0]
+300 permanências - percentis 10, 25, 50, 75 e 90: [2.0, 3.0, 6.0, 9.25, 14.0]
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=07924b93">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.15-Boxplot-e-outliers">3.15 Boxplot e outliers<a class="anchor-link" href="#3.15-Boxplot-e-outliers">¶</a></h3><p><em>Quais permanências são outliers?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=da2faf06">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Quartis, intervalo interquartil e as duas cercas (1,5 e 3 vezes o intervalo interquartil acima do terceiro quartil)</span>
+<span class="n">los</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span>
+<span class="n">q1</span> <span class="o">=</span> <span class="n">los</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="mf">0.25</span><span class="p">)</span>
+<span class="n">q3</span> <span class="o">=</span> <span class="n">los</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="mf">0.75</span><span class="p">)</span>
+<span class="n">iqr</span> <span class="o">=</span> <span class="n">q3</span> <span class="o">-</span> <span class="n">q1</span>
+<span class="n">upper</span> <span class="o">=</span> <span class="n">q3</span> <span class="o">+</span> <span class="mf">1.5</span> <span class="o">*</span> <span class="n">iqr</span>
+<span class="n">extreme</span> <span class="o">=</span> <span class="n">q3</span> <span class="o">+</span> <span class="mi">3</span> <span class="o">*</span> <span class="n">iqr</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Intervalo interquartil:"</span><span class="p">,</span> <span class="n">iqr</span><span class="p">,</span> <span class="s2">"dias; cerca inferior:"</span><span class="p">,</span> <span class="n">q1</span> <span class="o">-</span> <span class="mf">1.5</span> <span class="o">*</span> <span class="n">iqr</span><span class="p">,</span> <span class="s2">"dias; cerca superior:"</span><span class="p">,</span> <span class="n">upper</span><span class="p">,</span> <span class="s2">"dias; cerca extrema:"</span><span class="p">,</span> <span class="n">extreme</span><span class="p">,</span> <span class="s2">"dias"</span><span class="p">)</span>
+
+<span class="c1"># 2. O bigode superior e as permanências sinalizadas</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Maior permanência dentro da cerca:"</span><span class="p">,</span> <span class="n">los</span><span class="p">[</span><span class="n">los</span> <span class="o">&lt;=</span> <span class="n">upper</span><span class="p">]</span><span class="o">.</span><span class="n">max</span><span class="p">(),</span> <span class="s2">"dias"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Permanências além da cerca superior:"</span><span class="p">,</span> <span class="p">(</span><span class="n">los</span> <span class="o">&gt;</span> <span class="n">upper</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="s2">"; além da cerca extrema:"</span><span class="p">,</span> <span class="p">(</span><span class="n">los</span> <span class="o">&gt;</span> <span class="n">extreme</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Intervalo interquartil: 6.25 dias; cerca inferior: -6.375 dias; cerca superior: 18.625 dias; cerca extrema: 28.0 dias
+Maior permanência dentro da cerca: 18 dias
+Permanências além da cerca superior: 23 ; além da cerca extrema: 8
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4ce0630c">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.21-Assimetria">3.21 Assimetria<a class="anchor-link" href="#3.21-Assimetria">¶</a></h3><p><em>A distribuição é simétrica?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a0944f11">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Assimetria (ajustada para amostras) de três variáveis: positiva para cauda direita mais longa, negativa para cauda esquerda mais longa</span>
+<span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"los_days"</span><span class="p">,</span> <span class="s2">"spo2_pct"</span><span class="p">,</span> <span class="s2">"sbp_mmhg"</span><span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Assimetria de"</span><span class="p">,</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">":"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="n">name</span><span class="p">]</span><span class="o">.</span><span class="n">skew</span><span class="p">(),</span> <span class="mi">2</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Assimetria de los_days: 3.16
+Assimetria de spo2_pct: -1.42
+Assimetria de sbp_mmhg: -0.06
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=45d1d105">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.22-Curtose">3.22 Curtose<a class="anchor-link" href="#3.22-Curtose">¶</a></h3><p><em>Quão pesadas são as caudas?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=fb1061e2">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Curtose em excesso (ajustada para amostras) das mesmas três variáveis: zero para a distribuição normal</span>
+<span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"los_days"</span><span class="p">,</span> <span class="s2">"spo2_pct"</span><span class="p">,</span> <span class="s2">"sbp_mmhg"</span><span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Curtose em excesso de"</span><span class="p">,</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">":"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="n">name</span><span class="p">]</span><span class="o">.</span><span class="n">kurt</span><span class="p">(),</span> <span class="mi">2</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Curtose em excesso de los_days: 14.23
+Curtose em excesso de spo2_pct: 2.54
+Curtose em excesso de sbp_mmhg: -0.24
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=813e3d20">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.23-Tabela-1:-descrevendo-a-amostra">3.23 Tabela 1: descrevendo a amostra<a class="anchor-link" href="#3.23-Tabela-1:-descrevendo-a-amostra">¶</a></h3><p><em>Como a coorte inteira é descrita na primeira tabela do manuscrito?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=90f38bda">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Valores não faltantes e resumo das colunas numéricas da Tabela 1</span>
+<span class="n">cols</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"age_years"</span><span class="p">,</span> <span class="s2">"sex"</span><span class="p">,</span> <span class="s2">"severity"</span><span class="p">,</span> <span class="s2">"comorbidities"</span><span class="p">,</span> <span class="s2">"sbp_mmhg"</span><span class="p">,</span> <span class="s2">"spo2_pct"</span><span class="p">,</span> <span class="s2">"crp_mg_l"</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Valores não faltantes de cada coluna:"</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="n">cols</span><span class="p">]</span><span class="o">.</span><span class="n">count</span><span class="p">()</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="n">cols</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
+
+<span class="c1"># 2. Contagens e porcentagens das categorias</span>
+<span class="n">sex_counts</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"sex"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">reindex</span><span class="p">([</span><span class="s2">"F"</span><span class="p">,</span> <span class="s2">"M"</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Sexo (F, M): contagens"</span><span class="p">,</span> <span class="n">sex_counts</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span> <span class="s2">"; porcentagens"</span><span class="p">,</span> <span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">sex_counts</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">))</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+<span class="n">severity_counts</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"severity"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">reindex</span><span class="p">([</span><span class="s2">"low"</span><span class="p">,</span> <span class="s2">"moderate"</span><span class="p">,</span> <span class="s2">"high"</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Gravidade (baixa, moderada, alta): contagens"</span><span class="p">,</span> <span class="n">severity_counts</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span> <span class="s2">"; porcentagens"</span><span class="p">,</span> <span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">severity_counts</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">))</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Valores não faltantes de cada coluna: [300, 300, 300, 300, 300, 300, 300]
+       age_years  comorbidities  sbp_mmhg  spo2_pct  crp_mg_l
+count      300.0          300.0     300.0     300.0     300.0
+mean        68.5            2.0     126.1      95.2     108.7
+std         13.8            1.4      18.8       3.5     112.0
+min         31.0            0.0      73.0      80.0       8.0
+25%         59.0            1.0     114.0      94.0      42.0
+50%         69.0            2.0     126.0      96.0      73.5
+75%         78.0            3.0     139.0      98.0     132.8
+max         97.0            6.0     172.0     100.0     982.0
+Sexo (F, M): contagens [134, 166] ; porcentagens [44.7, 55.3]
+Gravidade (baixa, moderada, alta): contagens [97, 129, 74] ; porcentagens [32.3, 43.0, 24.7]
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2c515e5b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8220,282 +8622,18 @@ Febre: 44 de 196 atendimentos com temperatura registrada = 22.4 %
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c4417acd">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1703195e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.9-Exerc%C3%ADcio-1.-Um-registro-de-insufici%C3%AAncia-card%C3%ADaca">2.9 Exercício 1. Um registro de insuficiência cardíaca<a class="anchor-link" href="#2.9-Exerc%C3%ADcio-1.-Um-registro-de-insufici%C3%AAncia-card%C3%ADaca">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-1.-Destino-de-alta">3.25 Exercício 1. Destino de alta<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-1.-Destino-de-alta">¶</a></h3>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4eb01e5f">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>A unidade de observação é um paciente inscrito; cada linha é um paciente. As
-variáveis são sexo, classe funcional, fração de ejeção, número de internações e
-data de inscrição. Registro é um identificador: distingue as linhas e não mede
-nada. Ambulatório tem o valor Cardiologia nas quatro linhas, portanto é uma
-constante neste conjunto de dados e não distingue um paciente de outro.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=93da8158">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.9-Exerc%C3%ADcio-2.-Cinco-colunas-em-um-laborat%C3%B3rio">2.9 Exercício 2. Cinco colunas em um laboratório<a class="anchor-link" href="#2.9-Exerc%C3%ADcio-2.-Cinco-colunas-em-um-laborat%C3%B3rio">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1a03bb51">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>O número de acesso é um identificador. Tipo de espécime, grau de hemólise e
-rejeição são variáveis qualitativas: seus valores são categorias. A concentração
-de potássio é uma variável quantitativa: resulta de uma medição.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1e517b60">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.9-Exerc%C3%ADcio-3.-Contando-tipos-de-esp%C3%A9cime">2.9 Exercício 3. Contando tipos de espécime<a class="anchor-link" href="#2.9-Exerc%C3%ADcio-3.-Contando-tipos-de-esp%C3%A9cime">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=320bc788">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>O denominador são os 500 espécimes recebidos naquela semana. O sangue responde por
-$320/500=64\%$, a urina por $140/500=28\%$ e os outros espécimes por $40/500=8\%$.
-As três proporções somam 100%. O tipo de espécime é nominal, então os códigos 1, 2
-e 3 são nomes. A média deles, $(320\times1+140\times2+40\times3)/500=1{,}44$,
-mudaria se os códigos fossem reatribuídos com os mesmos espécimes. Ela descreve a
-numeração escolhida pelo sistema.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=31244f3b">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.9-Exerc%C3%ADcio-4.-Classe-funcional-em-uma-coorte">2.9 Exercício 4. Classe funcional em uma coorte<a class="anchor-link" href="#2.9-Exerc%C3%ADcio-4.-Classe-funcional-em-uma-coorte">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9a5e1299">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>A classe funcional é qualitativa em escala ordinal: as quatro classes têm uma
-ordem, e as distâncias entre elas não são definidas. As classes III ou IV somam
-$45+15=60$ pacientes, ou $60/150=40\%$. A escala não permite afirmar que um
-paciente da classe IV é duas vezes mais limitado que um da classe II, nem que o
-passo de I para II equivale ao passo de III para IV.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8d287a96">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.9-Exerc%C3%ADcio-5.-Duas-codifica%C3%A7%C3%B5es-da-dor">2.9 Exercício 5. Duas codificações da dor<a class="anchor-link" href="#2.9-Exerc%C3%ADcio-5.-Duas-codifica%C3%A7%C3%B5es-da-dor">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1c799ef5">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Com os códigos 0, 1, 2, 3, a enfermaria A dá $(0+0+3+3)/4=1{,}5$ e a enfermaria B
-dá $(1+2+2+2)/4=1{,}75$, então a enfermaria B parece ter mais dor. Com os códigos
-0, 1, 2, 10, a enfermaria A dá $(0+0+10+10)/4=5{,}0$ e a B dá de novo 1,75, então a
-A parece ter mais dor. As duas codificações respeitam a ordem das categorias, e a
-comparação se inverte. Contagens e proporções não dependem da codificação: na
-enfermaria A, dois dos quatro pacientes tiveram dor intensa e dois não tiveram
-nenhuma; na B, nenhum teve dor intensa e todos os quatro tiveram alguma dor.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b5a765c9">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.9-Exerc%C3%ADcio-6.-Afirma%C3%A7%C3%B5es-com-e-sem-significado">2.9 Exercício 6. Afirmações com e sem significado<a class="anchor-link" href="#2.9-Exerc%C3%ADcio-6.-Afirma%C3%A7%C3%B5es-com-e-sem-significado">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f533213e">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>(a) Tem significado: a concentração está em escala de razão, e zero significa ausência de potássio.
-(b) Não tem significado: graus Celsius formam uma escala intervalar com zero arbitrário.
-(c) Tem significado: as datas estão em escala intervalar, e a afirmação é uma diferença.
-(d) Tem significado: uma duração está em escala de razão.
-(e) Não tem significado: o nível de triagem é ordinal, e seus dígitos são rótulos ordenados.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=144f7ad6">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.9-Exerc%C3%ADcio-7.-Diferen%C3%A7as-e-quocientes-em-duas-unidades">2.9 Exercício 7. Diferenças e quocientes em duas unidades<a class="anchor-link" href="#2.9-Exerc%C3%ADcio-7.-Diferen%C3%A7as-e-quocientes-em-duas-unidades">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7b6f6256">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Em Celsius, o aumento do primeiro ao terceiro paciente é $39{,}5-36{,}5=3{,}0$ e
-do primeiro ao segundo $37{,}5-36{,}5=1{,}0$, com quociente 3. Em Fahrenheit os
-valores são 97,7, 99,5 e 103,1; os aumentos são 5,4 e 1,8, e o quociente é de novo
-3. O quociente entre o terceiro e o primeiro valor é $39{,}5/36{,}5\approx1{,}082$
-em Celsius e $103{,}1/97{,}7\approx1{,}055$ em Fahrenheit. Isto decorre dos zeros arbitrários das escalas Celsius e Fahrenheit: as razões entre diferenças se preservam, e as razões entre valores não.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a5425ddf">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.9-Exerc%C3%ADcio-8.-Discreto-ou-cont%C3%ADnuo">2.9 Exercício 8. Discreto ou contínuo<a class="anchor-link" href="#2.9-Exerc%C3%ADcio-8.-Discreto-ou-cont%C3%ADnuo">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ed62aee1">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>O número de medicamentos e o número de quedas são discretos: resultam de
-contagem. Peso, pressão arterial sistólica e creatinina sérica são contínuos:
-resultam de medição, e um instrumento mais fino distinguiria valores intermediários.
-Uma pressão arterial registrada ao múltiplo de 2 mmHg mais próximo é um
-número inteiro por construção, e a variável continua sendo contínua. A regra de registro limita os
-valores armazenados; não altera a natureza da quantidade.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e4480fc8">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.9-Exerc%C3%ADcio-9.-%C3%8Dndice-de-massa-corporal-e-obesidade">2.9 Exercício 9. Índice de massa corporal e obesidade<a class="anchor-link" href="#2.9-Exerc%C3%ADcio-9.-%C3%8Dndice-de-massa-corporal-e-obesidade">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=29991c6d">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>O quadrado da altura é $1{,}80^2=3{,}24$. Os índices são $96{,}9/3{,}24\approx29{,}9$,
-$97{,}5/3{,}24\approx30{,}1$ e $145{,}8/3{,}24=45{,}0$. Pela definição da clínica, o primeiro
-paciente não é obeso e os outros dois são. Os dois primeiros pacientes são os mais
-parecidos no índice, com diferença de 0,2, e ficam em categorias diferentes. O
-segundo e o terceiro são parecidos na categoria e diferem em 14,9. O índice é uma
-variável quantitativa derivada em escala de razão. A situação de obesidade é uma
-variável binária derivada em escala nominal.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=78e4e813">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.9-Exerc%C3%ADcio-10.-Uma-idade-registrada-em-grupos">2.9 Exercício 10. Uma idade registrada em grupos<a class="anchor-link" href="#2.9-Exerc%C3%ADcio-10.-Uma-idade-registrada-em-grupos">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3612cb19">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>O registro não pode fornecer a proporção com 70 anos ou mais. O grupo de 65 e mais
-contém esses pacientes junto com os de 65 a 69 anos, e nada no registro os separa.
-Deveria ter sido registrada a idade em anos, ou a data de nascimento junto com a data do registro; qualquer
-agrupamento de idades em anos poderia então ter sido derivado. A categorização vai do registro mais fino
-para o mais grosseiro e não pode ser invertida.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7e6964aa">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.9-Exerc%C3%ADcio-11.-Um-dicion%C3%A1rio-de-dados-para-o-registro">2.9 Exercício 11. Um dicionário de dados para o registro<a class="anchor-link" href="#2.9-Exerc%C3%ADcio-11.-Um-dicion%C3%A1rio-de-dados-para-o-registro">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9a47d3d6">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=548faad8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8504,109 +8642,522 @@ para o mais grosseiro e não pode ser invertida.</p>
 <table>
 <thead>
 <tr>
-<th>Variável</th>
-<th>Tipo</th>
-<th>Escala</th>
-<th>Valores ou unidade</th>
+<th>Destino</th>
+<th>$F_i$</th>
+<th>$Fr_i$ (%)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Registro</td>
-<td>identificador</td>
-<td></td>
-<td>um por paciente</td>
+<td>Casa</td>
+<td>52</td>
+<td>65,00</td>
 </tr>
 <tr>
-<td>Ambulatório</td>
-<td>qualitativa</td>
-<td>nominal</td>
-<td>constante neste arquivo (Cardiologia em todas as linhas)</td>
+<td>Casa com apoio de enfermagem</td>
+<td>14</td>
+<td>17,50</td>
 </tr>
 <tr>
-<td>Sexo</td>
-<td>qualitativa, binária</td>
-<td>nominal</td>
-<td>F, M</td>
+<td>Unidade de reabilitação</td>
+<td>9</td>
+<td>11,25</td>
 </tr>
 <tr>
-<td>Classe</td>
-<td>qualitativa</td>
-<td>ordinal</td>
-<td>I, II, III, IV</td>
+<td>Instituição de longa permanência</td>
+<td>5</td>
+<td>6,25</td>
 </tr>
 <tr>
-<td>FE</td>
-<td>quantitativa, contínua</td>
-<td>razão</td>
-<td>percentual, 0 a 100</td>
-</tr>
-<tr>
-<td>Internações</td>
-<td>quantitativa, discreta</td>
-<td>razão</td>
-<td>0, 1, 2, ... no ano anterior</td>
-</tr>
-<tr>
-<td>Inscrição</td>
-<td>quantitativa</td>
-<td>intervalar</td>
-<td>data de calendário</td>
+<td>Total</td>
+<td>80</td>
+<td>100,00</td>
 </tr>
 </tbody>
 </table>
+<p>A variável é nominal: os destinos não têm uma ordem imposta pelos dados.
+As frequências absoluta e relativa fazem sentido. As colunas acumuladas não,
+porque mudariam com a ordem arbitrária das linhas.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a4257bbd">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ab4da1e8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.9-Exerc%C3%ADcio-12.-Dor-e-atendimentos-anteriores-no-registro-da-triagem">2.9 Exercício 12. Dor e atendimentos anteriores no registro da triagem<a class="anchor-link" href="#2.9-Exerc%C3%ADcio-12.-Dor-e-atendimentos-anteriores-no-registro-da-triagem">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-2.-Atendimentos-no-pronto-socorro">3.25 Exercício 2. Atendimentos no pronto-socorro<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-2.-Atendimentos-no-pronto-socorro">¶</a></h3>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=52ace081">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1fb22bb3">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>As contagens na ordem da escala são 38, 80, 51 e 31 para nenhuma, leve,
-moderada e intensa. Dor pelo menos moderada foi registrada em $51+31=82$ dos 200
-atendimentos, ou 41%. Após a conversão com <code>int</code>, 29 atendimentos foram de
-pacientes com três ou mais atendimentos nos 12 meses anteriores, ou 14,5%.</p>
+<p>(a) As frequências absolutas 12, 11, 8, 5, 3, 1 resultam em frequências relativas de 30,0; 27,5;
+20,0; 12,5; 7,5 e 2,5%, frequências acumuladas de 12, 23, 31, 36, 39, 40 e
+porcentagens acumuladas de 30,0; 57,5; 77,5; 90,0; 97,5; 100. Dois ou mais atendimentos:
+$8+5+3+1=17$ pacientes, $17/40=42{,}5\%$, o que é também $100-57{,}5$. (b) A média é
+$(0\times12+1\times11+2\times8+3\times5+4\times3+6\times1)/40=60/40=1{,}5$ atendimento.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=28b4f859">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7f35d660">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-3.-Tempos-porta-agulha">3.25 Exercício 3. Tempos porta-agulha<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-3.-Tempos-porta-agulha">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0138a21a">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>A expressão de Sturges dá $k=1+3{,}322\times\log_{10}30\approx5{,}9$, cerca de seis
+classes; a amplitude é $118-18=100$ minutos, então $h\approx17$. Classes de 20 minutos
+de largura a partir de 0 são mais fáceis de ler e resultam em seis classes:</p>
+<table>
+<thead>
+<tr>
+<th>Minutos</th>
+<th>$F_i$</th>
+<th>$Fr_i$ (%)</th>
+<th>$Fac_i$</th>
+<th>$Frac_i$ (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$[0;20)$</td>
+<td>1</td>
+<td>3,33</td>
+<td>1</td>
+<td>3,33</td>
+</tr>
+<tr>
+<td>$[20;40)$</td>
+<td>12</td>
+<td>40,00</td>
+<td>13</td>
+<td>43,33</td>
+</tr>
+<tr>
+<td>$[40;60)$</td>
+<td>10</td>
+<td>33,33</td>
+<td>23</td>
+<td>76,67</td>
+</tr>
+<tr>
+<td>$[60;80)$</td>
+<td>4</td>
+<td>13,33</td>
+<td>27</td>
+<td>90,00</td>
+</tr>
+<tr>
+<td>$[80;100)$</td>
+<td>2</td>
+<td>6,67</td>
+<td>29</td>
+<td>96,67</td>
+</tr>
+<tr>
+<td>$[100;120)$</td>
+<td>1</td>
+<td>3,33</td>
+<td>30</td>
+<td>100,00</td>
+</tr>
+</tbody>
+</table>
+<p>Menos de 60 minutos: 23 de 30 pacientes, 76,67%. Outras larguras arredondadas são aceitáveis
+se os limites e a regra para as fronteiras forem declarados.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=aee80c3f">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-4.-Escolha-do-gr%C3%A1fico">3.25 Exercício 4. Escolha do gráfico<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-4.-Escolha-do-gr%C3%A1fico">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f87f34de">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>(a) Grupo sanguíneo: nominal, gráfico de barras ordenado por frequência. Sódio sérico: contínuo,
+histograma. Causas de incidentes com
+medicamentos: nominal, com o objetivo de definir prioridades, gráfico de Pareto. Classe funcional:
+ordinal, gráfico de barras na ordem I a IV.
+(b) Quedas por mês ao longo de três anos: uma quantidade observada em ordem temporal,
+gráfico de linhas com a mediana como referência.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8ded3eb6">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-5.-Cirurgias-canceladas">3.25 Exercício 5. Cirurgias canceladas<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-5.-Cirurgias-canceladas">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=daeba212">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Em ordem decrescente: sem leito 46 (38,3%), paciente sem condições clínicas 28 (acumulado 61,7%),
+lista excedida 22 (80,0%), paciente não compareceu 12 (90,0%), equipamento 9
+(97,5%), outros 3 (100%). As três primeiras causas respondem por 96 dos 120
+cancelamentos, 80%. A disponibilidade de leitos sozinha responde por mais de um terço e
+merece investigação. A escolha de uma intervenção exige também o dano causado,
+a possibilidade de prevenção, a viabilidade e os recursos necessários; a frequência por si só não
+estabelece a melhor primeira ação.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=36f24d61">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-6.-Quedas-mensais">3.25 Exercício 6. Quedas mensais<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-6.-Quedas-mensais">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=077b652b">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Ordenar as 24 contagens destrói sua ordem no tempo, que é a informação de que uma
+equipe de qualidade precisa: se as quedas aumentaram, diminuíram ou mudaram após uma intervenção.
+A exibição apropriada é um gráfico de linhas das contagens em ordem de calendário, um gráfico
+de sequência (run chart), com a mediana da série como linha de referência horizontal.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4921dde3">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-7.-Pot%C3%A1ssio">3.25 Exercício 7. Potássio<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-7.-Pot%C3%A1ssio">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7c001b02">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>A soma é 39,9, então a média é $39{,}9/9\approx4{,}43$ mmol/L. Em ordem: 3,8; 3,9;
+4,0; 4,0; 4,1; 4,2; 4,4; 4,6; 6,9; a mediana é o quinto valor, 4,1, e a
+moda é 4,0. Sem o resultado hemolisado, a média é $33{,}0/8\approx4{,}12$ e a
+mediana é $(4{,}0+4{,}1)/2=4{,}05$. Excluir o resultado rejeitado pelo laboratório deslocou a média em 0,31 mmol/L e
+a mediana em 0,05. A exclusão segue a avaliação do laboratório, e não apenas o valor;
+a hemólise, por si só, não determina o verdadeiro potássio do paciente.
+Registre o motivo e obtenha uma medida válida, em vez de substituí-lo pela média.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6be4dcbe">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-8.-Uma-rede-de-hospitais">3.25 Exercício 8. Uma rede de hospitais<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-8.-Uma-rede-de-hospitais">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=28966cb2">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>A média ponderada é
+$(1.800\times4{,}2+600\times6{,}5+200\times9{,}8)/2.600=13.420/2.600\approx5{,}16$
+dias. A média simples, $(4{,}2+6{,}5+9{,}8)/3\approx6{,}83$ dias, dá ao hospital C, com
+200 altas, a mesma influência do hospital A, com 1.800. Cada produto
+$n_j\bar{x}_j$ corresponde aos leitos-dia de um hospital, e a média da rede é o total de
+leitos-dia sobre o total de altas.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8d50d662">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-9.-Taxa-de-ocupa%C3%A7%C3%A3o-e-leitos-dia-por-sa%C3%ADda">3.25 Exercício 9. Taxa de ocupação e leitos-dia por saída<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-9.-Taxa-de-ocupa%C3%A7%C3%A3o-e-leitos-dia-por-sa%C3%ADda">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=59e0aad2">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Os leitos-dia disponíveis são $500\times31=15.500$. A taxa de ocupação é
+$12.400/15.500=0{,}80$, ou 80%. Os leitos-dia por saída são $12.400/1.550=8{,}0$
+dias por saída nesse mês. Essa razão do período não é necessariamente a média das
+permanências completas dos 1.550 pacientes que saíram. Um paciente admitido antes do
+mês contribui ao numerador apenas com os leitos-dia deste mês, enquanto um ainda
+internado no fim do mês contribui com leitos-dia sem uma saída. Para usar
+$n\bar{x}=\sum x$, o numerador precisa ser as permanências completas exatamente dos
+pacientes contados no denominador. A taxa de ocupação e a razão do período continuam
+calculadas de forma válida; suas definições operacionais respondem a perguntas diferentes.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=264a02f2">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-10.-Quartis-e-cercas">3.25 Exercício 10. Quartis e cercas<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-10.-Quartis-e-cercas">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f3ba2207">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Com $n=30$: a mediana tem posição $29\times0{,}5+1=15{,}5$, entre 41 e 42, então
+$Md=41{,}5$ minutos. $Q_1$: $h=8{,}25$, entre 33 e 34, $Q_1=33{,}25$. $Q_3$:
+$h=22{,}75$, entre 55 e 58, $Q_3=55+0{,}75\times3=57{,}25$. $IQR=24$. Cercas:
+$33{,}25-36=-2{,}75$ e $57{,}25+36=93{,}25$; cerca extrema $57{,}25+72=129{,}25$. Os
+candidatos são 96 e 118 minutos, ambos moderados. A haste superior termina em 83.
+Os dois valores são conferidos com os registros. Se estiverem corretos, permanecem:
+são os pacientes com quem o serviço mais precisa aprender.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=50a681d8">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-11.-Uma-meta-como-percentil">3.25 Exercício 11. Uma meta como percentil<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-11.-Uma-meta-como-percentil">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7c498099">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>A meta diz que o percentil 90 do tempo porta-agulha deve ser de no máximo
+60 minutos. $P_{90}$ tem posição $29\times0{,}9+1=27{,}1$, entre 75 e 83:
+$P_{90}=75+0{,}1\times8=75{,}8$ minutos. A meta não foi cumprida: a verificação direta dá
+$23/30=76{,}67\%$ tratados em até 60 minutos. Para metas operacionais, use essa
+contagem como regra de decisão. Com amostras pequenas, o $P_{90}$ interpolado não precisa
+dar exatamente a mesma decisão de fronteira que exigir pelo menos 90% das
+observações abaixo de um ponto de corte.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=222c43a6">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-12.-Vari%C3%A2ncia-%C3%A0-m%C3%A3o">3.25 Exercício 12. Variância à mão<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-12.-Vari%C3%A2ncia-%C3%A0-m%C3%A3o">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=22216a0e">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>A média é $780/6=130$ mmHg. Os desvios são $-12;-6;0;6;12;0$ e seus
+quadrados somam $144+36+0+36+144+0=360$. Então
+$s^2=360/5=72$ mmHg$^2$ e $s=\sqrt{72}\approx8{,}49$ mmHg.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b1253d56">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-13.-Um-$%5Cpm$-amb%C3%ADguo">3.25 Exercício 13. Um $\pm$ ambíguo<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-13.-Um-$%5Cpm$-amb%C3%ADguo">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=68808059">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Se 0,3 é o erro padrão, $s=SE\times\sqrt{n}=0{,}3\times10=3{,}0$ g/dL.
+Se é o desvio padrão, a dispersão é 0,3 g/dL. As duas leituras são
+aritmeticamente possíveis; nem o tamanho amostral nem a média relatada resolvem
+o rótulo ausente. Os autores devem identificar explicitamente a estatística, por
+exemplo “média 12,2 g/dL (DP 3,0)” se 0,3 era o erro padrão, ou “média 12,2 g/dL
+(DP 0,3)” se era o DP. Nenhuma afirmação sobre uma porcentagem dentro desses limites se
+justifica sem uma suposição distribucional. Um intervalo de confiança de 95%
+expressaria a incerteza sobre a média populacional; o DP descreve a
+variação entre os pacientes observados. Relatar um não substitui o outro.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5509ad51">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-14.-Precis%C3%A3o-relativa">3.25 Exercício 14. Precisão relativa<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-14.-Precis%C3%A3o-relativa">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2a320670">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>$CV_1=100\times0{,}12/2{,}40=5{,}0\%$ e $CV_2=100\times0{,}30/7{,}50=4{,}0\%$. O método 2 tem
+o maior desvio padrão e é o mais preciso em termos relativos. Os graus
+Celsius formam uma escala intervalar: a conversão para Fahrenheit altera a média por
+multiplicação e adição, e o desvio padrão apenas por multiplicação, de modo que o
+coeficiente muda com a unidade e não descreve nenhuma propriedade dos pacientes.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=19a4aae5">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-15.-Assimetria-a-partir-de-resumos-hipot%C3%A9ticos">3.25 Exercício 15. Assimetria a partir de resumos hipotéticos<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-15.-Assimetria-a-partir-de-resumos-hipot%C3%A9ticos">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=84ad6d2a">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>A média, 42 dias, está 7 dias acima da mediana, 35. O terceiro quartil está 20 dias acima
+da mediana e o primeiro, 13 dias abaixo. As duas comparações sugerem assimetria à direita.
+Os autores devem começar pela mediana e pelos quartis, 35 dias [22; 55]. A média continua
+relevante para os leitos-dia. Sem os dados, os resumos apenas sugerem a forma.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c877e63b">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-16.-Prote%C3%ADna-C-reativa">3.25 Exercício 16. Proteína C reativa<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-16.-Prote%C3%ADna-C-reativa">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=84230587">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>O histograma tem um pico alto abaixo de 100 mg/L e uma longa cauda à direita que chega a 982.
+Média 108,7, desvio padrão 112,0, mediana 73,5, quartis 42,0 e 132,75,
+assimetria ajustada 3,34; 20 valores ficam acima da cerca superior de 268,9 mg/L. O
+desvio padrão grande é compatível com os valores extremos superiores; não
+é um erro apenas porque excede a média. Uma
+frase adequada: “A mediana da proteína C reativa na admissão foi de 73,5 mg/L
+(primeiro e terceiro quartis, 42,0 e 132,8 mg/L)”.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6435675b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [8]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Contar as categorias de dor na ordem da escala e os atendimentos de pacientes com três ou mais atendimentos anteriores</span>
-<span class="n">order</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"none"</span><span class="p">,</span> <span class="s2">"mild"</span><span class="p">,</span> <span class="s2">"moderate"</span><span class="p">,</span> <span class="s2">"severe"</span><span class="p">]</span>
-<span class="n">pain_counts</span> <span class="o">=</span> <span class="p">{}</span>
-<span class="k">for</span> <span class="n">category</span> <span class="ow">in</span> <span class="n">order</span><span class="p">:</span>
-    <span class="n">pain_counts</span><span class="p">[</span><span class="n">category</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="n">frequent</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">visits</span><span class="p">:</span>
-    <span class="n">pain_counts</span><span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">"pain"</span><span class="p">]]</span> <span class="o">=</span> <span class="n">pain_counts</span><span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">"pain"</span><span class="p">]]</span> <span class="o">+</span> <span class="mi">1</span>
-    <span class="k">if</span> <span class="nb">int</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">"prior_visits"</span><span class="p">])</span> <span class="o">&gt;=</span> <span class="mi">3</span><span class="p">:</span>
-        <span class="n">frequent</span> <span class="o">=</span> <span class="n">frequent</span> <span class="o">+</span> <span class="mi">1</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Contagens de dor:"</span><span class="p">,</span> <span class="n">pain_counts</span><span class="p">)</span>
-
-<span class="c1"># 2. As duas proporções</span>
-<span class="n">at_least_moderate</span> <span class="o">=</span> <span class="n">pain_counts</span><span class="p">[</span><span class="s2">"moderate"</span><span class="p">]</span> <span class="o">+</span> <span class="n">pain_counts</span><span class="p">[</span><span class="s2">"severe"</span><span class="p">]</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Dor pelo menos moderada:"</span><span class="p">,</span> <span class="n">at_least_moderate</span><span class="p">,</span> <span class="s2">"de"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">visits</span><span class="p">),</span> <span class="s2">"atendimentos ="</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">at_least_moderate</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">visits</span><span class="p">),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Três ou mais atendimentos nos 12 meses anteriores:"</span><span class="p">,</span> <span class="n">frequent</span><span class="p">,</span> <span class="s2">"de"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">visits</span><span class="p">),</span> <span class="s2">"atendimentos ="</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">frequent</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">visits</span><span class="p">),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Proteína C reativa: resumo, assimetria ajustada, cerca superior e valores além dela</span>
+<span class="n">crp</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"crp_mg_l"</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">crp</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Assimetria ajustada:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">crp</span><span class="o">.</span><span class="n">skew</span><span class="p">(),</span> <span class="mi">2</span><span class="p">))</span>
+<span class="n">q1</span> <span class="o">=</span> <span class="n">crp</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="mf">0.25</span><span class="p">)</span>
+<span class="n">q3</span> <span class="o">=</span> <span class="n">crp</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="mf">0.75</span><span class="p">)</span>
+<span class="n">upper</span> <span class="o">=</span> <span class="n">q3</span> <span class="o">+</span> <span class="mf">1.5</span> <span class="o">*</span> <span class="p">(</span><span class="n">q3</span> <span class="o">-</span> <span class="n">q1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Cerca superior:"</span><span class="p">,</span> <span class="n">upper</span><span class="p">,</span> <span class="s2">"mg/L; valores além dela:"</span><span class="p">,</span> <span class="p">(</span><span class="n">crp</span> <span class="o">&gt;</span> <span class="n">upper</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
 </pre></div>
 </div>
 </div>
@@ -8619,68 +9170,67 @@ pacientes com três ou mais atendimentos nos 12 meses anteriores, ou 14,5%.</p>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Contagens de dor: {'none': 38, 'mild': 80, 'moderate': 51, 'severe': 31}
-Dor pelo menos moderada: 82 de 200 atendimentos = 41.0 %
-Três ou mais atendimentos nos 12 meses anteriores: 29 de 200 atendimentos = 14.5 %
+<pre>count    300.0
+mean     108.7
+std      112.0
+min        8.0
+25%       42.0
+50%       73.5
+75%      132.8
+max      982.0
+Name: crp_mg_l, dtype: float64
+Assimetria ajustada: 3.34
+Cerca superior: 268.875 mg/L; valores além dela: 20
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9d2689fc">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=067d81be">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="2.9-Exerc%C3%ADcio-13.-Uma-regra-para-a-frequ%C3%AAncia-card%C3%ADaca">2.9 Exercício 13. Uma regra para a frequência cardíaca<a class="anchor-link" href="#2.9-Exerc%C3%ADcio-13.-Uma-regra-para-a-frequ%C3%AAncia-card%C3%ADaca">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-17.-Tempos-de-espera-na-triagem">3.25 Exercício 17. Tempos de espera na triagem<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-17.-Tempos-de-espera-na-triagem">¶</a></h3>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6c70beaf">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e7b56b49">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Para este exercício, escolha 30 e 220 batimentos por minuto como limites que
-acionam revisão, e não como fronteiras das frequências cardíacas possíveis. A regra é
-<code>{"converter": int, "minimo": 30, "maximo": 220}</code>, aplicada registro a registro: cada frequência cardíaca é convertida
-e comparada com os dois limites. Com esses limites, nenhuma
-frequência cardíaca dos 200 registros está faltante e nenhuma é sinalizada. Um valor
-dentro dos limites ainda pode estar errado: 84 digitado em vez de 48 passa na
-verificação de faixa. Um valor fora deles exige investigação, e não correção
-automática nem exclusão. A verificação exige comparação com o registro de origem. Os limites são escolhas didáticas,
-largos o bastante para que nenhuma frequência cardíaca plausível de adulto seja sinalizada. O laço abaixo aplica a regra aos 200 registros.</p>
+<p>Há 197 tempos de espera conhecidos. Média de 74,1 minutos, mediana 67, quartis 36 e
+95, $IQR=59$, cerca superior $95+88{,}5=183{,}5$ minutos, 5 candidatos a outliers e
+$P_{90}=147{,}8$ minutos. A mediana responde à pergunta sobre uma espera típica registrada:
+pelo menos metade das 197 esperas observadas foi de 67 minutos ou menos. O percentil 90 responde à
+pergunta com que um serviço costuma se preocupar em seguida: um paciente em dez esperou mais
+do que cerca de duas horas e meia.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=28560ff4">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a79d0a84">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. A regra para a frequência cardíaca: limites que acionam revisão (limites de plausibilidade, não as fronteiras das frequências possíveis)</span>
-<span class="n">rule</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"converter"</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="s2">"minimo"</span><span class="p">:</span> <span class="mi">30</span><span class="p">,</span> <span class="s2">"maximo"</span><span class="p">:</span> <span class="mi">220</span><span class="p">}</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Tempos de espera do registro de triagem do Capítulo 2 (há uma cópia do arquivo em data/triage.csv), em minutos; atendimentos sem horário de atendimento ficam de fora</span>
+<span class="n">log</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"data/triage.csv"</span><span class="p">,</span> <span class="n">parse_dates</span><span class="o">=</span><span class="p">[</span><span class="s2">"arrived_at"</span><span class="p">,</span> <span class="s2">"seen_at"</span><span class="p">])</span>
+<span class="n">wait</span> <span class="o">=</span> <span class="p">((</span><span class="n">log</span><span class="p">[</span><span class="s2">"seen_at"</span><span class="p">]</span> <span class="o">-</span> <span class="n">log</span><span class="p">[</span><span class="s2">"arrived_at"</span><span class="p">])</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">total_seconds</span><span class="p">()</span> <span class="o">/</span> <span class="mi">60</span><span class="p">)</span><span class="o">.</span><span class="n">dropna</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Tempos de espera conhecidos:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">wait</span><span class="p">),</span> <span class="s2">"; média:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">wait</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"minutos; mediana:"</span><span class="p">,</span> <span class="n">wait</span><span class="o">.</span><span class="n">median</span><span class="p">(),</span> <span class="s2">"minutos"</span><span class="p">)</span>
 
-<span class="c1"># 2. Aplicá-la aos 200 registros</span>
-<span class="n">missing</span> <span class="o">=</span> <span class="mi">0</span>
-<span class="n">flagged</span> <span class="o">=</span> <span class="p">[]</span>
-<span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">visits</span><span class="p">:</span>
-    <span class="n">text</span> <span class="o">=</span> <span class="n">row</span><span class="p">[</span><span class="s2">"heart_rate"</span><span class="p">]</span>
-    <span class="k">if</span> <span class="n">text</span> <span class="o">==</span> <span class="s2">""</span><span class="p">:</span>
-        <span class="n">missing</span> <span class="o">=</span> <span class="n">missing</span> <span class="o">+</span> <span class="mi">1</span>
-    <span class="k">else</span><span class="p">:</span>
-        <span class="n">value</span> <span class="o">=</span> <span class="n">rule</span><span class="p">[</span><span class="s2">"converter"</span><span class="p">](</span><span class="n">text</span><span class="p">)</span>
-        <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="n">rule</span><span class="p">[</span><span class="s2">"minimo"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">value</span> <span class="o">&lt;=</span> <span class="n">rule</span><span class="p">[</span><span class="s2">"maximo"</span><span class="p">]):</span>
-            <span class="n">flagged</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">row</span><span class="p">[</span><span class="s2">"visit_id"</span><span class="p">])</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Frequências cardíacas faltantes:"</span><span class="p">,</span> <span class="n">missing</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Frequências cardíacas não permitidas:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">flagged</span><span class="p">))</span>
+<span class="c1"># 2. Quartis, cerca superior, possíveis outliers e percentil 90</span>
+<span class="n">q1</span> <span class="o">=</span> <span class="n">wait</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="mf">0.25</span><span class="p">)</span>
+<span class="n">q3</span> <span class="o">=</span> <span class="n">wait</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="mf">0.75</span><span class="p">)</span>
+<span class="n">upper</span> <span class="o">=</span> <span class="n">q3</span> <span class="o">+</span> <span class="mf">1.5</span> <span class="o">*</span> <span class="p">(</span><span class="n">q3</span> <span class="o">-</span> <span class="n">q1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Quartis:"</span><span class="p">,</span> <span class="n">q1</span><span class="p">,</span> <span class="s2">"e"</span><span class="p">,</span> <span class="n">q3</span><span class="p">,</span> <span class="s2">"; cerca superior:"</span><span class="p">,</span> <span class="n">upper</span><span class="p">,</span> <span class="s2">"minutos; esperas além dela:"</span><span class="p">,</span> <span class="p">(</span><span class="n">wait</span> <span class="o">&gt;</span> <span class="n">upper</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="s2">"; percentil 90:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">wait</span><span class="o">.</span><span class="n">quantile</span><span class="p">(</span><span class="mf">0.9</span><span class="p">),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"minutos"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8693,22 +9243,111 @@ largos o bastante para que nenhuma frequência cardíaca plausível de adulto se
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Frequências cardíacas faltantes: 0
-Frequências cardíacas não permitidas: 0
+<pre>Tempos de espera conhecidos: 197 ; média: 74.1 minutos; mediana: 67.0 minutos
+Quartis: 36.0 e 95.0 ; cerca superior: 183.5 minutos; esperas além dela: 5 ; percentil 90: 147.8 minutos
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=259698a3">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0fffa718">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-18.-Corrigindo-uma-Tabela-1">3.25 Exercício 18. Corrigindo uma Tabela 1<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-18.-Corrigindo-uma-Tabela-1">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d9cd265c">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Coloque o número de incluídos no cabeçalho e identifique a população e o período
+na legenda. Substitua a gravidade média por contagens e porcentagens para baixa,
+moderada e alta, nessa ordem. Substitua a expressão de idade sem rótulo por
+média (DP), calculada a partir das idades individuais; o erro padrão de 0,8
+não é a dispersão das idades dos pacientes. Se forem os registros do capítulo, a idade
+é de 68,5 anos (DP 13,8). Informe o denominador da porcentagem do sexo masculino,
+166/300 = 55,3%, e relate se há valores faltantes em cada variável.
+A tabela caracteriza os estudados; os critérios de elegibilidade pertencem aos
+métodos do estudo.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9b3e6f38">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.25-Exerc%C3%ADcio-19.-Acrescentando-a-enfermaria-%C3%A0-Tabela-1">3.25 Exercício 19. Acrescentando a enfermaria à Tabela 1<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-19.-Acrescentando-a-enfermaria-%C3%A0-Tabela-1">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d90aeb86">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Clínica médica: 136 (45,3%); respiratória: 88 (29,3%); geriatria: 49 (16,3%);
+terapia intensiva: 27 (9,0%). O denominador é 300 e não há valores faltantes
+de enfermaria. As porcentagens somam 99,9% por causa do arredondamento. Cada contagem
+resume apenas a enfermaria; nenhuma tabulação cruzada ou comparação dentro da enfermaria com
+outra variável foi calculada.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=44a99487">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Contagens e porcentagens das enfermarias e o número de valores faltantes de enfermaria</span>
+<span class="n">ward_counts</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ward"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Pacientes por enfermaria:"</span><span class="p">,</span> <span class="n">ward_counts</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Porcentagens:"</span><span class="p">,</span> <span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">ward_counts</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">))</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Valores faltantes de enfermaria:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">)</span> <span class="o">-</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ward"</span><span class="p">]</span><span class="o">.</span><span class="n">count</span><span class="p">())</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Pacientes por enfermaria: [136, 88, 49, 27]
+Porcentagens: [45.3, 29.3, 16.3, 9.0]
+Valores faltantes de enfermaria: 0
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=510d9c5c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <hr/>
-<p><em>Dados sintéticos (<code>generate_data.py</code>, semente 3). Valores apenas didáticos; nada aqui é estimativa para um departamento real.</em></p>
+<p><em>Dados sintéticos (<code>generate_data.py</code>, semente 4). Valores apenas didáticos; nada aqui é estimativa para um hospital real.</em></p>
 </div>
 </div>
 </div>

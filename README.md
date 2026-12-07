@@ -13,30 +13,30 @@ Todos os dados são **sintéticos**; nenhum paciente real aparece. Cada capítul
 
 | Capítulo | Caso | Caderno | Página |
 |---|---|---|---|
-| 1. Populações, amostras e dados | Hospital de 500 leitos: auditoria de uma amostra das altas para casa de janeiro | `chapters/ch02/ch02_populacoes_amostras_dados_pt.ipynb` | `docs/ch02_pt.html` |
-| 2. Variáveis e escalas de medida | Pronto-socorro de adultos: registro de triagem de 200 atendimentos | `chapters/ch03/ch03_variaveis_escalas_pt.ipynb` | `docs/ch03_pt.html` |
-| 3. Descrevendo uma variável | Coorte de 300 adultos internados com pneumonia: descrição da amostra | `chapters/ch04/ch04_descrevendo_uma_variavel_pt.ipynb` | `docs/ch04_pt.html` |
-| 4. Medidas de frequência em saúde | Município de 200.000 habitantes: o relatório anual da secretaria de saúde | `chapters/ch05/ch05_medidas_de_frequencia_pt.ipynb` | `docs/ch05_pt.html` |
-| 5. Descrevendo duas variáveis | Pronto-socorro: um mês do registro de triagem, 1.263 atendimentos | `chapters/ch06/ch06_descrevendo_duas_variaveis_pt.ipynb` | `docs/ch06_pt.html` |
-| 6. Medidas de associação e impacto em saúde | Registro de 2.400 pacientes de cirurgia eletiva: diabetes, tabagismo, pacote de descolonização, infecção | `chapters/ch07/ch07_associacao_e_impacto_pt.ipynb` | `docs/ch07_pt.html` |
-| 7. Delineamento de estudos observacionais em saúde | Rede de doze hospitais: 24.000 operações, um pacote pré-operatório e infecção de sítio cirúrgico | `chapters/ch08/ch08_delineamentos_observacionais_pt.ipynb` | `docs/ch08_pt.html` |
-| 8. Avaliação de testes diagnósticos e rastreamento | Rede de doze hospitais: um teste rápido de ferida para infecção de sítio cirúrgico, 1.200 visitas de seguimento | `chapters/ch09/ch09_testes_diagnosticos_pt.ipynb` | `docs/ch09_pt.html` |
-| 9. Delineamentos experimentais e quase-experimentais em saúde | Serviço de hipertensão com dez ambulatórios: pílula única ou comprimidos separados | `chapters/ch10/ch10_delineamentos_experimentais_pt.ipynb` | `docs/ch10_pt.html` |
-| 10. Probabilidade: a linguagem da incerteza | Comitê de controle de infecção de uma maternidade pública, 5.000 partos | `chapters/ch11/ch11_probabilidade_pt.ipynb` | `docs/ch11_pt.html` |
-| 11. Variáveis aleatórias e distribuições | Central de emergências de uma cidade: 90 dias de ligações, contagens por hora, ambulâncias e esperas | `chapters/ch12/ch12_variaveis_aleatorias_pt.ipynb` | `docs/ch12_pt.html` |
-| 12. Amostragem e estimação | Secretaria de saúde faz levantamento de saúde bucal de escolares: lista de 14.299 crianças em 48 escolas | `chapters/ch13/ch13_amostragem_estimacao_pt.ipynb` | `docs/ch13_pt.html` |
-| 13. Teste de hipóteses: lógica e os testes padrão | Comitê de qualidade de um departamento de cirurgia com dois hospitais: 800 pacientes operados, metas de permanência e reinternação | `chapters/ch14/ch14_testes_hipoteses_pt.ipynb` | `docs/ch14_pt.html` |
-| 14. O significado de um valor de p: intervalos, não inferioridade e análises interinas | Comissão de uso racional de antimicrobianos de uma rede hospitalar: ensaio randomizado de 7 contra 14 dias de antibiótico em 1.200 pacientes | `chapters/ch15/ch15_significado_valor_p_pt.ipynb` | `docs/ch15_pt.html` |
-| 15. Comparando vários grupos: análise de variância | Serviço de fisioterapia: ensaio randomizado de três programas de exercício para osteoartrite do joelho em 180 adultos | `chapters/ch16/ch16_anova_pt.ipynb` | `docs/ch16_pt.html` |
-| 16. Quando os pressupostos falham: testes não paramétricos | Unidade de diabetes de uma rede hospitalar: ensaio randomizado de um programa de educação em 120 adultos com diabetes tipo 2 em três centros | `chapters/ch17/ch17_nao_parametricos_pt.ipynb` | `docs/ch17_pt.html` |
+| 1. Populações, amostras e dados | Hospital de 500 leitos: auditoria de uma amostra das altas para casa de janeiro | `chapters/ch01/ch01_populacoes_amostras_dados_pt.ipynb` | `docs/ch01_pt.html` |
+| 2. Variáveis e escalas de medida | Pronto-socorro de adultos: registro de triagem de 200 atendimentos | `chapters/ch02/ch02_variaveis_escalas_pt.ipynb` | `docs/ch02_pt.html` |
+| 3. Descrevendo uma variável | Coorte de 300 adultos internados com pneumonia: descrição da amostra | `chapters/ch03/ch03_descrevendo_uma_variavel_pt.ipynb` | `docs/ch03_pt.html` |
+| 4. Medidas de frequência em saúde | Município de 200.000 habitantes: o relatório anual da secretaria de saúde | `chapters/ch04/ch04_medidas_de_frequencia_pt.ipynb` | `docs/ch04_pt.html` |
+| 5. Descrevendo duas variáveis | Pronto-socorro: um mês do registro de triagem, 1.263 atendimentos | `chapters/ch05/ch05_descrevendo_duas_variaveis_pt.ipynb` | `docs/ch05_pt.html` |
+| 6. Medidas de associação e impacto em saúde | Registro de 2.400 pacientes de cirurgia eletiva: diabetes, tabagismo, pacote de descolonização, infecção | `chapters/ch06/ch06_associacao_e_impacto_pt.ipynb` | `docs/ch06_pt.html` |
+| 7. Delineamento de estudos observacionais em saúde | Rede de doze hospitais: 24.000 operações, um pacote pré-operatório e infecção de sítio cirúrgico | `chapters/ch07/ch07_delineamentos_observacionais_pt.ipynb` | `docs/ch07_pt.html` |
+| 8. Avaliação de testes diagnósticos e rastreamento | Rede de doze hospitais: um teste rápido de ferida para infecção de sítio cirúrgico, 1.200 visitas de seguimento | `chapters/ch08/ch08_testes_diagnosticos_pt.ipynb` | `docs/ch08_pt.html` |
+| 9. Delineamentos experimentais e quase-experimentais em saúde | Serviço de hipertensão com dez ambulatórios: pílula única ou comprimidos separados | `chapters/ch09/ch09_delineamentos_experimentais_pt.ipynb` | `docs/ch09_pt.html` |
+| 10. Probabilidade: a linguagem da incerteza | Comitê de controle de infecção de uma maternidade pública, 5.000 partos | `chapters/ch10/ch10_probabilidade_pt.ipynb` | `docs/ch10_pt.html` |
+| 11. Variáveis aleatórias e distribuições | Central de emergências de uma cidade: 90 dias de ligações, contagens por hora, ambulâncias e esperas | `chapters/ch11/ch11_variaveis_aleatorias_pt.ipynb` | `docs/ch11_pt.html` |
+| 12. Amostragem e estimação | Secretaria de saúde faz levantamento de saúde bucal de escolares: lista de 14.299 crianças em 48 escolas | `chapters/ch12/ch12_amostragem_estimacao_pt.ipynb` | `docs/ch12_pt.html` |
+| 13. Teste de hipóteses: lógica e os testes padrão | Comitê de qualidade de um departamento de cirurgia com dois hospitais: 800 pacientes operados, metas de permanência e reinternação | `chapters/ch13/ch13_testes_hipoteses_pt.ipynb` | `docs/ch13_pt.html` |
+| 14. O significado de um valor de p: intervalos, não inferioridade e análises interinas | Comissão de uso racional de antimicrobianos de uma rede hospitalar: ensaio randomizado de 7 contra 14 dias de antibiótico em 1.200 pacientes | `chapters/ch14/ch14_significado_valor_p_pt.ipynb` | `docs/ch14_pt.html` |
+| 15. Comparando vários grupos: análise de variância | Serviço de fisioterapia: ensaio randomizado de três programas de exercício para osteoartrite do joelho em 180 adultos | `chapters/ch15/ch15_anova_pt.ipynb` | `docs/ch15_pt.html` |
+| 16. Quando os pressupostos falham: testes não paramétricos | Unidade de diabetes de uma rede hospitalar: ensaio randomizado de um programa de educação em 120 adultos com diabetes tipo 2 em três centros | `chapters/ch16/ch16_nao_parametricos_pt.ipynb` | `docs/ch16_pt.html` |
 
 ## Estrutura
 
 ```
 chapters/chNN/   caderno, data/, generate_data.py (tudo o que o capítulo precisa)
 docs/            páginas HTML (index.html + uma página por capítulo), prontas para o GitHub Pages
-tools/           build_ch11_notebook.py (escreve o caderno), build_site.py (executa e exporta o HTML), LANG
-tests/           test_ch11.py (confere os números citados no texto contra os dados)
+tools/           build_ch10_notebook.py (escreve o caderno), build_site.py (executa e exporta o HTML), LANG
+tests/           test_ch10.py (confere os números citados no texto contra os dados)
 ```
 
 ## Como executar
@@ -44,10 +44,10 @@ tests/           test_ch11.py (confere os números citados no texto contra os da
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-(cd chapters/ch11 && jupyter lab ch11_probabilidade_pt.ipynb)      # ou abra o caderno no VS Code
+(cd chapters/ch10 && jupyter lab ch10_probabilidade_pt.ipynb)      # ou abra o caderno no VS Code
 ```
 
-Reconstruir as páginas: `python tools/build_ch11_notebook.py && python tools/build_site.py`. Conferir os números: `python tests/test_ch11.py`.
+Reconstruir as páginas: `python tools/build_ch10_notebook.py && python tools/build_site.py`. Conferir os números: `python tests/test_ch10.py`.
 
 ## Revisão
 

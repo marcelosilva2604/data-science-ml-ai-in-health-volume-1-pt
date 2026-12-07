@@ -3,7 +3,7 @@
 <html lang="pt">
 <head><meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Capítulo 6. Medidas de associação e impacto em saúde</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
+<title>Capítulo 7. Delineamento de estudos observacionais em saúde</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
 <style type="text/css">
     pre { line-height: 125%; }
 td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
@@ -7801,35 +7801,35 @@ a.anchor-link {
 .vol-bar .grow{flex:1}
 .jp-Notebook{max-width:980px;margin:0 auto}
 </style></head>
-<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><div class="vol-bar"><a href="index.html"><b>Volume 1</b></a><span>Capítulo 6. Medidas de associação e impacto em saúde</span><span class="grow"></span><a href="#Parte-A.-O-caso">Parte A. O caso</a><a href="#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios">Parte B. Soluções dos exercícios</a></div>
+<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><div class="vol-bar"><a href="index.html"><b>Volume 1</b></a><span>Capítulo 7. Delineamento de estudos observacionais em saúde</span><span class="grow"></span><a href="#Parte-A.-O-caso">Parte A. O caso</a><a href="#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios">Parte B. Soluções dos exercícios</a></div>
 <main>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=622e45e4">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4172ee4f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Cap%C3%ADtulo-6-%C2%B7-Medidas-de-associa%C3%A7%C3%A3o-e-impacto-em-sa%C3%BAde:-caderno-complementar">Capítulo 6 · Medidas de associação e impacto em saúde: caderno complementar<a class="anchor-link" href="#Cap%C3%ADtulo-6-%C2%B7-Medidas-de-associa%C3%A7%C3%A3o-e-impacto-em-sa%C3%BAde:-caderno-complementar">¶</a></h1><p><em>Ciência de Dados e Inteligência Artificial em Saúde, Volume 1</em></p>
+<h1 id="Cap%C3%ADtulo-7-%C2%B7-Delineamento-de-estudos-observacionais-em-sa%C3%BAde:-caderno-complementar">Capítulo 7 · Delineamento de estudos observacionais em saúde: caderno complementar<a class="anchor-link" href="#Cap%C3%ADtulo-7-%C2%B7-Delineamento-de-estudos-observacionais-em-sa%C3%BAde:-caderno-complementar">¶</a></h1><p><em>Ciência de Dados e Inteligência Artificial em Saúde, Volume 1</em></p>
 <blockquote>
 <p><strong>Este caderno acompanha o capítulo do livro; não o reproduz.</strong> Definições, deduções e explicações estão no livro. Aqui você executa os cálculos do caso e confere os números. Todos os dados são <strong>sintéticos</strong> e os valores têm apenas finalidade didática.</p>
 </blockquote>
-<p>A <strong>Parte A</strong> percorre o caso do capítulo, um registro de 2.400 pacientes de cirurgia eletiva por trás do rascunho de um resumo, pelas perguntas do pesquisador; aparecem só as seções com cálculo (6.2 e 6.4 a 6.14). A <strong>Parte B</strong> traz a resolução escrita de todos os exercícios do capítulo (1 a 16; os enunciados estão no livro) e, nos exercícios cuja resolução precisa de cálculo (3, 7, 12 e 14), o código e o resultado. O código é Python 3 com pandas. Execute as células em ordem.</p>
-<h2 id="Parte-A.-O-caso">Parte A. O caso<a class="anchor-link" href="#Parte-A.-O-caso">¶</a></h2><p><strong>Dados.</strong> <code>data/surgery_cohort.csv</code>: 2.400 linhas, uma por paciente, e 11 colunas: <code>patient_id</code>, <code>age_years</code>, <code>sex</code>, <code>diabetes</code>, <code>smoker</code>, <code>surgery_class</code> (limpa ou contaminada), <code>bundle</code> (pacote de descolonização pré-operatório), <code>ssi_30d</code> (infecção de sítio cirúrgico em 30 dias), <code>complication_30d</code>, <code>followup_days</code> e <code>readmitted_90d</code>. Cada célula traz o número da seção do livro a que pertence.</p>
+<p>A <strong>Parte A</strong> percorre o caso do capítulo, uma população de 24.000 operações em 12 hospitais que adotaram um pacote de prevenção de infecção em momentos diferentes, pelas perguntas da diretoria de qualidade; aparecem só as seções com cálculo (7.3, 7.5 a 7.9, 7.11 e 7.12). O livro desenha as figuras; o caderno imprime os mesmos números. A <strong>Parte B</strong> traz a resolução escrita de todos os exercícios do capítulo (1 a 12; os enunciados estão no livro) e, nos exercícios cuja resolução precisa de cálculo (3, 4, 5, 7 e 10), o código e o resultado. O código é Python 3 com pandas. Execute as células em ordem.</p>
+<h2 id="Parte-A.-O-caso">Parte A. O caso<a class="anchor-link" href="#Parte-A.-O-caso">¶</a></h2><p><strong>Dados.</strong> <code>data/population.csv</code>: 24.000 linhas, uma por operação, com o hospital, o mês, o diabetes e o tabagismo do paciente (verdadeiro e relatado), a classe da cirurgia, o pacote (verdadeiro e como registrado), a infecção em 30 dias (verdadeira e como classificada por dois avaliadores) e se o seguimento foi completo. <code>data/hospitals.csv</code>: os 12 hospitais, com a proporção de operações contaminadas e o mês de adoção do pacote (vazio quando nunca adotado). <code>data/glucose_pairs.csv</code>: leituras pareadas de glicose de um glicosímetro e de um laboratório. Cada célula traz o número da seção do livro a que pertence.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9290352c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5f3c1668">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.2-A-tabela-dois-por-dois">6.2 A tabela dois por dois<a class="anchor-link" href="#6.2-A-tabela-dois-por-dois">¶</a></h3><p><em>Que fração dos pacientes com e sem diabetes teve infecção?</em></p>
+<h3 id="7.3-A-popula%C3%A7%C3%A3o-que-constru%C3%ADmos">7.3 A população que construímos<a class="anchor-link" href="#7.3-A-popula%C3%A7%C3%A3o-que-constru%C3%ADmos">¶</a></h3><p><em>Quantas operações, quantas infecções e quando cada hospital adotou o pacote?</em></p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3cc24a37">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3aaae0c0">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7837,20 +7837,15 @@ a.anchor-link {
 <div class="jp-InputPrompt jp-InputArea-prompt">In [1]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Ler o registro cirúrgico: uma linha por paciente</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Ler a população de 24.000 operações em 12 hospitais (campos em branco do registro ficam como texto vazio, não como valores faltantes)</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
 
-<span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"data/surgery_cohort.csv"</span><span class="p">)</span>
+<span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"data/population.csv"</span><span class="p">,</span> <span class="n">keep_default_na</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Operações:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">),</span> <span class="s2">"; proporção seguida de infecção em 30 dias:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">df</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">4</span><span class="p">))</span>
 
-<span class="c1"># 2. A tabela dois por dois de diabetes (linhas) e infecção em 30 dias (colunas), "yes" primeiro</span>
-<span class="n">table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"diabetes"</span><span class="p">],</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span>
-<span class="n">table</span> <span class="o">=</span> <span class="n">table</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="n">fill_value</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">table</span><span class="p">)</span>
-
-<span class="c1"># 3. O risco de infecção em cada linha: as infecções divididas pelos pacientes da linha</span>
-<span class="n">p1</span> <span class="o">=</span> <span class="n">table</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">table</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
-<span class="n">p0</span> <span class="o">=</span> <span class="n">table</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">table</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Risco com diabetes:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">p1</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="s2">"; sem diabetes:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">p0</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span>
+<span class="c1"># 2. Os 12 hospitais: proporção de operações contaminadas e mês de adoção do pacote (vazio quando nunca foi adotado)</span>
+<span class="n">hosp</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"data/hospitals.csv"</span><span class="p">,</span> <span class="n">keep_default_na</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">hosp</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -7863,28 +7858,37 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>ssi_30d   yes    no
-diabetes           
-yes        81   519
-no        111  1689
-Risco com diabetes: 0.135 ; sem diabetes: 0.0617
+<pre>Operações: 24000 ; proporção seguida de infecção em 30 dias: 0.1011
+hospital  contaminated_share bundle_adoption_month
+     H01                0.25                      
+     H02                0.30                      
+     H03                0.35                      
+     H04                0.40                    21
+     H05                0.45                    19
+     H06                0.50                    17
+     H07                0.55                    15
+     H08                0.60                    13
+     H09                0.65                    13
+     H10                0.70                    11
+     H11                0.75                     9
+     H12                0.80                     7
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8c7c72a3">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=96021773">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.4-Diferen%C3%A7a-de-riscos">6.4 Diferença de riscos<a class="anchor-link" href="#6.4-Diferen%C3%A7a-de-riscos">¶</a></h3><p><em>Em quanto o diabetes eleva o risco de infecção, em termos absolutos?</em></p>
+<h3 id="7.5-O-estudo-ecol%C3%B3gico">7.5 O estudo ecológico<a class="anchor-link" href="#7.5-O-estudo-ecol%C3%B3gico">¶</a></h3><p><em>Os hospitais que adotaram o pacote têm mais ou menos infecções?</em></p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c0b1f97a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=7c541658">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7892,9 +7896,16 @@ Risco com diabetes: 0.135 ; sem diabetes: 0.0617
 <div class="jp-InputPrompt jp-InputArea-prompt">In [2]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. A diferença de riscos como proporção, em pontos percentuais e por 1.000 pacientes</span>
-<span class="n">rd</span> <span class="o">=</span> <span class="n">p1</span> <span class="o">-</span> <span class="n">p0</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Diferença de riscos:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">rd</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="s2">"="</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">rd</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"pontos percentuais ="</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">1000</span> <span class="o">*</span> <span class="n">rd</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"por 1.000 pacientes"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Uma linha por hospital: a proporção de operações contaminadas, de pacientes com o pacote e de infecções (em %)</span>
+<span class="n">flags</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">"hospital"</span><span class="p">:</span> <span class="n">df</span><span class="p">[</span><span class="s2">"hospital"</span><span class="p">],</span>
+                      <span class="s2">"contaminated"</span><span class="p">:</span> <span class="n">df</span><span class="p">[</span><span class="s2">"surgery_class"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"contaminated"</span><span class="p">,</span>
+                      <span class="s2">"bundle"</span><span class="p">:</span> <span class="n">df</span><span class="p">[</span><span class="s2">"bundle"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span><span class="p">,</span>
+                      <span class="s2">"infection"</span><span class="p">:</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span><span class="p">})</span>
+<span class="n">by_hospital</span> <span class="o">=</span> <span class="n">flags</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"hospital"</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">((</span><span class="mi">100</span> <span class="o">*</span> <span class="n">by_hospital</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
+
+<span class="c1"># 2. A correlação entre hospitais da proporção com o pacote e da proporção de infecções</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Correlação entre a proporção com o pacote e a proporção de infecções:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">by_hospital</span><span class="p">[</span><span class="s2">"bundle"</span><span class="p">]</span><span class="o">.</span><span class="n">corr</span><span class="p">(</span><span class="n">by_hospital</span><span class="p">[</span><span class="s2">"infection"</span><span class="p">]),</span> <span class="mi">2</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -7907,24 +7918,29 @@ Risco com diabetes: 0.135 ; sem diabetes: 0.0617
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Diferença de riscos: 0.0733 = 7.33 pontos percentuais = 73.3 por 1.000 pacientes
+<pre>          contaminated  bundle  infection
+hospital                                 
+H01               26.2     0.0        8.2
+H02               31.0     0.0        9.8
+H03               33.2     0.0        7.8
+Correlação entre a proporção com o pacote e a proporção de infecções: 0.72
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=23bc6ce3">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d4df8c4e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.5-Raz%C3%A3o-de-riscos">6.5 Razão de riscos<a class="anchor-link" href="#6.5-Raz%C3%A3o-de-riscos">¶</a></h3><p><em>Quantas vezes maior é o risco, e o que o pacote faz com ele?</em></p>
+<h3 id="7.6-O-estudo-de-coorte">7.6 O estudo de coorte<a class="anchor-link" href="#7.6-O-estudo-de-coorte">¶</a></h3><p><em>Entre os pacientes acompanhados desde a adoção do pacote, ele se associa a menos infecções?</em></p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d6d2e25a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=712aad0d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7932,24 +7948,30 @@ Risco com diabetes: 0.135 ; sem diabetes: 0.0617
 <div class="jp-InputPrompt jp-InputArea-prompt">In [3]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. A razão de riscos do diabetes e o aumento relativo em %</span>
-<span class="n">rr</span> <span class="o">=</span> <span class="n">p1</span> <span class="o">/</span> <span class="n">p0</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Razão de riscos do diabetes:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">rr</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; aumento relativo:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="p">(</span><span class="n">rr</span> <span class="o">-</span> <span class="mi">1</span><span class="p">),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. A coorte: as operações a partir do mês em que cada hospital adotou o pacote (99 para os três que nunca adotaram)</span>
+<span class="n">adopt</span> <span class="o">=</span> <span class="p">{}</span>
+<span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">hosp</span><span class="o">.</span><span class="n">itertuples</span><span class="p">():</span>
+    <span class="k">if</span> <span class="n">row</span><span class="o">.</span><span class="n">bundle_adoption_month</span><span class="p">:</span>
+        <span class="n">adopt</span><span class="p">[</span><span class="n">row</span><span class="o">.</span><span class="n">hospital</span><span class="p">]</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">row</span><span class="o">.</span><span class="n">bundle_adoption_month</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">adopt</span><span class="p">[</span><span class="n">row</span><span class="o">.</span><span class="n">hospital</span><span class="p">]</span> <span class="o">=</span> <span class="mi">99</span>
+<span class="n">cohort</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"month"</span><span class="p">]</span> <span class="o">&gt;=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"hospital"</span><span class="p">]</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">adopt</span><span class="p">)]</span>
 
-<span class="c1"># 2. O pacote de descolonização: as quatro células (infectados e não infectados, com e sem o pacote)</span>
-<span class="n">bundle_table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"bundle"</span><span class="p">],</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span>
-<span class="n">bundle_table</span> <span class="o">=</span> <span class="n">bundle_table</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="n">fill_value</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
-<span class="n">a</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">bundle_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">])</span>
-<span class="n">b</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">bundle_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">])</span>
-<span class="n">c</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">bundle_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">])</span>
-<span class="n">d</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">bundle_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">])</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Células a, b, c, d:"</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span>
+<span class="c1"># 2. A tabela dois por dois do pacote e da infecção na coorte e a razão de riscos do pacote</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">cohort</span><span class="p">[</span><span class="s2">"bundle"</span><span class="p">],</span> <span class="n">cohort</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]]</span>
+<span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span>
+<span class="n">c</span><span class="p">,</span> <span class="n">d</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span>
+<span class="n">risk_ratio</span> <span class="o">=</span> <span class="p">(</span><span class="n">a</span> <span class="o">/</span> <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">))</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">+</span> <span class="n">d</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Operações na coorte:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">cohort</span><span class="p">),</span> <span class="s2">"; células a, b, c, d:"</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">a</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">b</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">c</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">d</span><span class="p">),</span> <span class="s2">"; razão de riscos:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">risk_ratio</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
 
-<span class="c1"># 3. A razão de riscos do pacote e a redução relativa em %</span>
-<span class="n">bundle_p1</span> <span class="o">=</span> <span class="n">a</span> <span class="o">/</span> <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">)</span>
-<span class="n">bundle_p0</span> <span class="o">=</span> <span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">+</span> <span class="n">d</span><span class="p">)</span>
-<span class="n">bundle_rr</span> <span class="o">=</span> <span class="n">bundle_p1</span> <span class="o">/</span> <span class="n">bundle_p0</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Razão de riscos do pacote:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">bundle_rr</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; redução relativa:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">bundle_rr</span><span class="p">),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
+<span class="c1"># 3. A razão de riscos do pacote dentro de cada combinação de classe de cirurgia e diabetes</span>
+<span class="k">for</span> <span class="bp">cls</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"clean"</span><span class="p">,</span> <span class="s2">"contaminated"</span><span class="p">]:</span>
+    <span class="k">for</span> <span class="n">dm</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]:</span>
+        <span class="n">stratum</span> <span class="o">=</span> <span class="n">cohort</span><span class="p">[(</span><span class="n">cohort</span><span class="p">[</span><span class="s2">"surgery_class"</span><span class="p">]</span> <span class="o">==</span> <span class="bp">cls</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">cohort</span><span class="p">[</span><span class="s2">"diabetes"</span><span class="p">]</span> <span class="o">==</span> <span class="n">dm</span><span class="p">)]</span>
+        <span class="n">t</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">stratum</span><span class="p">[</span><span class="s2">"bundle"</span><span class="p">],</span> <span class="n">stratum</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]]</span>
+        <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span>
+        <span class="n">c</span><span class="p">,</span> <span class="n">d</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Classe"</span><span class="p">,</span> <span class="bp">cls</span><span class="p">,</span> <span class="s2">"; diabetes"</span><span class="p">,</span> <span class="n">dm</span><span class="p">,</span> <span class="s2">": razão de riscos"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">a</span> <span class="o">/</span> <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">))</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">+</span> <span class="n">d</span><span class="p">)),</span> <span class="mi">2</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -7962,26 +7984,17 @@ Risco com diabetes: 0.135 ; sem diabetes: 0.0617
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Razão de riscos do diabetes: 2.189 ; aumento relativo: 118.9 %
-Células a, b, c, d: 67 1147 125 1061
-Razão de riscos do pacote: 0.524 ; redução relativa: 47.6 %
+<pre>Operações na coorte: 8240 ; células a, b, c, d: 444 5463 232 2101 ; razão de riscos: 0.76
+Classe clean ; diabetes yes : razão de riscos 0.36
+Classe clean ; diabetes no : razão de riscos 0.45
+Classe contaminated ; diabetes yes : razão de riscos 0.49
+Classe contaminated ; diabetes no : razão de riscos 0.44
 </pre>
 </div>
 </div>
 </div>
 </div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2049cd98">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.6-Raz%C3%A3o-de-preval%C3%AAncias">6.6 Razão de prevalências<a class="anchor-link" href="#6.6-Raz%C3%A3o-de-preval%C3%AAncias">¶</a></h3><p><em>Em um estudo transversal, como se comparam as prevalências?</em></p>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2c08cd53">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=82d7fd0d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7989,10 +8002,16 @@ Razão de riscos do pacote: 0.524 ; redução relativa: 47.6 %
 <div class="jp-InputPrompt jp-InputArea-prompt">In [4]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Prevalência em cada turno de um retrato transversal e a razão de prevalências</span>
-<span class="n">night_prevalence</span> <span class="o">=</span> <span class="mi">80</span> <span class="o">/</span> <span class="mi">400</span>
-<span class="n">day_prevalence</span> <span class="o">=</span> <span class="mi">40</span> <span class="o">/</span> <span class="mi">400</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Razão de prevalências, noite contra dia:"</span><span class="p">,</span> <span class="n">night_prevalence</span> <span class="o">/</span> <span class="n">day_prevalence</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 4. Só os pacientes com seguimento completo: as células e a razão de riscos</span>
+<span class="n">complete</span> <span class="o">=</span> <span class="n">cohort</span><span class="p">[</span><span class="n">cohort</span><span class="p">[</span><span class="s2">"followup_complete"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span><span class="p">]</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">complete</span><span class="p">[</span><span class="s2">"bundle"</span><span class="p">],</span> <span class="n">complete</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]]</span>
+<span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span>
+<span class="n">c</span><span class="p">,</span> <span class="n">d</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Registros completos:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">complete</span><span class="p">),</span> <span class="s2">"; células a, b, c, d:"</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">a</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">b</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">c</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">d</span><span class="p">),</span> <span class="s2">"; razão de riscos:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">a</span> <span class="o">/</span> <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">))</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">+</span> <span class="n">d</span><span class="p">)),</span> <span class="mi">2</span><span class="p">))</span>
+
+<span class="c1"># 5. A proporção de pacientes sem e com seguimento completo, por pacote e infecção</span>
+<span class="n">lost</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">([</span><span class="n">cohort</span><span class="p">[</span><span class="s2">"bundle"</span><span class="p">],</span> <span class="n">cohort</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">]],</span> <span class="n">cohort</span><span class="p">[</span><span class="s2">"followup_complete"</span><span class="p">],</span> <span class="n">normalize</span><span class="o">=</span><span class="s2">"index"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">lost</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -8005,24 +8024,30 @@ Razão de riscos do pacote: 0.524 ; redução relativa: 47.6 %
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Razão de prevalências, noite contra dia: 2.0
+<pre>Registros completos: 7736 ; células a, b, c, d: 406 5185 152 1993 ; razão de riscos: 1.02
+followup_complete     no    yes
+bundle ssi_30d                 
+no     no          0.051  0.949
+       yes         0.345  0.655
+yes    no          0.051  0.949
+       yes         0.086  0.914
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=28af0732">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ccd8394e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.7-Raz%C3%A3o-de-chances">6.7 Razão de chances<a class="anchor-link" href="#6.7-Raz%C3%A3o-de-chances">¶</a></h3><p><em>Como se comparam as chances, e quando elas diferem dos riscos?</em></p>
+<h3 id="7.7-O-estudo-de-caso-controle">7.7 O estudo de caso-controle<a class="anchor-link" href="#7.7-O-estudo-de-caso-controle">¶</a></h3><p><em>O que um estudo de caso-controle dos mesmos dados fornece, e e se os controles vierem da fonte errada?</em></p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6b832c26">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c1588c72">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8030,19 +8055,22 @@ Razão de riscos do pacote: 0.524 ; redução relativa: 47.6 %
 <div class="jp-InputPrompt jp-InputArea-prompt">In [5]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Razão de riscos e razão de chances do diabetes para dois desfechos: infecção e qualquer complicação em 30 dias</span>
-<span class="k">for</span> <span class="n">outcome</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">,</span> <span class="s2">"complication_30d"</span><span class="p">]:</span>
-    <span class="n">outcome_table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"diabetes"</span><span class="p">],</span> <span class="n">df</span><span class="p">[</span><span class="n">outcome</span><span class="p">])</span>
-    <span class="n">outcome_table</span> <span class="o">=</span> <span class="n">outcome_table</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="n">fill_value</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
-    <span class="n">a</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">outcome_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">])</span>
-    <span class="n">b</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">outcome_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">])</span>
-    <span class="n">c</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">outcome_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">])</span>
-    <span class="n">d</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">outcome_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">])</span>
-    <span class="n">exposed_risk</span> <span class="o">=</span> <span class="n">a</span> <span class="o">/</span> <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">)</span>
-    <span class="n">comparison_risk</span> <span class="o">=</span> <span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">+</span> <span class="n">d</span><span class="p">)</span>
-    <span class="n">risk_ratio</span> <span class="o">=</span> <span class="n">exposed_risk</span> <span class="o">/</span> <span class="n">comparison_risk</span>
-    <span class="n">odds_ratio</span> <span class="o">=</span> <span class="p">(</span><span class="n">a</span> <span class="o">*</span> <span class="n">d</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">b</span> <span class="o">*</span> <span class="n">c</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">outcome</span> <span class="o">+</span> <span class="s2">": razão de riscos"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">risk_ratio</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; razão de chances"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">odds_ratio</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Todos os casos de infecção na coorte e dois controles por caso sorteados entre os pacientes da coorte sem infecção (semente 8)</span>
+<span class="n">cases</span> <span class="o">=</span> <span class="n">cohort</span><span class="p">[</span><span class="n">cohort</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span><span class="p">]</span>
+<span class="n">controls</span> <span class="o">=</span> <span class="n">cohort</span><span class="p">[</span><span class="n">cohort</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"no"</span><span class="p">]</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">2</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">cases</span><span class="p">),</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
+<span class="n">sample</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">cases</span><span class="p">,</span> <span class="n">controls</span><span class="p">])</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">sample</span><span class="p">[</span><span class="s2">"bundle"</span><span class="p">],</span> <span class="n">sample</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]]</span>
+<span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span>
+<span class="n">c</span><span class="p">,</span> <span class="n">d</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Casos:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">cases</span><span class="p">),</span> <span class="s2">"; células a, b, c, d:"</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">a</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">b</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">c</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">d</span><span class="p">),</span> <span class="s2">"; razão de chances:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">a</span> <span class="o">*</span> <span class="n">d</span> <span class="o">/</span> <span class="p">(</span><span class="n">b</span> <span class="o">*</span> <span class="n">c</span><span class="p">),</span> <span class="mi">2</span><span class="p">))</span>
+
+<span class="c1"># 2. A comparação inválida: o mesmo número de controles sorteados da população inteira, incluindo hospitais que nunca adotaram o pacote</span>
+<span class="n">wrong</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"no"</span><span class="p">]</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">2</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">cases</span><span class="p">),</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
+<span class="n">sample</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">cases</span><span class="p">,</span> <span class="n">wrong</span><span class="p">])</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">sample</span><span class="p">[</span><span class="s2">"bundle"</span><span class="p">],</span> <span class="n">sample</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]]</span>
+<span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span>
+<span class="n">c</span><span class="p">,</span> <span class="n">d</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Controles inválidos - células a, b, c, d:"</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">a</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">b</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">c</span><span class="p">),</span> <span class="nb">int</span><span class="p">(</span><span class="n">d</span><span class="p">),</span> <span class="s2">"; razão de chances:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">a</span> <span class="o">*</span> <span class="n">d</span> <span class="o">/</span> <span class="p">(</span><span class="n">b</span> <span class="o">*</span> <span class="n">c</span><span class="p">),</span> <span class="mi">2</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -8055,25 +8083,25 @@ Razão de riscos do pacote: 0.524 ; redução relativa: 47.6 %
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>ssi_30d: razão de riscos 2.189 ; razão de chances 2.375
-complication_30d: razão de riscos 1.847 ; razão de chances 2.882
+<pre>Casos: 676 ; células a, b, c, d: 444 969 232 383 ; razão de chances: 0.76
+Controles inválidos - células a, b, c, d: 444 337 232 1015 ; razão de chances: 5.76
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b1e72208">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d712a8b1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.8-Raz%C3%A3o-de-taxas">6.8 Razão de taxas<a class="anchor-link" href="#6.8-Raz%C3%A3o-de-taxas">¶</a></h3><p><em>Como se comparam as taxas de reinternação ao longo do seguimento?</em></p>
+<h3 id="7.8-Dados-do-mundo-real-e-registros">7.8 Dados do mundo real e registros<a class="anchor-link" href="#7.8-Dados-do-mundo-real-e-registros">¶</a></h3><p><em>O que acontece quando os brancos de um registro são lidos como ausência de tratamento?</em></p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a0256040">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6a3a2d4c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8081,17 +8109,16 @@ complication_30d: razão de riscos 1.847 ; razão de chances 2.882
 <div class="jp-InputPrompt jp-InputArea-prompt">In [6]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Primeiras reinternações e dias de seguimento em cada grupo, e a taxa por 1.000 pacientes-dia</span>
-<span class="n">rates</span> <span class="o">=</span> <span class="p">{}</span>
-<span class="k">for</span> <span class="n">group</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]:</span>
-    <span class="n">part</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"diabetes"</span><span class="p">]</span> <span class="o">==</span> <span class="n">group</span><span class="p">]</span>
-    <span class="n">events</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">part</span><span class="p">[</span><span class="s2">"readmitted_90d"</span><span class="p">]</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="s2">"yes"</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
-    <span class="n">days</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">part</span><span class="p">[</span><span class="s2">"followup_days"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
-    <span class="n">rates</span><span class="p">[</span><span class="n">group</span><span class="p">]</span> <span class="o">=</span> <span class="n">events</span> <span class="o">/</span> <span class="n">days</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Diabetes"</span><span class="p">,</span> <span class="n">group</span> <span class="o">+</span> <span class="s2">":"</span><span class="p">,</span> <span class="n">events</span><span class="p">,</span> <span class="s2">"reinternações em"</span><span class="p">,</span> <span class="n">days</span><span class="p">,</span> <span class="s2">"pacientes-dia ="</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">1000</span> <span class="o">*</span> <span class="n">rates</span><span class="p">[</span><span class="n">group</span><span class="p">],</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"por 1.000 pacientes-dia"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Recodificar todo branco do campo de pacote do registro como "no", contando antes os brancos (a decisão silenciosa tornada visível)</span>
+<span class="n">registry</span> <span class="o">=</span> <span class="n">cohort</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="n">registry</span><span class="p">[</span><span class="s2">"bundle_registry"</span><span class="p">]</span> <span class="o">=</span> <span class="n">registry</span><span class="p">[</span><span class="s2">"bundle_recorded"</span><span class="p">]</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">""</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Campos em branco:"</span><span class="p">,</span> <span class="p">(</span><span class="n">cohort</span><span class="p">[</span><span class="s2">"bundle_recorded"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">""</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="s2">"; proporção de brancos entre os pacientes que receberam o pacote:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">cohort</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">cohort</span><span class="p">[</span><span class="s2">"bundle"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"bundle_recorded"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">""</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">3</span><span class="p">))</span>
 
-<span class="c1"># 2. A razão de taxas</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Razão de taxas:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">rates</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">rates</span><span class="p">[</span><span class="s2">"no"</span><span class="p">],</span> <span class="mi">3</span><span class="p">))</span>
+<span class="c1"># 2. A razão de riscos do pacote com o campo do registro</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">registry</span><span class="p">[</span><span class="s2">"bundle_registry"</span><span class="p">],</span> <span class="n">registry</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]]</span>
+<span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span>
+<span class="n">c</span><span class="p">,</span> <span class="n">d</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Razão de riscos com o campo do registro:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">a</span> <span class="o">/</span> <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">))</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">+</span> <span class="n">d</span><span class="p">)),</span> <span class="mi">2</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -8104,26 +8131,25 @@ complication_30d: razão de riscos 1.847 ; razão de chances 2.882
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Diabetes yes: 153 reinternações em 40615 pacientes-dia = 3.77 por 1.000 pacientes-dia
-Diabetes no: 253 reinternações em 136144 pacientes-dia = 1.86 por 1.000 pacientes-dia
-Razão de taxas: 2.027
+<pre>Campos em branco: 745 ; proporção de brancos entre os pacientes que receberam o pacote: 0.126
+Razão de riscos com o campo do registro: 0.81
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5ad11864">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=302ee4af">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.9-N%C3%BAmero-necess%C3%A1rio-para-tratar-e-n%C3%BAmero-necess%C3%A1rio-para-causar-dano">6.9 Número necessário para tratar e número necessário para causar dano<a class="anchor-link" href="#6.9-N%C3%BAmero-necess%C3%A1rio-para-tratar-e-n%C3%BAmero-necess%C3%A1rio-para-causar-dano">¶</a></h3><p><em>Quantos pacientes precisam ser tratados para evitar uma infecção?</em></p>
+<h3 id="7.9-As-tr%C3%AAs-fam%C3%ADlias-de-erro-sistem%C3%A1tico">7.9 As três famílias de erro sistemático<a class="anchor-link" href="#7.9-As-tr%C3%AAs-fam%C3%ADlias-de-erro-sistem%C3%A1tico">¶</a></h3><p><em>Como seleção, informação e confusão mudam a estimativa?</em></p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1216ea32">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=da959917">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8131,19 +8157,22 @@ Razão de taxas: 2.027
 <div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. O pacote: a redução absoluta de risco e o número necessário para tratar (o inverso, arredondado para cima)</span>
-<span class="kn">import</span><span class="w"> </span><span class="nn">math</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. A razão de riscos do tabagismo para infecção na população inteira, com o tabagismo verdadeiro e com o relatado</span>
+<span class="k">for</span> <span class="n">column</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"smoker"</span><span class="p">,</span> <span class="s2">"smoker_reported"</span><span class="p">]:</span>
+    <span class="n">t</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="n">column</span><span class="p">],</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]]</span>
+    <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span>
+    <span class="n">c</span><span class="p">,</span> <span class="n">d</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Razão de riscos do tabagismo, usando"</span><span class="p">,</span> <span class="n">column</span> <span class="o">+</span> <span class="s2">":"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">a</span> <span class="o">/</span> <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">))</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">+</span> <span class="n">d</span><span class="p">)),</span> <span class="mi">2</span><span class="p">))</span>
 
-<span class="n">bundle_arr</span> <span class="o">=</span> <span class="n">bundle_p0</span> <span class="o">-</span> <span class="n">bundle_p1</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Redução absoluta de risco:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">bundle_arr</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="s2">"; número necessário para tratar:"</span><span class="p">,</span> <span class="n">math</span><span class="o">.</span><span class="n">ceil</span><span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="n">bundle_arr</span><span class="p">))</span>
+<span class="c1"># 2. Tabagismo verdadeiro contra relatado: a tabela de classificação errada que um investigador não vê</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"smoker"</span><span class="p">],</span> <span class="n">df</span><span class="p">[</span><span class="s2">"smoker_reported"</span><span class="p">]))</span>
 
-<span class="c1"># 2. Um cenário de menor risco: risco basal de 2%, com a razão de riscos do pacote</span>
-<span class="n">scenario_arr</span> <span class="o">=</span> <span class="mf">0.02</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">bundle_rr</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Número necessário para tratar com risco basal de 2%:"</span><span class="p">,</span> <span class="n">math</span><span class="o">.</span><span class="n">ceil</span><span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="n">scenario_arr</span><span class="p">))</span>
-
-<span class="c1"># 3. O exemplo de dano: 20 contra 10 eventos por 1.000 e o número necessário para causar dano</span>
-<span class="n">harm_increase</span> <span class="o">=</span> <span class="mi">20</span> <span class="o">/</span> <span class="mi">1000</span> <span class="o">-</span> <span class="mi">10</span> <span class="o">/</span> <span class="mi">1000</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Número necessário para causar dano:"</span><span class="p">,</span> <span class="n">math</span><span class="o">.</span><span class="n">ceil</span><span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="n">harm_increase</span><span class="p">))</span>
+<span class="c1"># 3. A razão de riscos do pacote na coorte com a infecção classificada pelo avaliador A</span>
+<span class="n">assessed</span> <span class="o">=</span> <span class="n">cohort</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">ssi_30d</span><span class="o">=</span><span class="n">cohort</span><span class="p">[</span><span class="s2">"ssi_assessor_a"</span><span class="p">])</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">assessed</span><span class="p">[</span><span class="s2">"bundle"</span><span class="p">],</span> <span class="n">assessed</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]]</span>
+<span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span>
+<span class="n">c</span><span class="p">,</span> <span class="n">d</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Razão de riscos do pacote com o avaliador A:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">a</span> <span class="o">/</span> <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">))</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">+</span> <span class="n">d</span><span class="p">)),</span> <span class="mi">2</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -8156,26 +8185,30 @@ Razão de taxas: 2.027
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Redução absoluta de risco: 0.0502 ; número necessário para tratar: 20
-Número necessário para tratar com risco basal de 2%: 105
-Número necessário para causar dano: 100
+<pre>Razão de riscos do tabagismo, usando smoker: 2.06
+Razão de riscos do tabagismo, usando smoker_reported: 1.81
+smoker_reported     no   yes
+smoker                      
+no               16232   357
+yes               1557  5854
+Razão de riscos do pacote com o avaliador A: 0.8
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=621d0c4c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9b39bb5c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.10-Fra%C3%A7%C3%A3o-atribu%C3%ADvel-entre-os-expostos">6.10 Fração atribuível entre os expostos<a class="anchor-link" href="#6.10-Fra%C3%A7%C3%A3o-atribu%C3%ADvel-entre-os-expostos">¶</a></h3><p><em>Que fração das infecções entre os expostos é atribuível ao diabetes?</em></p>
+<h3 id="7.11-Concord%C3%A2ncia-entre-avaliadores:-concord%C3%A2ncia-percentual-e-kappa">7.11 Concordância entre avaliadores: concordância percentual e kappa<a class="anchor-link" href="#7.11-Concord%C3%A2ncia-entre-avaliadores:-concord%C3%A2ncia-percentual-e-kappa">¶</a></h3><p><em>Quão bem dois avaliadores concordam, e quão válido é cada um?</em></p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=0aaaecb3">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5a432822">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8183,14 +8216,21 @@ Número necessário para causar dano: 100
 <div class="jp-InputPrompt jp-InputArea-prompt">In [8]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Infecções esperadas entre os 600 pacientes com diabetes ao risco dos sem diabetes e o excesso</span>
-<span class="n">expected_exposed</span> <span class="o">=</span> <span class="mi">600</span> <span class="o">*</span> <span class="n">p0</span>
-<span class="n">excess_exposed</span> <span class="o">=</span> <span class="mi">81</span> <span class="o">-</span> <span class="n">expected_exposed</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Infecções esperadas:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">expected_exposed</span><span class="p">),</span> <span class="s2">"; infecções em excesso:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">excess_exposed</span><span class="p">))</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. A tabela dos dois avaliadores e a concordância observada</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"ssi_assessor_a"</span><span class="p">],</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ssi_assessor_b"</span><span class="p">])</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">t</span><span class="p">)</span>
+<span class="n">n</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">)</span>
+<span class="n">p_o</span> <span class="o">=</span> <span class="p">(</span><span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">]</span> <span class="o">+</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">])</span> <span class="o">/</span> <span class="n">n</span>
 
-<span class="c1"># 2. A fração atribuível entre os expostos</span>
-<span class="n">af_exposed</span> <span class="o">=</span> <span class="p">(</span><span class="n">p1</span> <span class="o">-</span> <span class="n">p0</span><span class="p">)</span> <span class="o">/</span> <span class="n">p1</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Fração atribuível entre os expostos:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">af_exposed</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
+<span class="c1"># 2. A concordância esperada ao acaso a partir das proporções marginais de cada avaliador e o kappa</span>
+<span class="n">row</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="n">n</span>
+<span class="n">col</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">/</span> <span class="n">n</span>
+<span class="n">p_e</span> <span class="o">=</span> <span class="n">row</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span> <span class="o">*</span> <span class="n">col</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span> <span class="o">+</span> <span class="n">row</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span> <span class="o">*</span> <span class="n">col</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Concordância observada:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">p_o</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; esperada ao acaso:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">p_e</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; kappa:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">p_o</span> <span class="o">-</span> <span class="n">p_e</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p_e</span><span class="p">),</span> <span class="mi">2</span><span class="p">))</span>
+
+<span class="c1"># 3. A validade do avaliador A contra a situação de infecção conhecida: sensibilidade e especificidade</span>
+<span class="n">v</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"ssi_assessor_a"</span><span class="p">],</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Sensibilidade do avaliador A:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">v</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">v</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; especificidade:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">v</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]</span> <span class="o">/</span> <span class="n">v</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="mi">3</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -8203,25 +8243,29 @@ Número necessário para causar dano: 100
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Infecções esperadas: 37 ; infecções em excesso: 44
-Fração atribuível entre os expostos: 54.3 %
+<pre>ssi_assessor_b   yes     no
+ssi_assessor_a             
+yes             1721   1009
+no               703  20567
+Concordância observada: 0.929 ; esperada ao acaso: 0.808 ; kappa: 0.63
+Sensibilidade do avaliador A: 0.863 ; especificidade: 0.971
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cba18d50">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fe3a9675">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.11-Fra%C3%A7%C3%A3o-atribu%C3%ADvel-populacional">6.11 Fração atribuível populacional<a class="anchor-link" href="#6.11-Fra%C3%A7%C3%A3o-atribu%C3%ADvel-populacional">¶</a></h3><p><em>Que fração de todas as infecções é atribuível ao diabetes?</em></p>
+<h3 id="7.12-Concord%C3%A2ncia-entre-m%C3%A9todos:-an%C3%A1lise-de-Bland-Altman">7.12 Concordância entre métodos: análise de Bland-Altman<a class="anchor-link" href="#7.12-Concord%C3%A2ncia-entre-m%C3%A9todos:-an%C3%A1lise-de-Bland-Altman">¶</a></h3><p><em>O glicosímetro e o laboratório concordam?</em></p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=657dc1ad">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=00956620">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8229,161 +8273,13 @@ Fração atribuível entre os expostos: 54.3 %
 <div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. A fração atribuível populacional pela comparação direta e pela fórmula com a prevalência da exposição</span>
-<span class="n">population_risk</span> <span class="o">=</span> <span class="mi">192</span> <span class="o">/</span> <span class="mi">2400</span>
-<span class="n">exposure_prevalence</span> <span class="o">=</span> <span class="mi">600</span> <span class="o">/</span> <span class="mi">2400</span>
-<span class="n">paf_direct</span> <span class="o">=</span> <span class="p">(</span><span class="n">population_risk</span> <span class="o">-</span> <span class="n">p0</span><span class="p">)</span> <span class="o">/</span> <span class="n">population_risk</span>
-<span class="n">paf_formula</span> <span class="o">=</span> <span class="n">exposure_prevalence</span> <span class="o">*</span> <span class="p">(</span><span class="n">rr</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="n">exposure_prevalence</span> <span class="o">*</span> <span class="p">(</span><span class="n">rr</span> <span class="o">-</span> <span class="mi">1</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Fração atribuível populacional, direta:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">paf_direct</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%; pela fórmula:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">paf_formula</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Fração atribuível populacional, direta: 22.9 %; pela fórmula: 22.9 %
-</pre>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=41f3d497">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.12-Estratifica%C3%A7%C3%A3o-e-confus%C3%A3o">6.12 Estratificação e confusão<a class="anchor-link" href="#6.12-Estratifica%C3%A7%C3%A3o-e-confus%C3%A3o">¶</a></h3><p><em>Como a associação entre tabagismo e infecção se comporta dentro de cada classe de cirurgia?</em></p>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=9e441a33">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Tabagismo e infecção dentro de cada classe de cirurgia: as quatro células e a razão de riscos da classe</span>
-<span class="k">for</span> <span class="n">surgery_class</span><span class="p">,</span> <span class="n">part</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"surgery_class"</span><span class="p">,</span> <span class="n">sort</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
-    <span class="n">class_table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">part</span><span class="p">[</span><span class="s2">"smoker"</span><span class="p">],</span> <span class="n">part</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span>
-    <span class="n">class_table</span> <span class="o">=</span> <span class="n">class_table</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="n">fill_value</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
-    <span class="n">a</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">class_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">])</span>
-    <span class="n">b</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">class_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">])</span>
-    <span class="n">c</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">class_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">])</span>
-    <span class="n">d</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">class_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">])</span>
-    <span class="n">stratum_rr</span> <span class="o">=</span> <span class="p">(</span><span class="n">a</span> <span class="o">/</span> <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">))</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">+</span> <span class="n">d</span><span class="p">))</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Classe"</span><span class="p">,</span> <span class="n">surgery_class</span> <span class="o">+</span> <span class="s2">": células"</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">d</span><span class="p">,</span> <span class="s2">"; razão de riscos"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">stratum_rr</span><span class="p">,</span> <span class="mi">2</span><span class="p">))</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Classe clean: células 32 570 10 458 ; razão de riscos 2.49
-Classe contaminated: células 29 128 121 1052 ; razão de riscos 1.79
-</pre>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=50c6ea6d">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.13-Paradoxo-de-Simpson">6.13 Paradoxo de Simpson<a class="anchor-link" href="#6.13-Paradoxo-de-Simpson">¶</a></h3><p><em>Uma comparação bruta pode se inverter quando a mistura de casos é igualada?</em></p>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=15b277d5">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [11]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Dois hospitais: mortalidade bruta e mortalidade com uma mistura de casos comum (metade graves, metade leves)</span>
-<span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">severe_n</span><span class="p">,</span> <span class="n">severe_deaths</span><span class="p">,</span> <span class="n">mild_n</span><span class="p">,</span> <span class="n">mild_deaths</span> <span class="ow">in</span> <span class="p">[</span>
-    <span class="p">(</span><span class="s2">"A"</span><span class="p">,</span> <span class="mi">200</span><span class="p">,</span> <span class="mi">40</span><span class="p">,</span> <span class="mi">800</span><span class="p">,</span> <span class="mi">16</span><span class="p">),</span>
-    <span class="p">(</span><span class="s2">"B"</span><span class="p">,</span> <span class="mi">800</span><span class="p">,</span> <span class="mi">120</span><span class="p">,</span> <span class="mi">200</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span>
-<span class="p">]:</span>
-    <span class="n">crude</span> <span class="o">=</span> <span class="p">(</span><span class="n">severe_deaths</span> <span class="o">+</span> <span class="n">mild_deaths</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">severe_n</span> <span class="o">+</span> <span class="n">mild_n</span><span class="p">)</span>
-    <span class="n">common_mix</span> <span class="o">=</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="n">severe_deaths</span> <span class="o">/</span> <span class="n">severe_n</span> <span class="o">+</span> <span class="mf">0.5</span> <span class="o">*</span> <span class="n">mild_deaths</span> <span class="o">/</span> <span class="n">mild_n</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Hospital"</span><span class="p">,</span> <span class="n">name</span> <span class="o">+</span> <span class="s2">": mortalidade bruta"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">crude</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%; com mistura de casos comum"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">common_mix</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Hospital A: mortalidade bruta 5.6 %; com mistura de casos comum 11.0 %
-Hospital B: mortalidade bruta 12.2 %; com mistura de casos comum 8.0 %
-</pre>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9c6893d1">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.14-O-que-um-estudo-de-caso-controle-pode-estimar">6.14 O que um estudo de caso-controle pode estimar<a class="anchor-link" href="#6.14-O-que-um-estudo-de-caso-controle-pode-estimar">¶</a></h3><p><em>O que um estudo de caso-controle pode estimar?</em></p>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=05ab06ac">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Todos os casos de infecção e quatro controles por caso sorteados entre os pacientes sem infecção (semente 7)</span>
-<span class="n">cases</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span><span class="p">]</span>
-<span class="n">noncases</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"no"</span><span class="p">]</span>
-<span class="n">controls</span> <span class="o">=</span> <span class="n">noncases</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">4</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">cases</span><span class="p">),</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">7</span><span class="p">)</span>
-<span class="n">case_control</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">cases</span><span class="p">,</span> <span class="n">controls</span><span class="p">],</span> <span class="n">ignore_index</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Leituras pareadas de glicose: o glicosímetro e o laboratório</span>
+<span class="n">g</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"data/glucose_pairs.csv"</span><span class="p">)</span>
+<span class="n">diff</span> <span class="o">=</span> <span class="n">g</span><span class="p">[</span><span class="s2">"glucose_meter"</span><span class="p">]</span> <span class="o">-</span> <span class="n">g</span><span class="p">[</span><span class="s2">"glucose_lab"</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Correlação entre o laboratório e o glicosímetro:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="s2">"glucose_lab"</span><span class="p">]</span><span class="o">.</span><span class="n">corr</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="s2">"glucose_meter"</span><span class="p">]),</span> <span class="mi">2</span><span class="p">))</span>
 
-<span class="c1"># 2. A tabela de diabetes e situação de caso na amostra de caso-controle</span>
-<span class="n">cc_table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">case_control</span><span class="p">[</span><span class="s2">"diabetes"</span><span class="p">],</span> <span class="n">case_control</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span>
-<span class="n">cc_table</span> <span class="o">=</span> <span class="n">cc_table</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="n">fill_value</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
-<span class="n">a</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">cc_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">])</span>
-<span class="n">b</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">cc_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">])</span>
-<span class="n">c</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">cc_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">])</span>
-<span class="n">d</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">cc_table</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">])</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Células a, b, c, d:"</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span>
-
-<span class="c1"># 3. A razão de chances e as frações das linhas (que não são riscos populacionais)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Razão de chances:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">a</span> <span class="o">*</span> <span class="n">d</span> <span class="o">/</span> <span class="p">(</span><span class="n">b</span> <span class="o">*</span> <span class="n">c</span><span class="p">),</span> <span class="mi">3</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Frações das linhas com diabetes e sem diabetes:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">a</span> <span class="o">/</span> <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">),</span> <span class="mi">3</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">+</span> <span class="n">d</span><span class="p">),</span> <span class="mi">3</span><span class="p">))</span>
+<span class="c1"># 2. Bland-Altman: a diferença média e os limites de concordância (média mais ou menos 1,96 desvio padrão)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Diferença média:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">diff</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"; desvio padrão:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">diff</span><span class="o">.</span><span class="n">std</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"; limites:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">diff</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">-</span> <span class="mf">1.96</span> <span class="o">*</span> <span class="n">diff</span><span class="o">.</span><span class="n">std</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"a"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">diff</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">+</span> <span class="mf">1.96</span> <span class="o">*</span> <span class="n">diff</span><span class="o">.</span><span class="n">std</span><span class="p">(),</span> <span class="mi">1</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -8396,16 +8292,15 @@ Hospital B: mortalidade bruta 12.2 %; com mistura de casos comum 8.0 %
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Células a, b, c, d: 81 179 111 589
-Razão de chances: 2.401
-Frações das linhas com diabetes e sem diabetes: 0.312 0.159
+<pre>Correlação entre o laboratório e o glicosímetro: 0.96
+Diferença média: 6.6 ; desvio padrão: 8.7 ; limites: -10.5 a 23.6
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e15bd872">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3663deb8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8416,115 +8311,314 @@ Frações das linhas com diabetes e sem diabetes: 0.312 0.159
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9c9690a6">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=99d57097">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-1.-A-tabela-da-sobremesa">6.17 Exercício 1. A tabela da sobremesa<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-1.-A-tabela-da-sobremesa">¶</a></h3>
+<h3 id="7.16-Exerc%C3%ADcio-1.-Mobiliza%C3%A7%C3%A3o-precoce-e-pneumonia">7.16 Exercício 1. Mobilização precoce e pneumonia<a class="anchor-link" href="#7.16-Exerc%C3%ADcio-1.-Mobiliza%C3%A7%C3%A3o-precoce-e-pneumonia">¶</a></h3>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fe72ef8a">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8f59c823">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Com a exposição nas linhas e a doença na primeira coluna,
-$a=44$, $b=116$, $c=14$, $d=66$. Os totais das linhas são 160 e 80.
-Os riscos de ataque são $44/160=27{,}5\%$ e $14/80=17{,}5\%$.
-Em contraste, $44/58=75{,}9\%$ é a fração dos convidados doentes que comeram a
-sobremesa. Seu denominador contém casos, e não todos os que comeram a sobremesa.</p>
+<p>População: adultos submetidos a cirurgia de quadril no hospital. Exposição:
+mobilização em até 24 horas após a cirurgia, em comparação com mobilização mais tardia.
+Desfecho: pneumonia segundo uma definição declarada. Tempo: trinta dias a partir da cirurgia.
+O experimento-alvo incluiria os pacientes elegíveis, atribuiria mobilização precoce ou tardia
+por sorteio e acompanharia todos por trinta dias. Um estudo a partir dos registros da enfermaria
+se afasta dele em pelo menos dois pontos: a mobilização é decidida pela
+equipe, de modo que os pacientes mais frágeis são mobilizados tarde (confusão por
+indicação); e o relógio começa na cirurgia para todos, mas um paciente que
+desenvolve pneumonia no dia 1 pode ter a mobilização precoce adiada, de modo que a classificação pelo tempo eventual de mobilização pode depender de um desfecho
+anterior. As estratégias-alvo e o tratamento da janela de 24 horas
+devem ser especificados antes do seguimento; simplesmente reclassificar os pacientes depois
+não restaura a comparação randomizada.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5ec06abe">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cb415c43">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-2.-Lendo-uma-matriz-de-confus%C3%A3o">6.17 Exercício 2. Lendo uma matriz de confusão<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-2.-Lendo-uma-matriz-de-confus%C3%A3o">¶</a></h3>
+<h3 id="7.16-Exerc%C3%ADcio-2.-O-que-uma-fotografia-pode-medir">7.16 Exercício 2. O que uma fotografia pode medir<a class="anchor-link" href="#7.16-Exerc%C3%ADcio-2.-O-que-uma-fotografia-pode-medir">¶</a></h3>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=bfea9e8f">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8266fd58">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<table>
-<thead>
-<tr>
-<th></th>
-<th>Condição presente</th>
-<th>Condição ausente</th>
-<th>Total</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Teste positivo</td>
-<td>24 (VP)</td>
-<td>17 (FP)</td>
-<td>41</td>
-</tr>
-<tr>
-<td>Teste negativo</td>
-<td>6 (FN)</td>
-<td>153 (VN)</td>
-<td>159</td>
-</tr>
-<tr>
-<td>Total</td>
-<td>30</td>
-<td>170</td>
-<td>200</td>
-</tr>
-</tbody>
-</table>
-<p>Há 17 falsos positivos e 6 falsos negativos. Entre os 30 pacientes
-com a condição, $24/30=80\%$ têm teste positivo. Entre os 41 pacientes com teste
-positivo, $24/41=58{,}5\%$ têm a condição. A primeira medida parte da
-classificação de referência e a segunda, do resultado do teste.</p>
+<p>A proporção de pacientes internados com ferida infectada: sim, é uma prevalência
+entre os presentes. O risco em trinta dias: não, exige o seguimento de todas as
+operações, e a fotografia sobrerrepresenta as internações longas. A proporção de
+operações do mês com o pacote: somente se o pacote for registrado para
+todos os operados naquele mês, o que é uma questão de registro, e não de levantamento;
+os pacientes internados presentes não são as operações do mês. Se o
+pacote reduz o risco: não, pelas duas razões acima e porque o retrato
+não consegue ordenar exposição e desfecho no tempo.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=13d3fd97">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a15bc275">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-3.-Sexo-e-infec%C3%A7%C3%A3o">6.17 Exercício 3. Sexo e infecção<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-3.-Sexo-e-infec%C3%A7%C3%A3o">¶</a></h3>
+<h3 id="7.16-Exerc%C3%ADcio-3.-Diabetes-entre-hospitais-e-dentro-dos-pacientes">7.16 Exercício 3. Diabetes entre hospitais e dentro dos pacientes<a class="anchor-link" href="#7.16-Exerc%C3%ADcio-3.-Diabetes-entre-hospitais-e-dentro-dos-pacientes">¶</a></h3>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=352b995e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=59b1b247">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>As quatro células, com os homens primeiro, são 91, 1.118, 101 e 1.090.
-Os homens têm risco de infecção de $91/1.209=7{,}53\%$ e as mulheres,
-$101/1.191=8{,}48\%$. A diferença, homens menos mulheres, é
-$-0{,}953$ ponto percentual: o risco observado é ligeiramente menor nos homens.
-O código a seguir reproduz os riscos e a diferença.
-A diferença negativa impressa descreve esta comparação sem estabelecer
-que o sexo em si a explique.</p>
+<p>A correlação no nível dos hospitais é 0,35. O diabetes foi gerado com a
+mesma probabilidade de 25% em todos os hospitais, de modo que suas proporções por hospital
+variam apenas pela amostra realizada, enquanto a infecção também varia com
+o perfil de casos e outras características do hospital; a razão de risco no nível
+individual, 2,52, compara diretamente pacientes diabéticos com não diabéticos. Uma
+responde “hospitais com mais diabéticos têm mais infecções” e a
+outra “pacientes diabéticos se infectam com mais frequência”.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f1754ec4">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=71048e02">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Entre hospitais: a correlação entre a proporção com diabetes e a proporção de infecções</span>
+<span class="n">flags</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">"hospital"</span><span class="p">:</span> <span class="n">df</span><span class="p">[</span><span class="s2">"hospital"</span><span class="p">],</span> <span class="s2">"diabetes"</span><span class="p">:</span> <span class="n">df</span><span class="p">[</span><span class="s2">"diabetes"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"infection"</span><span class="p">:</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span><span class="p">})</span>
+<span class="n">by_h</span> <span class="o">=</span> <span class="n">flags</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"hospital"</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Correlação entre hospitais:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">by_h</span><span class="p">[</span><span class="s2">"diabetes"</span><span class="p">]</span><span class="o">.</span><span class="n">corr</span><span class="p">(</span><span class="n">by_h</span><span class="p">[</span><span class="s2">"infection"</span><span class="p">]),</span> <span class="mi">2</span><span class="p">))</span>
+
+<span class="c1"># 2. Entre pacientes: a razão de riscos do diabetes para infecção</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"diabetes"</span><span class="p">],</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Razão de riscos do diabetes:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span> <span class="o">/</span> <span class="p">(</span><span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()),</span> <span class="mi">2</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Correlação entre hospitais: 0.35
+Razão de riscos do diabetes: 2.52
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7f2f49e7">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="7.16-Exerc%C3%ADcio-4.-Estratificando-por-hospital">7.16 Exercício 4. Estratificando por hospital<a class="anchor-link" href="#7.16-Exerc%C3%ADcio-4.-Estratificando-por-hospital">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=66c9e587">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Nove hospitais adotaram o pacote; suas razões vão de 0,54 a 1,18 e
+apenas uma fica abaixo de 0,60. Estratificar mantém fixa a pertença ao hospital;
+isso não torna receptores e não receptores comparáveis quanto ao risco do paciente
+ou ao tempo calendário dentro de cada hospital. As razões também variam
+por acaso. Dentro desta coorte elegível, a estratificação por classe de cirurgia e diabetes
+controla a confusão codificada no gerador. Suas estimativas ainda
+variam por acaso e não precisam ser exatamente iguais ao efeito gerador.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c3fa649e">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [11]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. A razão de riscos do pacote dentro de cada hospital da coorte</span>
+<span class="k">for</span> <span class="n">h</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">cohort</span><span class="p">[</span><span class="s2">"hospital"</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">()):</span>
+    <span class="n">sub</span> <span class="o">=</span> <span class="n">cohort</span><span class="p">[</span><span class="n">cohort</span><span class="p">[</span><span class="s2">"hospital"</span><span class="p">]</span> <span class="o">==</span> <span class="n">h</span><span class="p">]</span>
+    <span class="n">t</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">sub</span><span class="p">[</span><span class="s2">"bundle"</span><span class="p">],</span> <span class="n">sub</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]]</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Hospital"</span><span class="p">,</span> <span class="n">h</span> <span class="o">+</span> <span class="s2">": razão de riscos"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span> <span class="o">/</span> <span class="p">(</span><span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()),</span> <span class="mi">2</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Hospital H04: razão de riscos 1.18
+Hospital H05: razão de riscos 0.99
+Hospital H06: razão de riscos 0.79
+Hospital H07: razão de riscos 0.83
+Hospital H08: razão de riscos 0.61
+Hospital H09: razão de riscos 0.85
+Hospital H10: razão de riscos 0.79
+Hospital H11: razão de riscos 0.54
+Hospital H12: razão de riscos 0.74
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=062b2727">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="7.16-Exerc%C3%ADcio-5.-Rastreando-metade-das-perdas">7.16 Exercício 5. Rastreando metade das perdas<a class="anchor-link" href="#7.16-Exerc%C3%ADcio-5.-Rastreando-metade-das-perdas">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9d4f6991">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Rastrear essa metade aleatória move a razão de 1,02 para 0,89, em direção à
+associação da coorte completa de 0,76. Não há regra segundo a qual rastrear metade
+remova metade do viés: uma razão de risco combina numeradores e
+denominadores que mudam de forma não linear, e a amostra rastreada varia por acaso.
+O grupo não rastreado ainda pode ser sistematicamente diferente. Rastrear apenas
+pacientes fáceis de contatar não precisa ter o mesmo resultado.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=dac5bc84">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Rastrear metade dos pacientes perdidos no seguimento (semente 8) e juntá-los aos registros completos</span>
+<span class="n">lost</span> <span class="o">=</span> <span class="n">cohort</span><span class="p">[</span><span class="n">cohort</span><span class="p">[</span><span class="s2">"followup_complete"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"no"</span><span class="p">]</span>
+<span class="n">traced</span> <span class="o">=</span> <span class="n">lost</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">8</span><span class="p">)</span>
+<span class="n">known</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">cohort</span><span class="p">[</span><span class="n">cohort</span><span class="p">[</span><span class="s2">"followup_complete"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span><span class="p">],</span> <span class="n">traced</span><span class="p">])</span>
+
+<span class="c1"># 2. A razão de riscos do pacote entre os registros conhecidos</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">known</span><span class="p">[</span><span class="s2">"bundle"</span><span class="p">],</span> <span class="n">known</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Registros conhecidos:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">known</span><span class="p">),</span> <span class="s2">"; razão de riscos:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span> <span class="o">/</span> <span class="p">(</span><span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()),</span> <span class="mi">2</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Registros conhecidos: 7988 ; razão de riscos: 0.89
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=af0a7e82">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="7.16-Exerc%C3%ADcio-6.-Controles-de-um-ambulat%C3%B3rio">7.16 Exercício 6. Controles de um ambulatório<a class="anchor-link" href="#7.16-Exerc%C3%ADcio-6.-Controles-de-um-ambulat%C3%B3rio">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=dac94ffc">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>A população de origem dos casos são os pacientes operados nos doze
+hospitais durante o período do estudo, já que qualquer um deles poderia ter se tornado
+caso. Os pacientes ambulatoriais de uma clínica não são essa população: não foram
+operados e vêm de uma única área de abrangência. Se a exposição fosse mais comum
+nessa área, os controles seriam mais frequentemente expostos do que a população de
+origem, a razão de chances seria empurrada para perto de 1 ou abaixo dele para uma exposição
+nociva, e o erro seria viés de seleção, não reparado simplesmente ajustando para as covariáveis medidas. São necessárias melhor amostragem
+dos controles ou informação adicional sobre o mecanismo de seleção.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=dcbbacec">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="7.16-Exerc%C3%ADcio-7.-O-campo-em-branco">7.16 Exercício 7. O campo em branco<a class="anchor-link" href="#7.16-Exerc%C3%ADcio-7.-O-campo-em-branco">¶</a></h3>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=710fb00a">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>Ler os brancos como “não” dá 0,81 e como “sim” dá 0,76. O segundo
+acerta, aqui, porque todo branco pertence a um receptor verdadeiro,
+mas o analista não pode saber isso a partir dos dados; o dicionário de dados deve dizer
+o que um branco significa (não administrado ou não registrado) e, se não puder, a
+análise relata ambos.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=7a4e8a9e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8532,14 +8626,12 @@ que o sexo em si a explique.</p>
 <div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Risco de infecção por sexo, em %: homens e mulheres</span>
-<span class="n">sex_table</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"sex"</span><span class="p">],</span> <span class="n">df</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span>
-<span class="n">sex_table</span> <span class="o">=</span> <span class="n">sex_table</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="p">[</span><span class="s2">"M"</span><span class="p">,</span> <span class="s2">"F"</span><span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">])</span>
-<span class="n">sex_risks</span> <span class="o">=</span> <span class="n">sex_table</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">sex_table</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Risco em homens e em mulheres (%):"</span><span class="p">,</span> <span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">sex_risks</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
-
-<span class="c1"># 2. A diferença de riscos entre homens e mulheres, em pontos percentuais</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Diferença de riscos, homens menos mulheres:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="p">(</span><span class="n">sex_risks</span><span class="p">[</span><span class="s2">"M"</span><span class="p">]</span> <span class="o">-</span> <span class="n">sex_risks</span><span class="p">[</span><span class="s2">"F"</span><span class="p">]),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"percentage points"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Recodificar o campo em branco do registro como "no" e depois como "yes", e comparar as razões de riscos do pacote</span>
+<span class="n">registry</span> <span class="o">=</span> <span class="n">cohort</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">]:</span>
+    <span class="n">registry</span><span class="p">[</span><span class="s2">"b"</span><span class="p">]</span> <span class="o">=</span> <span class="n">registry</span><span class="p">[</span><span class="s2">"bundle_recorded"</span><span class="p">]</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">""</span><span class="p">,</span> <span class="n">value</span><span class="p">)</span>
+    <span class="n">t</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">registry</span><span class="p">[</span><span class="s2">"b"</span><span class="p">],</span> <span class="n">registry</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span><span class="o">.</span><span class="n">loc</span><span class="p">[[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">],</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]]</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Brancos recodificados como"</span><span class="p">,</span> <span class="n">value</span> <span class="o">+</span> <span class="s2">": razão de riscos"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span> <span class="o">/</span> <span class="p">(</span><span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">t</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="s2">"no"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()),</span> <span class="mi">2</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -8552,128 +8644,97 @@ que o sexo em si a explique.</p>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Risco em homens e em mulheres (%): [7.53, 8.48]
-Diferença de riscos, homens menos mulheres: -0.953 percentage points
+<pre>Brancos recodificados como no: razão de riscos 0.81
+Brancos recodificados como yes: razão de riscos 0.76
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ce1d85a0">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6a372266">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-4.-Raz%C3%B5es-de-risco">6.17 Exercício 4. Razões de risco<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-4.-Raz%C3%B5es-de-risco">¶</a></h3>
+<h3 id="7.16-Exerc%C3%ADcio-8.-Tr%C3%AAs-fam%C3%ADlias">7.16 Exercício 8. Três famílias<a class="anchor-link" href="#7.16-Exerc%C3%ADcio-8.-Tr%C3%AAs-fam%C3%ADlias">¶</a></h3>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6d276029">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2ec79578">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Os riscos no ensaio são $100/2.000=0{,}05$ e $150/2.000=0{,}075$:
-$\mathrm{RD}=-0{,}025$, $\mathrm{RR}=2/3\approx0{,}667$ e
-$\mathrm{RRR}=1/3\approx33{,}3\%$ em dois anos.
-Para a sobremesa, $\mathrm{RR}=0{,}275/0{,}175\approx1{,}57$, acima do valor de
-1,33 da comparação com os frutos do mar. A sobremesa também tem a maior diferença
-absoluta, 10 contra aproximadamente 7 pontos percentuais. Os convidados podem ter
-comido os dois pratos; exposição conjunta, momento da ingestão, sintomas e achados
-laboratoriais pertinentes são necessários para investigar a causalidade. A maior
-razão, isoladamente, não identifica o culpado.</p>
+<p>(a) Viés de seleção: voluntários diferem dos não voluntários de maneiras relacionadas ao
+desfecho. (b) Viés de informação, diferencial (viés de memória): a
+exposição é medida de forma mais completa nos casos. (c) Confusão por
+indicação: a gravidade está associada à prescrição e afeta a
+mortalidade. (d) Viés de seleção: perda relacionada tanto à exposição quanto ao desfecho.
+(e) Viés de informação diferencial: a pressão arterial é o desfecho, e seu
+erro de medida depende da obesidade, a exposição.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=45458cce">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=14bbba77">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-5.-Preval%C3%AAncia">6.17 Exercício 5. Prevalência<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-5.-Preval%C3%AAncia">¶</a></h3>
+<h3 id="7.16-Exerc%C3%ADcio-9.-Duas-enfermeiras-e-300-les%C3%B5es">7.16 Exercício 9. Duas enfermeiras e 300 lesões<a class="anchor-link" href="#7.16-Exerc%C3%ADcio-9.-Duas-enfermeiras-e-300-les%C3%B5es">¶</a></h3>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=16ebf39e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=315a02a3">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>As prevalências são $90/300=30\%$ e $45/300=15\%$, o que dá RP $=2$ e uma
-diferença de 15 pontos percentuais. Uma frase compatível é: “Na avaliação, a dor
-lombar estava presente em 30% dos profissionais de enfermagem da enfermaria e em
-15% dos do ambulatório, uma razão de prevalências de 2.” O inquérito não
-verificou dor nas costas de início recente ao longo do seguimento.</p>
+<p>Porcentagem de concordância $p_o=(42+228)/300=0{,}900$. A enfermeira A classifica 60/300 = 0,200
+como presente e a enfermeira B 54/300 = 0,180, de modo que
+$p_e=0{,}200\times0{,}180+0{,}800\times0{,}820=0{,}692$ e
+$\kappa=(0{,}900-0{,}692)/(1-0{,}692)=0{,}68$. A mudança da prevalência de lesões pode alterar tanto a concordância observada quanto a
+concordância esperada pelas margens, mesmo que a sensibilidade e a
+especificidade das enfermeiras permaneçam constantes. A tabela não identifica a prevalência verdadeira
+nem as taxas de erro de nenhuma das enfermeiras. Portanto, ela não pode determinar o tamanho nem a
+direção de uma mudança no kappa em uma segunda enfermaria.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4deb155d">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7d632b02">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-6.-Risco-e-chance-(odds)">6.17 Exercício 6. Risco e chance (odds)<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-6.-Risco-e-chance-(odds)">¶</a></h3>
+<h3 id="7.16-Exerc%C3%ADcio-10.-Quarenta-miligramas-somados-a-cada-leitura-do-glicos%C3%ADmetro">7.16 Exercício 10. Quarenta miligramas somados a cada leitura do glicosímetro<a class="anchor-link" href="#7.16-Exerc%C3%ADcio-10.-Quarenta-miligramas-somados-a-cada-leitura-do-glicos%C3%ADmetro">¶</a></h3>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=546704d3">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=15182f78">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Para riscos de 0,40 e 0,20, RR $=2$ e
-OR $=(0{,}40/0{,}60)/(0{,}20/0{,}80)=2{,}667$.
-O fator é $0{,}80/0{,}60=1{,}333$, de modo que a OR excede a RR em 33,3%.
-Para riscos de 0,04 e 0,02, RR $=2$ e
-OR $=(0{,}04/0{,}96)/(0{,}02/0{,}98)=2{,}0417$.
-O fator é $0{,}98/0{,}96=1{,}02083$, um excesso relativo de 2,08%. A segunda
-aproximação é mais próxima; se essa discrepância é aceitável depende do uso
-pretendido.</p>
+<p>A correlação permanece inalterada em 0,96; a diferença média passa de 6,6 para
+46,6 mg/dL e os limites de concordância de $-10{,}5$ a $23{,}6$ para $29{,}5$ a
+$63{,}6$; o desvio padrão das diferenças permanece inalterado. O glicosímetro modificado lê 46,6 mg/dL a mais em média, com variação
+substancial entre pacientes, e ainda assim mantém a mesma correlação alta: a correlação mede se os dois sobem juntos, e não
+se concordam.</p>
 </div>
 </div>
 </div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=decd2ff2">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-7.-Taxas">6.17 Exercício 7. Taxas<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-7.-Taxas">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ba5a7f9e">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>As taxas de curativo são $30/1.500\times1.000=20$ e
-$20/2.500\times1.000=8$ infecções por 1.000 cateteres-dia.
-A razão de taxas é $20/8=2{,}5$ e a diferença é de 12 infecções por
-1.000 cateteres-dia. Para a comparação do pacote de medidas (<em>bundle</em>), o bloco
-seguinte soma as reinternações e o tempo em risco em cada grupo.
-A razão de taxas observada é 0,85. Nenhum dos dois conjuntos de taxas brutas
-estabelece um efeito da intervenção: elegibilidade, prognóstico, seleção e
-processos de observação precisam sustentar uma comparação causal.</p>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8ccca6d8">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5c46bdb4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8681,17 +8742,10 @@ processos de observação precisam sustentar uma comparação causal.</p>
 <div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Primeiras reinternações e dias de seguimento com e sem o pacote</span>
-<span class="n">bundle_rates</span> <span class="o">=</span> <span class="p">{}</span>
-<span class="k">for</span> <span class="n">group</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]:</span>
-    <span class="n">part</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"bundle"</span><span class="p">]</span> <span class="o">==</span> <span class="n">group</span><span class="p">]</span>
-    <span class="n">events</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">part</span><span class="p">[</span><span class="s2">"readmitted_90d"</span><span class="p">]</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="s2">"yes"</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
-    <span class="n">days</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">part</span><span class="p">[</span><span class="s2">"followup_days"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
-    <span class="n">bundle_rates</span><span class="p">[</span><span class="n">group</span><span class="p">]</span> <span class="o">=</span> <span class="n">events</span> <span class="o">/</span> <span class="n">days</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Pacote"</span><span class="p">,</span> <span class="n">group</span> <span class="o">+</span> <span class="s2">":"</span><span class="p">,</span> <span class="n">events</span><span class="p">,</span> <span class="s2">"reinternações em"</span><span class="p">,</span> <span class="n">days</span><span class="p">,</span> <span class="s2">"patient-days"</span><span class="p">)</span>
-
-<span class="c1"># 2. A razão de taxas do pacote</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Razão de taxas do pacote:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">bundle_rates</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">bundle_rates</span><span class="p">[</span><span class="s2">"no"</span><span class="p">],</span> <span class="mi">3</span><span class="p">))</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Quarenta miligramas somados a cada leitura do glicosímetro: a correlação, a diferença média e os limites de concordância</span>
+<span class="n">meter</span> <span class="o">=</span> <span class="n">g</span><span class="p">[</span><span class="s2">"glucose_meter"</span><span class="p">]</span> <span class="o">+</span> <span class="mi">40</span>
+<span class="n">diff</span> <span class="o">=</span> <span class="n">meter</span> <span class="o">-</span> <span class="n">g</span><span class="p">[</span><span class="s2">"glucose_lab"</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Correlação:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="s2">"glucose_lab"</span><span class="p">]</span><span class="o">.</span><span class="n">corr</span><span class="p">(</span><span class="n">meter</span><span class="p">),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"; diferença média:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">diff</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"; desvio padrão:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">diff</span><span class="o">.</span><span class="n">std</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"; limites:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">diff</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">-</span> <span class="mf">1.96</span> <span class="o">*</span> <span class="n">diff</span><span class="o">.</span><span class="n">std</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"a"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">diff</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">+</span> <span class="mf">1.96</span> <span class="o">*</span> <span class="n">diff</span><span class="o">.</span><span class="n">std</span><span class="p">(),</span> <span class="mi">1</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -8704,362 +8758,80 @@ processos de observação precisam sustentar uma comparação causal.</p>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Pacote yes: 192 reinternações em 90760 patient-days
-Pacote no: 214 reinternações em 85999 patient-days
-Razão de taxas do pacote: 0.85
+<pre>Correlação: 0.96 ; diferença média: 46.6 ; desvio padrão: 8.7 ; limites: 29.5 a 63.6
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=226eaa9c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5b5cb048">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-8.-Risco-basal-e-NNT">6.17 Exercício 8. Risco basal e NNT<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-8.-Risco-basal-e-NNT">¶</a></h3>
+<h3 id="7.16-Exerc%C3%ADcio-11.-Sensibilidade-e-especificidade-do-autorrelato">7.16 Exercício 11. Sensibilidade e especificidade do autorrelato<a class="anchor-link" href="#7.16-Exerc%C3%ADcio-11.-Sensibilidade-e-especificidade-do-autorrelato">¶</a></h3>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=59aed2e6">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a8d3e28f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>A RAR no ensaio é $0{,}075-0{,}05=0{,}025$, o que dá NNT $=40$ em dois anos.
-Mantendo a RR em $2/3$ quando o risco do comparador é 0,02, o risco no tratamento
-é $0{,}01\overline{3}$, a RAR é $0{,}00\overline{6}$ e o NNT $=150$.
-O segundo cálculo supõe que o mesmo efeito relativo causal se transporta
-para a nova população. Sob essa suposição, um risco basal menor dá menos benefício
-absoluto.</p>
+<p>A partir da tabela, 5.854 dos 7.411 fumantes verdadeiros relatam fumar
+(sensibilidade 0,79) e 16.232 dos 16.589 não fumantes relatam não
+fumar (especificidade 0,98). O grupo de fumantes relatados contém, portanto, alguns
+não fumantes e, mais importante, o grupo de não fumantes relatados contém
+1.557 fumantes verdadeiros com o risco de um fumante. Cada grupo é uma mistura dos
+dois grupos verdadeiros, e uma mistura de dois riscos fica entre eles, de modo que a
+razão observada, 1,81, fica entre a associação dos dados completos de 2,06 e 1 nesta simulação. Esta não é uma
+regra universal de direção do viés para todos os contextos de erro de medida.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=55f64e7f">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8a760b6e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-9.-Dano">6.17 Exercício 9. Dano<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-9.-Dano">¶</a></h3>
+<h3 id="7.16-Exerc%C3%ADcio-12.-Escolhendo-o-delineamento">7.16 Exercício 12. Escolhendo o delineamento<a class="anchor-link" href="#7.16-Exerc%C3%ADcio-12.-Escolhendo-o-delineamento">¶</a></h3>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f714d667">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=de95f3b0">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Os riscos são $18/900=0{,}02$ e $6/900=0{,}00\overline{6}$.
-O aumento é $12/900=0{,}01\overline{3}$, ou 1,33 ponto percentual.
-NND $=900/12=75$ em um ano para sangramento maior. Comparar esse número com
-um NNT para acidente vascular cerebral em dois anos exige também comparar os
-períodos, as consequências clínicas dos dois desfechos e suas incertezas.</p>
+<p>(a) Levantamento transversal com medida de glicose: prevalência de
+diabetes não diagnosticado. (b) Estudo de caso-controle, já que a reação é rara:
+razão de chances para a variante. (c) Coorte de trabalhadores do turno noturno e
+do turno diurno, idealmente a partir de registros ocupacionais com longo seguimento:
+taxas e razões de taxas para cada câncer. (d) Um experimento entre os
+serviços, o delineamento randomizado por conglomerados do Capítulo 9;
+na falta dele, um estudo controlado de antes e depois: diferença no tempo médio de
+espera. (e) Um estudo de concordância com medidas pareadas nos mesmos
+pacientes: diferença média e limites de concordância, e não uma correlação.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e64da643">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-10.-Fra%C3%A7%C3%A3o-atribu%C3%ADvel-nos-expostos">6.17 Exercício 10. Fração atribuível nos expostos<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-10.-Fra%C3%A7%C3%A3o-atribu%C3%ADvel-nos-expostos">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b87d2a73">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>O risco nos não expostos é $10/200=0{,}05$. Se ele se aplicasse aos 200 pacientes
-expostos com a retirada da exposição, a contagem esperada seria 10 em vez de 30,
-uma diferença de 20. A fração nos expostos é $20/30=66{,}7\%$.
-Chamar essas infecções de evitáveis afirma uma comparação de intervenção causal:
-a retirada especificada daria a esses pacientes o risco de comparação.
-A tabela observada, por si só, fornece a associação, e não essa afirmação.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=091ab8b9">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-11.-Fra%C3%A7%C3%A3o-populacional">6.17 Exercício 11. Fração populacional<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-11.-Fra%C3%A7%C3%A3o-populacional">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8b3cb9b8">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>A RR na coorte é $(81/600)/(111/1.800)=2{,}\overline{189}$.
-Com 10% de prevalência de exposição,</p>
-<p>$$ \mathrm{PAF}=\frac{0{,}10(2{,}\overline{189}-1)}{1+0{,}10(2{,}\overline{189}-1)}
-=\frac{22}{207}\approx10{,}6\%. $$</p>
-<p>A fração populacional é menor que 22,9% porque menos pessoas carregam a
-exposição no cenário de efeito fixo. Este cálculo mantém as suposições de
-substituição pelo risco dos não expostos e de transporte.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e82ad0c0">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-12.-Estratificando-o-diabetes">6.17 Exercício 12. Estratificando o diabetes<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-12.-Estratificando-o-diabetes">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d0b35302">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>O bloco seguinte calcula os riscos específicos por classe e suas razões, e depois
-informa a parcela de operações limpas segundo o status de diabetes.
-As contagens de operações limpas são 259 de 600 pacientes com diabetes e 811 de
-1.800 sem diabetes. Suas proporções, 43,2% e 45,1%, são muito mais próximas
-do que as proporções de tabagismo, 79,3% e 28,5%. As RR dos estratos também
-são próximas da RR bruta de 2,19. A concordância não prova a ausência de
-confusão por outras variáveis, nem estabelece uma interpretação causal.</p>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b23afef5">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. A razão de riscos do diabetes dentro de cada classe de cirurgia</span>
-<span class="k">for</span> <span class="n">surgery_class</span><span class="p">,</span> <span class="n">part</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"surgery_class"</span><span class="p">,</span> <span class="n">sort</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
-    <span class="n">tab</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">part</span><span class="p">[</span><span class="s2">"diabetes"</span><span class="p">],</span> <span class="n">part</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span>
-    <span class="n">risks</span> <span class="o">=</span> <span class="n">tab</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">tab</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Classe"</span><span class="p">,</span> <span class="n">surgery_class</span> <span class="o">+</span> <span class="s2">": razão de riscos do diabetes"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">risks</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">]</span> <span class="o">/</span> <span class="n">risks</span><span class="p">[</span><span class="s2">"no"</span><span class="p">],</span> <span class="mi">3</span><span class="p">))</span>
-
-<span class="c1"># 2. A porcentagem de operações limpas entre pacientes com e sem diabetes</span>
-<span class="k">for</span> <span class="n">group</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">]:</span>
-    <span class="n">part</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"diabetes"</span><span class="p">]</span> <span class="o">==</span> <span class="n">group</span><span class="p">]</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Diabetes"</span><span class="p">,</span> <span class="n">group</span> <span class="o">+</span> <span class="s2">": operações limpas"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">part</span><span class="p">[</span><span class="s2">"surgery_class"</span><span class="p">]</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="s2">"clean"</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Classe clean: razão de riscos do diabetes 2.129
-Classe contaminated: razão de riscos do diabetes 2.158
-Diabetes yes: operações limpas 43.2 %
-Diabetes no: operações limpas 45.1 %
-</pre>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a379bc3a">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-13.-Uma-composi%C3%A7%C3%A3o-de-casos-hospitalar-comum">6.17 Exercício 13. Uma composição de casos hospitalar comum<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-13.-Uma-composi%C3%A7%C3%A3o-de-casos-hospitalar-comum">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3755ad55">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Usando 25% de pacientes graves e 75% de leves, A tem risco padronizado de
-$0{,}25(0{,}20)+0{,}75(0{,}02)=6{,}5\%$ e B tem
-$0{,}25(0{,}15)+0{,}75(0{,}01)=4{,}5\%$.
-B permanece menor nesta composição comum, embora seu risco bruto observado
-tenha sido maior, 12,2% contra 5,6%. As comparações com a composição real e
-com pesos comuns respondem a perguntas descritivas diferentes. Categorias amplas
-de gravidade ainda podem esconder diferenças prognósticas, e seleção,
-verificação dos desfechos e incerteza importam antes de se inferir uma diferença
-causal na qualidade do cuidado.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7ec2bb4f">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-14.-Dois-controles-por-caso">6.17 Exercício 14. Dois controles por caso<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-14.-Dois-controles-por-caso">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4c4eb1ae">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>O bloco seguinte repete o sorteio com uma razão controle-caso diferente.
-A OR é 2,130 e não 2,401 porque a amostra aleatória menor de controles
-tem uma composição de exposição diferente. As frações das linhas amostradas
-sobem para 45,3% e 28,0% porque menos não casos acompanham os mesmos casos.
-O alvo populacional da OR permanece o mesmo sob as suposições de amostragem,
-mas uma estimativa finita não está algebricamente fixada nesse alvo.</p>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=20e9d397">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Todos os casos e dois controles por caso, sorteados entre os pacientes sem infecção (semente 7)</span>
-<span class="n">cases</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span><span class="p">]</span>
-<span class="n">noncases</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"no"</span><span class="p">]</span>
-<span class="n">controls</span> <span class="o">=</span> <span class="n">noncases</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">2</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">cases</span><span class="p">),</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">7</span><span class="p">)</span>
-<span class="n">selected</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">cases</span><span class="p">,</span> <span class="n">controls</span><span class="p">],</span> <span class="n">ignore_index</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
-
-<span class="c1"># 2. A tabela de diabetes e situação de caso</span>
-<span class="n">tab</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">crosstab</span><span class="p">(</span><span class="n">selected</span><span class="p">[</span><span class="s2">"diabetes"</span><span class="p">],</span> <span class="n">selected</span><span class="p">[</span><span class="s2">"ssi_30d"</span><span class="p">])</span>
-<span class="n">a</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">tab</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">])</span>
-<span class="n">b</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">tab</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"yes"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">])</span>
-<span class="n">c</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">tab</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"yes"</span><span class="p">])</span>
-<span class="n">d</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">tab</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="s2">"no"</span><span class="p">,</span> <span class="s2">"no"</span><span class="p">])</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Células a, b, c, d:"</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span>
-
-<span class="c1"># 3. A razão de chances e as frações das linhas</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Razão de chances:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">a</span> <span class="o">*</span> <span class="n">d</span> <span class="o">/</span> <span class="p">(</span><span class="n">b</span> <span class="o">*</span> <span class="n">c</span><span class="p">),</span> <span class="mi">3</span><span class="p">))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Frações das linhas com diabetes e sem diabetes:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">a</span> <span class="o">/</span> <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">),</span> <span class="mi">3</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="n">c</span> <span class="o">/</span> <span class="p">(</span><span class="n">c</span> <span class="o">+</span> <span class="n">d</span><span class="p">),</span> <span class="mi">3</span><span class="p">))</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Células a, b, c, d: 81 98 111 286
-Razão de chances: 2.13
-Frações das linhas com diabetes e sem diabetes: 0.453 0.28
-</pre>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=75b31161">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-15.-Reescrevendo-um-benef%C3%ADcio-relativo">6.17 Exercício 15. Reescrevendo um benefício relativo<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-15.-Reescrevendo-um-benef%C3%ADcio-relativo">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d37f8f2f">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>RR $=1-0{,}40=0{,}60$. O outro risco é $0{,}005\times0{,}60=0{,}003$,
-de modo que a RAR $=0{,}002$ e o NNT, com interpretação causal, é 500 em dois anos.
-Um relatório pode dizer: “O risco de acidente vascular cerebral em dois anos foi
-de 0,3% com o novo tratamento e de 0,5% com o comparador, o que corresponde a 3
-contra 5 acidentes vasculares cerebrais por 1.000 pacientes, uma redução absoluta
-de 0,2 ponto percentual e uma redução relativa de 40%.” As contagens por grupo,
-o desenho do estudo e um intervalo de incerteza apropriado são necessários para
-avaliar a precisão e a interpretação da estimativa.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=efc82be7">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="6.17-Exerc%C3%ADcio-16.-Escolhendo-uma-medida">6.17 Exercício 16. Escolhendo uma medida<a class="anchor-link" href="#6.17-Exerc%C3%ADcio-16.-Escolhendo-uma-medida">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=57e1544a">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>(a) Uma redução absoluta do risco com sustentação causal, multiplicada pelo número
-de operações elegíveis, estima a mudança esperada na contagem de infecções;
-verifique se população, protocolo e horizonte coincidem, e inclua os custos de
-implementação.
-(b) Uma razão de taxas compara eventos por tempo em risco; examine a censura e se a
-observação difere conforme o prognóstico. Se a decisão exige o risco em tempo fixo,
-use, em vez disso, uma estimativa de sobrevida adequada.
-(c) Uma razão de prevalências e uma diferença de prevalências comparam a hipertensão
-existente; verifique se a avaliação e a elegibilidade da população são comparáveis.
-(d) Uma fração atribuível populacional descreve a redução proporcional
-sob a intervenção especificada; avalie a confusão, a viabilidade da intervenção
-e a incerteza, em vez de equiparar associação e prevenção.</p>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fb1cd0b0">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=13ce973f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <hr/>
-<p><em>Dados sintéticos (<code>generate_data.py</code>, semente 7). Valores apenas didáticos; nada aqui é estimativa para um hospital real.</em></p>
+<p><em>Dados sintéticos (<code>generate_data.py</code>, semente 8). Valores apenas didáticos; nada aqui é estimativa para uma rede hospitalar real.</em></p>
 </div>
 </div>
 </div>
