@@ -3,7 +3,7 @@
 <html lang="pt">
 <head><meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Capítulo 16. Comparando vários grupos: análise de variância</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
+<title>Capítulo 15. Comparando vários grupos: análise de variância</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
 <style type="text/css">
     pre { line-height: 125%; }
 td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
@@ -7801,7 +7801,7 @@ a.anchor-link {
 .vol-bar .grow{flex:1}
 .jp-Notebook{max-width:980px;margin:0 auto}
 </style></head>
-<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><div class="vol-bar"><a href="index.html"><b>Volume 1</b></a><span>Capítulo 16. Comparando vários grupos: análise de variância</span><span class="grow"></span><a href="#Parte-A.-O-caso">Parte A. O caso</a><a href="#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios">Parte B. Soluções dos exercícios</a></div>
+<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><div class="vol-bar"><a href="index.html"><b>Volume 1</b></a><span>Capítulo 15. Comparando vários grupos: análise de variância</span><span class="grow"></span><a href="#Parte-A.-O-caso">Parte A. O caso</a><a href="#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios">Parte B. Soluções dos exercícios</a></div>
 <main>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3ba8bf05">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -7809,7 +7809,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Cap%C3%ADtulo-16-%C2%B7-Comparando-v%C3%A1rios-grupos:-an%C3%A1lise-de-vari%C3%A2ncia:-caderno-complementar">Capítulo 16 · Comparando vários grupos: análise de variância: caderno complementar<a class="anchor-link" href="#Cap%C3%ADtulo-16-%C2%B7-Comparando-v%C3%A1rios-grupos:-an%C3%A1lise-de-vari%C3%A2ncia:-caderno-complementar">¶</a></h1><p><em>Ciência de Dados e Inteligência Artificial em Saúde, Volume 1</em></p>
+<h1 id="Cap%C3%ADtulo-15-%C2%B7-Comparando-v%C3%A1rios-grupos:-an%C3%A1lise-de-vari%C3%A2ncia:-caderno-complementar">Capítulo 15 · Comparando vários grupos: análise de variância: caderno complementar<a class="anchor-link" href="#Cap%C3%ADtulo-15-%C2%B7-Comparando-v%C3%A1rios-grupos:-an%C3%A1lise-de-vari%C3%A2ncia:-caderno-complementar">¶</a></h1><p><em>Ciência de Dados e Inteligência Artificial em Saúde, Volume 1</em></p>
 <blockquote>
 <p><strong>Este caderno acompanha o capítulo do livro; não o reproduz.</strong> Definições, deduções e explicações estão no livro. Aqui você executa os cálculos do caso e confere os números. Todos os dados são <strong>sintéticos</strong> e os valores têm apenas finalidade didática.</p>
 </blockquote>
@@ -7825,7 +7825,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.1-Introdu%C3%A7%C3%A3o:-os-dados">16.1 Introdução: os dados<a class="anchor-link" href="#16.1-Introdu%C3%A7%C3%A3o:-os-dados">¶</a></h3>
+<h3 id="15.1-Introdu%C3%A7%C3%A3o:-os-dados">15.1 Introdução: os dados<a class="anchor-link" href="#15.1-Introdu%C3%A7%C3%A3o:-os-dados">¶</a></h3>
 </div>
 </div>
 </div>
@@ -7965,7 +7965,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.2-Por-que-n%C3%A3o-v%C3%A1rios-testes-t%5Cn%5CnPor-que-n%C3%A3o-comparar-os-programas-dois-a-dois-com-tr%C3%AAs-testes-t?">16.2 Por que não vários testes t\n\n<em>Por que não comparar os programas dois a dois com três testes t?</em><a class="anchor-link" href="#16.2-Por-que-n%C3%A3o-v%C3%A1rios-testes-t%5Cn%5CnPor-que-n%C3%A3o-comparar-os-programas-dois-a-dois-com-tr%C3%AAs-testes-t?">¶</a></h3>
+<h3 id="15.2-Por-que-n%C3%A3o-v%C3%A1rios-testes-t%5Cn%5CnPor-que-n%C3%A3o-comparar-os-programas-dois-a-dois-com-tr%C3%AAs-testes-t?">15.2 Por que não vários testes t\n\n<em>Por que não comparar os programas dois a dois com três testes t?</em><a class="anchor-link" href="#15.2-Por-que-n%C3%A3o-v%C3%A1rios-testes-t%5Cn%5CnPor-que-n%C3%A3o-comparar-os-programas-dois-a-dois-com-tr%C3%AAs-testes-t?">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8031,7 +8031,7 @@ Testes independentes: 3 pares 0.143 ; 10 grupos (45 pares) 0.901
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.3-A-parti%C3%A7%C3%A3o-da-soma-de-quadrados-total%5Cn%5CnOs-programas-diferem-na-dor-na-semana-12?">16.3 A partição da soma de quadrados total\n\n<em>Os programas diferem na dor na semana 12?</em><a class="anchor-link" href="#16.3-A-parti%C3%A7%C3%A3o-da-soma-de-quadrados-total%5Cn%5CnOs-programas-diferem-na-dor-na-semana-12?">¶</a></h3>
+<h3 id="15.3-A-parti%C3%A7%C3%A3o-da-soma-de-quadrados-total%5Cn%5CnOs-programas-diferem-na-dor-na-semana-12?">15.3 A partição da soma de quadrados total\n\n<em>Os programas diferem na dor na semana 12?</em><a class="anchor-link" href="#15.3-A-parti%C3%A7%C3%A3o-da-soma-de-quadrados-total%5Cn%5CnOs-programas-diferem-na-dor-na-semana-12?">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8086,7 +8086,7 @@ Parcela entre: 0.08
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.4-Quadrados-m%C3%A9dios,-graus-de-liberdade-e-a-estat%C3%ADstica-F%5Cn%5CnEssa-parcela-%C3%A9-mais-do-que-o-acaso-produziria?">16.4 Quadrados médios, graus de liberdade e a estatística F\n\n<em>Essa parcela é mais do que o acaso produziria?</em><a class="anchor-link" href="#16.4-Quadrados-m%C3%A9dios,-graus-de-liberdade-e-a-estat%C3%ADstica-F%5Cn%5CnEssa-parcela-%C3%A9-mais-do-que-o-acaso-produziria?">¶</a></h3>
+<h3 id="15.4-Quadrados-m%C3%A9dios,-graus-de-liberdade-e-a-estat%C3%ADstica-F%5Cn%5CnEssa-parcela-%C3%A9-mais-do-que-o-acaso-produziria?">15.4 Quadrados médios, graus de liberdade e a estatística F\n\n<em>Essa parcela é mais do que o acaso produziria?</em><a class="anchor-link" href="#15.4-Quadrados-m%C3%A9dios,-graus-de-liberdade-e-a-estat%C3%ADstica-F%5Cn%5CnEssa-parcela-%C3%A9-mais-do-que-o-acaso-produziria?">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8137,7 +8137,7 @@ Dois grupos: t ao quadrado = 1.0126 ; F = 1.0126 ; mesmo p: 0.338 0.338
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.5-A-tabela-da-an%C3%A1lise-de-vari%C3%A2ncia-nos-180-pacientes%5Cn%5CnOs-programas-diferem-na-dor-na-semana-12-no-ensaio-inteiro?">16.5 A tabela da análise de variância nos 180 pacientes\n\n<em>Os programas diferem na dor na semana 12 no ensaio inteiro?</em><a class="anchor-link" href="#16.5-A-tabela-da-an%C3%A1lise-de-vari%C3%A2ncia-nos-180-pacientes%5Cn%5CnOs-programas-diferem-na-dor-na-semana-12-no-ensaio-inteiro?">¶</a></h3>
+<h3 id="15.5-A-tabela-da-an%C3%A1lise-de-vari%C3%A2ncia-nos-180-pacientes%5Cn%5CnOs-programas-diferem-na-dor-na-semana-12-no-ensaio-inteiro?">15.5 A tabela da análise de variância nos 180 pacientes\n\n<em>Os programas diferem na dor na semana 12 no ensaio inteiro?</em><a class="anchor-link" href="#15.5-A-tabela-da-an%C3%A1lise-de-vari%C3%A2ncia-nos-180-pacientes%5Cn%5CnOs-programas-diferem-na-dor-na-semana-12-no-ensaio-inteiro?">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8192,7 +8192,7 @@ QM dentro: 204.63 ; desvio padrão agrupado: 14.31 ; F crítico (2, 177): 3.047 
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.6-Pressupostos:-independ%C3%AAncia,-normalidade-e-vari%C3%A2ncias-iguais%5Cn%5CnO-teste-%C3%A9-confi%C3%A1vel-quando-o-grupo-domiciliar-varia-mais-que-os-outros?">16.6 Pressupostos: independência, normalidade e variâncias iguais\n\n<em>O teste é confiável quando o grupo domiciliar varia mais que os outros?</em><a class="anchor-link" href="#16.6-Pressupostos:-independ%C3%AAncia,-normalidade-e-vari%C3%A2ncias-iguais%5Cn%5CnO-teste-%C3%A9-confi%C3%A1vel-quando-o-grupo-domiciliar-varia-mais-que-os-outros?">¶</a></h3>
+<h3 id="15.6-Pressupostos:-independ%C3%AAncia,-normalidade-e-vari%C3%A2ncias-iguais%5Cn%5CnO-teste-%C3%A9-confi%C3%A1vel-quando-o-grupo-domiciliar-varia-mais-que-os-outros?">15.6 Pressupostos: independência, normalidade e variâncias iguais\n\n<em>O teste é confiável quando o grupo domiciliar varia mais que os outros?</em><a class="anchor-link" href="#15.6-Pressupostos:-independ%C3%AAncia,-normalidade-e-vari%C3%A2ncias-iguais%5Cn%5CnO-teste-%C3%A9-confi%C3%A1vel-quando-o-grupo-domiciliar-varia-mais-que-os-outros?">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8273,7 +8273,7 @@ F de Welch = 9.019 ; graus de liberdade 2.0 104.9 ; p = 0.00024
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.7-Contrastes-planejados-e-compara%C3%A7%C3%B5es-post-hoc%5Cn%5CnQuais-programas-diferem,-e-em-quanto?">16.7 Contrastes planejados e comparações post hoc\n\n<em>Quais programas diferem, e em quanto?</em><a class="anchor-link" href="#16.7-Contrastes-planejados-e-compara%C3%A7%C3%B5es-post-hoc%5Cn%5CnQuais-programas-diferem,-e-em-quanto?">¶</a></h3>
+<h3 id="15.7-Contrastes-planejados-e-compara%C3%A7%C3%B5es-post-hoc%5Cn%5CnQuais-programas-diferem,-e-em-quanto?">15.7 Contrastes planejados e comparações post hoc\n\n<em>Quais programas diferem, e em quanto?</em><a class="anchor-link" href="#15.7-Contrastes-planejados-e-compara%C3%A7%C3%B5es-post-hoc%5Cn%5CnQuais-programas-diferem,-e-em-quanto?">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8385,7 +8385,7 @@ Valor crítico de Dunnett: 2.2195 ; água menos domicílio: IC de 95% -18.41 to 
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.8-Tamanho-de-efeito:-eta-quadrado,-%C3%B4mega-quadrado-e-f-de-Cohen%5Cn%5CnQual-%C3%A9-o-tamanho-do-efeito-do-programa?">16.8 Tamanho de efeito: eta quadrado, ômega quadrado e f de Cohen\n\n<em>Qual é o tamanho do efeito do programa?</em><a class="anchor-link" href="#16.8-Tamanho-de-efeito:-eta-quadrado,-%C3%B4mega-quadrado-e-f-de-Cohen%5Cn%5CnQual-%C3%A9-o-tamanho-do-efeito-do-programa?">¶</a></h3>
+<h3 id="15.8-Tamanho-de-efeito:-eta-quadrado,-%C3%B4mega-quadrado-e-f-de-Cohen%5Cn%5CnQual-%C3%A9-o-tamanho-do-efeito-do-programa?">15.8 Tamanho de efeito: eta quadrado, ômega quadrado e f de Cohen\n\n<em>Qual é o tamanho do efeito do programa?</em><a class="anchor-link" href="#15.8-Tamanho-de-efeito:-eta-quadrado,-%C3%B4mega-quadrado-e-f-de-Cohen%5Cn%5CnQual-%C3%A9-o-tamanho-do-efeito-do-programa?">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8427,7 +8427,7 @@ Valor crítico de Dunnett: 2.2195 ; água menos domicílio: IC de 95% -18.41 to 
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.9-An%C3%A1lise-de-vari%C3%A2ncia-de-duas-vias-e-intera%C3%A7%C3%A3o%5Cn%5CnO-efeito-do-programa-depende-da-faixa-et%C3%A1ria?">16.9 Análise de variância de duas vias e interação\n\n<em>O efeito do programa depende da faixa etária?</em><a class="anchor-link" href="#16.9-An%C3%A1lise-de-vari%C3%A2ncia-de-duas-vias-e-intera%C3%A7%C3%A3o%5Cn%5CnO-efeito-do-programa-depende-da-faixa-et%C3%A1ria?">¶</a></h3>
+<h3 id="15.9-An%C3%A1lise-de-vari%C3%A2ncia-de-duas-vias-e-intera%C3%A7%C3%A3o%5Cn%5CnO-efeito-do-programa-depende-da-faixa-et%C3%A1ria?">15.9 Análise de variância de duas vias e interação\n\n<em>O efeito do programa depende da faixa etária?</em><a class="anchor-link" href="#15.9-An%C3%A1lise-de-vari%C3%A2ncia-de-duas-vias-e-intera%C3%A7%C3%A3o%5Cn%5CnO-efeito-do-programa-depende-da-faixa-et%C3%A1ria?">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8496,7 +8496,7 @@ under65 : n = 99 ; F = 4.72 ; p = 0.01112
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.10-An%C3%A1lise-de-vari%C3%A2ncia-de-medidas-repetidas%5Cn%5CnComo-a-dor-muda-ao-longo-das-semanas-nos-mesmos-pacientes?">16.10 Análise de variância de medidas repetidas\n\n<em>Como a dor muda ao longo das semanas nos mesmos pacientes?</em><a class="anchor-link" href="#16.10-An%C3%A1lise-de-vari%C3%A2ncia-de-medidas-repetidas%5Cn%5CnComo-a-dor-muda-ao-longo-das-semanas-nos-mesmos-pacientes?">¶</a></h3>
+<h3 id="15.10-An%C3%A1lise-de-vari%C3%A2ncia-de-medidas-repetidas%5Cn%5CnComo-a-dor-muda-ao-longo-das-semanas-nos-mesmos-pacientes?">15.10 Análise de variância de medidas repetidas\n\n<em>Como a dor muda ao longo das semanas nos mesmos pacientes?</em><a class="anchor-link" href="#15.10-An%C3%A1lise-de-vari%C3%A2ncia-de-medidas-repetidas%5Cn%5CnComo-a-dor-muda-ao-longo-das-semanas-nos-mesmos-pacientes?">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8602,7 +8602,7 @@ Variação média: 12.99 ; t pareado = 14.66
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.11-Tamanho-da-amostra-e-poder-para-v%C3%A1rios-grupos%5Cn%5CnQuantos-pacientes-s%C3%A3o-necess%C3%A1rios-para-detectar-um-efeito-m%C3%A9dio?">16.11 Tamanho da amostra e poder para vários grupos\n\n<em>Quantos pacientes são necessários para detectar um efeito médio?</em><a class="anchor-link" href="#16.11-Tamanho-da-amostra-e-poder-para-v%C3%A1rios-grupos%5Cn%5CnQuantos-pacientes-s%C3%A3o-necess%C3%A1rios-para-detectar-um-efeito-m%C3%A9dio?">¶</a></h3>
+<h3 id="15.11-Tamanho-da-amostra-e-poder-para-v%C3%A1rios-grupos%5Cn%5CnQuantos-pacientes-s%C3%A3o-necess%C3%A1rios-para-detectar-um-efeito-m%C3%A9dio?">15.11 Tamanho da amostra e poder para vários grupos\n\n<em>Quantos pacientes são necessários para detectar um efeito médio?</em><a class="anchor-link" href="#15.11-Tamanho-da-amostra-e-poder-para-v%C3%A1rios-grupos%5Cn%5CnQuantos-pacientes-s%C3%A3o-necess%C3%A1rios-para-detectar-um-efeito-m%C3%A9dio?">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8663,7 +8663,7 @@ f = 0.4 : total de pacientes 64 ; grupos iguais: 66
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.13-Exerc%C3%ADcio-1.-Somas-de-quadrados-%C3%A0-m%C3%A3o">16.13 Exercício 1. Somas de quadrados à mão<a class="anchor-link" href="#16.13-Exerc%C3%ADcio-1.-Somas-de-quadrados-%C3%A0-m%C3%A3o">¶</a></h3>
+<h3 id="15.13-Exerc%C3%ADcio-1.-Somas-de-quadrados-%C3%A0-m%C3%A3o">15.13 Exercício 1. Somas de quadrados à mão<a class="anchor-link" href="#15.13-Exerc%C3%ADcio-1.-Somas-de-quadrados-%C3%A0-m%C3%A3o">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8711,7 +8711,7 @@ f = 0.4 : total de pacientes 64 ; grupos iguais: 66
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.13-Exerc%C3%ADcio-2.-Tabela-da-ANOVA-na-semana-4">16.13 Exercício 2. Tabela da ANOVA na semana 4<a class="anchor-link" href="#16.13-Exerc%C3%ADcio-2.-Tabela-da-ANOVA-na-semana-4">¶</a></h3>
+<h3 id="15.13-Exerc%C3%ADcio-2.-Tabela-da-ANOVA-na-semana-4">15.13 Exercício 2. Tabela da ANOVA na semana 4<a class="anchor-link" href="#15.13-Exerc%C3%ADcio-2.-Tabela-da-ANOVA-na-semana-4">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8757,7 +8757,7 @@ Eta quadrado: 0.0006 ; ômega quadrado: -0.0107
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.13-Exerc%C3%ADcio-3.-F-%C3%A9-igual-a-t-ao-quadrado">16.13 Exercício 3. F é igual a t ao quadrado<a class="anchor-link" href="#16.13-Exerc%C3%ADcio-3.-F-%C3%A9-igual-a-t-ao-quadrado">¶</a></h3>
+<h3 id="15.13-Exerc%C3%ADcio-3.-F-%C3%A9-igual-a-t-ao-quadrado">15.13 Exercício 3. F é igual a t ao quadrado<a class="anchor-link" href="#15.13-Exerc%C3%ADcio-3.-F-%C3%A9-igual-a-t-ao-quadrado">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8798,7 +8798,7 @@ Eta quadrado: 0.0006 ; ômega quadrado: -0.0107
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.13-Exerc%C3%ADcio-4.-Levene-e-Welch-na-semana-8">16.13 Exercício 4. Levene e Welch na semana 8<a class="anchor-link" href="#16.13-Exerc%C3%ADcio-4.-Levene-e-Welch-na-semana-8">¶</a></h3>
+<h3 id="15.13-Exerc%C3%ADcio-4.-Levene-e-Welch-na-semana-8">15.13 Exercício 4. Levene e Welch na semana 8<a class="anchor-link" href="#15.13-Exerc%C3%ADcio-4.-Levene-e-Welch-na-semana-8">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8843,7 +8843,7 @@ F de Welch = 3.758 ; graus de liberdade 107.1 ; p = 0.02647 ; desvios padrão: [
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.13-Exerc%C3%ADcio-5.-Cinco-grupos:-falsos-positivos">16.13 Exercício 5. Cinco grupos: falsos positivos<a class="anchor-link" href="#16.13-Exerc%C3%ADcio-5.-Cinco-grupos:-falsos-positivos">¶</a></h3>
+<h3 id="15.13-Exerc%C3%ADcio-5.-Cinco-grupos:-falsos-positivos">15.13 Exercício 5. Cinco grupos: falsos positivos<a class="anchor-link" href="#15.13-Exerc%C3%ADcio-5.-Cinco-grupos:-falsos-positivos">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8896,7 +8896,7 @@ F de Welch = 3.758 ; graus de liberdade 107.1 ; p = 0.02647 ; desvios padrão: [
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.13-Exerc%C3%ADcio-6.-Tukey,-Bonferroni-e-Holm-na-semana-8">16.13 Exercício 6. Tukey, Bonferroni e Holm na semana 8<a class="anchor-link" href="#16.13-Exerc%C3%ADcio-6.-Tukey,-Bonferroni-e-Holm-na-semana-8">¶</a></h3>
+<h3 id="15.13-Exerc%C3%ADcio-6.-Tukey,-Bonferroni-e-Holm-na-semana-8">15.13 Exercício 6. Tukey, Bonferroni e Holm na semana 8<a class="anchor-link" href="#15.13-Exerc%C3%ADcio-6.-Tukey,-Bonferroni-e-Holm-na-semana-8">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8957,7 +8957,7 @@ p bruto: [0.06236 0.00538 0.25346] ; Bonferroni: [0.18709 0.01614 0.76039] ; Hol
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.13-Exerc%C3%ADcio-7.-Dunnett-contra-o-solo">16.13 Exercício 7. Dunnett contra o solo<a class="anchor-link" href="#16.13-Exerc%C3%ADcio-7.-Dunnett-contra-o-solo">¶</a></h3>
+<h3 id="15.13-Exerc%C3%ADcio-7.-Dunnett-contra-o-solo">15.13 Exercício 7. Dunnett contra o solo<a class="anchor-link" href="#15.13-Exerc%C3%ADcio-7.-Dunnett-contra-o-solo">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8999,7 +8999,7 @@ Intervalos de Tukey para os mesmos pares (água - solo, solo - domicílio): (-13
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.13-Exerc%C3%ADcio-8.-Um-contraste-planejado-para-a-%C3%A1gua">16.13 Exercício 8. Um contraste planejado para a água<a class="anchor-link" href="#16.13-Exerc%C3%ADcio-8.-Um-contraste-planejado-para-a-%C3%A1gua">¶</a></h3>
+<h3 id="15.13-Exerc%C3%ADcio-8.-Um-contraste-planejado-para-a-%C3%A1gua">15.13 Exercício 8. Um contraste planejado para a água<a class="anchor-link" href="#15.13-Exerc%C3%ADcio-8.-Um-contraste-planejado-para-a-%C3%A1gua">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9041,7 +9041,7 @@ Intervalos de Tukey para os mesmos pares (água - solo, solo - domicílio): (-13
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.13-Exerc%C3%ADcio-9.-Tamanhos-de-efeito-na-semana-8">16.13 Exercício 9. Tamanhos de efeito na semana 8<a class="anchor-link" href="#16.13-Exerc%C3%ADcio-9.-Tamanhos-de-efeito-na-semana-8">¶</a></h3>
+<h3 id="15.13-Exerc%C3%ADcio-9.-Tamanhos-de-efeito-na-semana-8">15.13 Exercício 9. Tamanhos de efeito na semana 8<a class="anchor-link" href="#15.13-Exerc%C3%ADcio-9.-Tamanhos-de-efeito-na-semana-8">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9083,7 +9083,7 @@ Intervalos de Tukey para os mesmos pares (água - solo, solo - domicílio): (-13
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.13-Exerc%C3%ADcio-10.-An%C3%A1lise-de-duas-vias-da-varia%C3%A7%C3%A3o">16.13 Exercício 10. Análise de duas vias da variação<a class="anchor-link" href="#16.13-Exerc%C3%ADcio-10.-An%C3%A1lise-de-duas-vias-da-varia%C3%A7%C3%A3o">¶</a></h3>
+<h3 id="15.13-Exerc%C3%ADcio-10.-An%C3%A1lise-de-duas-vias-da-varia%C3%A7%C3%A3o">15.13 Exercício 10. Análise de duas vias da variação<a class="anchor-link" href="#15.13-Exerc%C3%ADcio-10.-An%C3%A1lise-de-duas-vias-da-varia%C3%A7%C3%A3o">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9137,7 +9137,7 @@ Name: change, dtype: float64
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.13-Exerc%C3%ADcio-11.-Medidas-repetidas-no-programa-na-%C3%A1gua">16.13 Exercício 11. Medidas repetidas no programa na água<a class="anchor-link" href="#16.13-Exerc%C3%ADcio-11.-Medidas-repetidas-no-programa-na-%C3%A1gua">¶</a></h3>
+<h3 id="15.13-Exerc%C3%ADcio-11.-Medidas-repetidas-no-programa-na-%C3%A1gua">15.13 Exercício 11. Medidas repetidas no programa na água<a class="anchor-link" href="#15.13-Exerc%C3%ADcio-11.-Medidas-repetidas-no-programa-na-%C3%A1gua">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9189,7 +9189,7 @@ W de Mauchly = 0.72 ; p = 0.0015 ; epsilon de Greenhouse-Geisser: 0.854 ; p corr
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="16.13-Exerc%C3%ADcio-12.-Poder-e-tamanho-da-amostra">16.13 Exercício 12. Poder e tamanho da amostra<a class="anchor-link" href="#16.13-Exerc%C3%ADcio-12.-Poder-e-tamanho-da-amostra">¶</a></h3>
+<h3 id="15.13-Exerc%C3%ADcio-12.-Poder-e-tamanho-da-amostra">15.13 Exercício 12. Poder e tamanho da amostra<a class="anchor-link" href="#15.13-Exerc%C3%ADcio-12.-Poder-e-tamanho-da-amostra">¶</a></h3>
 </div>
 </div>
 </div>

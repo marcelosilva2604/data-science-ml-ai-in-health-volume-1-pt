@@ -3,7 +3,7 @@
 <html lang="pt">
 <head><meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Capítulo 13. Amostragem e estimação</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
+<title>Capítulo 12. Amostragem e estimação</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
 <style type="text/css">
     pre { line-height: 125%; }
 td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
@@ -7801,7 +7801,7 @@ a.anchor-link {
 .vol-bar .grow{flex:1}
 .jp-Notebook{max-width:980px;margin:0 auto}
 </style></head>
-<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><div class="vol-bar"><a href="index.html"><b>Volume 1</b></a><span>Capítulo 13. Amostragem e estimação</span><span class="grow"></span><a href="#Parte-A.-O-caso">Parte A. O caso</a><a href="#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios">Parte B. Soluções dos exercícios</a></div>
+<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><div class="vol-bar"><a href="index.html"><b>Volume 1</b></a><span>Capítulo 12. Amostragem e estimação</span><span class="grow"></span><a href="#Parte-A.-O-caso">Parte A. O caso</a><a href="#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios">Parte B. Soluções dos exercícios</a></div>
 <main>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fda0e290">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -7809,7 +7809,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Cap%C3%ADtulo-13-%C2%B7-Amostragem-e-estima%C3%A7%C3%A3o:-caderno-complementar">Capítulo 13 · Amostragem e estimação: caderno complementar<a class="anchor-link" href="#Cap%C3%ADtulo-13-%C2%B7-Amostragem-e-estima%C3%A7%C3%A3o:-caderno-complementar">¶</a></h1><p><em>Ciência de Dados e Inteligência Artificial em Saúde, Volume 1</em></p>
+<h1 id="Cap%C3%ADtulo-12-%C2%B7-Amostragem-e-estima%C3%A7%C3%A3o:-caderno-complementar">Capítulo 12 · Amostragem e estimação: caderno complementar<a class="anchor-link" href="#Cap%C3%ADtulo-12-%C2%B7-Amostragem-e-estima%C3%A7%C3%A3o:-caderno-complementar">¶</a></h1><p><em>Ciência de Dados e Inteligência Artificial em Saúde, Volume 1</em></p>
 <blockquote>
 <p><strong>Este caderno acompanha o capítulo do livro; não o reproduz.</strong> Definições, deduções e explicações estão no livro. Aqui você executa os cálculos do caso e confere os números. Todos os dados são <strong>sintéticos</strong> e os valores têm apenas finalidade didática.</p>
 </blockquote>
@@ -7825,7 +7825,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.1-Introdu%C3%A7%C3%A3o:-os-dados">13.1 Introdução: os dados<a class="anchor-link" href="#13.1-Introdu%C3%A7%C3%A3o:-os-dados">¶</a></h3>
+<h3 id="12.1-Introdu%C3%A7%C3%A3o:-os-dados">12.1 Introdução: os dados<a class="anchor-link" href="#12.1-Introdu%C3%A7%C3%A3o:-os-dados">¶</a></h3>
 </div>
 </div>
 </div>
@@ -7942,7 +7942,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.2-Quem-o-levantamento-descreve?">13.2 Quem o levantamento descreve?<a class="anchor-link" href="#13.2-Quem-o-levantamento-descreve?">¶</a></h3><p><em>Quem o levantamento descreve, e o modo de escolher as crianças muda o significado do resultado?</em></p>
+<h3 id="12.2-Quem-o-levantamento-descreve?">12.2 Quem o levantamento descreve?<a class="anchor-link" href="#12.2-Quem-o-levantamento-descreve?">¶</a></h3><p><em>Quem o levantamento descreve, e o modo de escolher as crianças muda o significado do resultado?</em></p>
 </div>
 </div>
 </div>
@@ -8049,7 +8049,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.3-Sorteando-as-crian%C3%A7as">13.3 Sorteando as crianças<a class="anchor-link" href="#13.3-Sorteando-as-crian%C3%A7as">¶</a></h3><p><em>Como sortear 600 crianças ao acaso, e com que outras regras se pode tirar uma amostra probabilística?</em></p>
+<h3 id="12.3-Sorteando-as-crian%C3%A7as">12.3 Sorteando as crianças<a class="anchor-link" href="#12.3-Sorteando-as-crian%C3%A7as">¶</a></h3><p><em>Como sortear 600 crianças ao acaso, e com que outras regras se pode tirar uma amostra probabilística?</em></p>
 </div>
 </div>
 </div>
@@ -8099,7 +8099,7 @@ Sistemática: desvio padrão das médias 0.0841 ; erro padrão da amostra aleat�
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.4-Quanto-a-m%C3%A9dia-muda-de-amostra-para-amostra?">13.4 Quanto a média muda de amostra para amostra?<a class="anchor-link" href="#13.4-Quanto-a-m%C3%A9dia-muda-de-amostra-para-amostra?">¶</a></h3><p><em>Quanto o dmft médio mudaria de uma amostra para outra?</em></p>
+<h3 id="12.4-Quanto-a-m%C3%A9dia-muda-de-amostra-para-amostra?">12.4 Quanto a média muda de amostra para amostra?<a class="anchor-link" href="#12.4-Quanto-a-m%C3%A9dia-muda-de-amostra-para-amostra?">¶</a></h3><p><em>Quanto o dmft médio mudaria de uma amostra para outra?</em></p>
 </div>
 </div>
 </div>
@@ -8179,7 +8179,7 @@ Número de crianças: 3000 ; meia-largura da faixa (1,96 erros padrão): 0.08
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.5-Qual-%C3%A9-o-formato-da-varia%C3%A7%C3%A3o-da-m%C3%A9dia?">13.5 Qual é o formato da variação da média?<a class="anchor-link" href="#13.5-Qual-%C3%A9-o-formato-da-varia%C3%A7%C3%A3o-da-m%C3%A9dia?">¶</a></h3><p><em>As médias das amostras se espalham em forma de sino, mesmo que o dmft das crianças não tenha esse formato?</em></p>
+<h3 id="12.5-Qual-%C3%A9-o-formato-da-varia%C3%A7%C3%A3o-da-m%C3%A9dia?">12.5 Qual é o formato da variação da média?<a class="anchor-link" href="#12.5-Qual-%C3%A9-o-formato-da-varia%C3%A7%C3%A3o-da-m%C3%A9dia?">¶</a></h3><p><em>As médias das amostras se espalham em forma de sino, mesmo que o dmft das crianças não tenha esse formato?</em></p>
 </div>
 </div>
 </div>
@@ -8225,7 +8225,7 @@ Amostras de 600 : assimetria das médias 0.05 ; desvio padrão 0.093 ; sigma/sqr
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.6-O-dmft-m%C3%A9dio-e-um-intervalo-de-confian%C3%A7a">13.6 O dmft médio e um intervalo de confiança<a class="anchor-link" href="#13.6-O-dmft-m%C3%A9dio-e-um-intervalo-de-confian%C3%A7a">¶</a></h3><p><em>Qual é o dmft médio no município, e quão seguros estamos?</em></p>
+<h3 id="12.6-O-dmft-m%C3%A9dio-e-um-intervalo-de-confian%C3%A7a">12.6 O dmft médio e um intervalo de confiança<a class="anchor-link" href="#12.6-O-dmft-m%C3%A9dio-e-um-intervalo-de-confian%C3%A7a">¶</a></h3><p><em>Qual é o dmft médio no município, e quão seguros estamos?</em></p>
 </div>
 </div>
 </div>
@@ -8307,7 +8307,7 @@ Cobertura com 600 crianças: 95.5 %
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.7-Parcelas-de-crian%C3%A7as-e-os-intervalos-de-Wald-e-de-Wilson">13.7 Parcelas de crianças e os intervalos de Wald e de Wilson<a class="anchor-link" href="#13.7-Parcelas-de-crian%C3%A7as-e-os-intervalos-de-Wald-e-de-Wilson">¶</a></h3><p><em>Que parcela das crianças está livre de cárie, ou tem cárie grave, e quão seguros estamos?</em></p>
+<h3 id="12.7-Parcelas-de-crian%C3%A7as-e-os-intervalos-de-Wald-e-de-Wilson">12.7 Parcelas de crianças e os intervalos de Wald e de Wilson<a class="anchor-link" href="#12.7-Parcelas-de-crian%C3%A7as-e-os-intervalos-de-Wald-e-de-Wilson">¶</a></h3><p><em>Que parcela das crianças está livre de cárie, ou tem cárie grave, e quão seguros estamos?</em></p>
 </div>
 </div>
 </div>
@@ -8372,7 +8372,7 @@ Parcela verdadeira: 3.58 %; cobertura Wald: 87.5 %; Wilson: 97.3 %
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.8-Estratificando-pelo-tipo-de-escola">13.8 Estratificando pelo tipo de escola<a class="anchor-link" href="#13.8-Estratificando-pelo-tipo-de-escola">¶</a></h3><p><em>As escolas particulares e públicas devem ser amostradas separadamente?</em></p>
+<h3 id="12.8-Estratificando-pelo-tipo-de-escola">12.8 Estratificando pelo tipo de escola<a class="anchor-link" href="#12.8-Estratificando-pelo-tipo-de-escola">¶</a></h3><p><em>As escolas particulares e públicas devem ser amostradas separadamente?</em></p>
 </div>
 </div>
 </div>
@@ -8433,7 +8433,7 @@ Alocação proporcional pela fórmula: públicas 455.3 e particulares 144.7
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.9-Sorteando-escolas-em-vez-de-crian%C3%A7as">13.9 Sorteando escolas em vez de crianças<a class="anchor-link" href="#13.9-Sorteando-escolas-em-vez-de-crian%C3%A7as">¶</a></h3><p><em>O levantamento pode visitar só algumas das escolas?</em></p>
+<h3 id="12.9-Sorteando-escolas-em-vez-de-crian%C3%A7as">12.9 Sorteando escolas em vez de crianças<a class="anchor-link" href="#12.9-Sorteando-escolas-em-vez-de-crian%C3%A7as">¶</a></h3><p><em>O levantamento pode visitar só algumas das escolas?</em></p>
 </div>
 </div>
 </div>
@@ -8512,7 +8512,7 @@ Média das 48 médias escolares: 1.846 ; média populacional das crianças: 1.87
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.10-Quando-n%C3%A3o-h%C3%A1-lista-de-crian%C3%A7as">13.10 Quando não há lista de crianças<a class="anchor-link" href="#13.10-Quando-n%C3%A3o-h%C3%A1-lista-de-crian%C3%A7as">¶</a></h3><p><em>Quando não há lista de crianças, o que se pode fazer?</em></p>
+<h3 id="12.10-Quando-n%C3%A3o-h%C3%A1-lista-de-crian%C3%A7as">12.10 Quando não há lista de crianças<a class="anchor-link" href="#12.10-Quando-n%C3%A3o-h%C3%A1-lista-de-crian%C3%A7as">¶</a></h3><p><em>Quando não há lista de crianças, o que se pode fazer?</em></p>
 </div>
 </div>
 </div>
@@ -8554,7 +8554,7 @@ Média das 48 médias escolares: 1.846 ; média populacional das crianças: 1.87
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.11-Quantas-crian%C3%A7as-precisam-ser-examinadas?">13.11 Quantas crianças precisam ser examinadas?<a class="anchor-link" href="#13.11-Quantas-crian%C3%A7as-precisam-ser-examinadas?">¶</a></h3><p><em>Quantas crianças precisam ser examinadas?</em></p>
+<h3 id="12.11-Quantas-crian%C3%A7as-precisam-ser-examinadas?">12.11 Quantas crianças precisam ser examinadas?<a class="anchor-link" href="#12.11-Quantas-crian%C3%A7as-precisam-ser-examinadas?">¶</a></h3><p><em>Quantas crianças precisam ser examinadas?</em></p>
 </div>
 </div>
 </div>
@@ -8636,7 +8636,7 @@ Todas as 48 escolas, 30 crianças em cada: 1440 crianças; margem 0.117
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.12-Exerc%C3%ADcio-1.-As-primeiras-600-crian%C3%A7as">13.12 Exercício 1. As primeiras 600 crianças<a class="anchor-link" href="#13.12-Exerc%C3%ADcio-1.-As-primeiras-600-crian%C3%A7as">¶</a></h3>
+<h3 id="12.12-Exerc%C3%ADcio-1.-As-primeiras-600-crian%C3%A7as">12.12 Exercício 1. As primeiras 600 crianças<a class="anchor-link" href="#12.12-Exerc%C3%ADcio-1.-As-primeiras-600-crian%C3%A7as">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8688,7 +8688,7 @@ Lista inteira: média 1.87 ; livres de cárie 35.7 %
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.12-Exerc%C3%ADcio-2.-Uma-amostra-aleat%C3%B3ria-simples">13.12 Exercício 2. Uma amostra aleatória simples<a class="anchor-link" href="#13.12-Exerc%C3%ADcio-2.-Uma-amostra-aleat%C3%B3ria-simples">¶</a></h3>
+<h3 id="12.12-Exerc%C3%ADcio-2.-Uma-amostra-aleat%C3%B3ria-simples">12.12 Exercício 2. Uma amostra aleatória simples<a class="anchor-link" href="#12.12-Exerc%C3%ADcio-2.-Uma-amostra-aleat%C3%B3ria-simples">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8738,7 +8738,7 @@ Lista inteira: média 1.87 ; livres de cárie 35.7 %
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.12-Exerc%C3%ADcio-3.-Muitas-amostras-aleat%C3%B3rias-simples">13.12 Exercício 3. Muitas amostras aleatórias simples<a class="anchor-link" href="#13.12-Exerc%C3%ADcio-3.-Muitas-amostras-aleat%C3%B3rias-simples">¶</a></h3>
+<h3 id="12.12-Exerc%C3%ADcio-3.-Muitas-amostras-aleat%C3%B3rias-simples">12.12 Exercício 3. Muitas amostras aleatórias simples<a class="anchor-link" href="#12.12-Exerc%C3%ADcio-3.-Muitas-amostras-aleat%C3%B3rias-simples">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8788,7 +8788,7 @@ Lista inteira: média 1.87 ; livres de cárie 35.7 %
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.12-Exerc%C3%ADcio-4.-Dividir-por-$n$-ou-por-$n-1$">13.12 Exercício 4. Dividir por $n$ ou por $n-1$<a class="anchor-link" href="#13.12-Exerc%C3%ADcio-4.-Dividir-por-$n$-ou-por-$n-1$">¶</a></h3>
+<h3 id="12.12-Exerc%C3%ADcio-4.-Dividir-por-$n$-ou-por-$n-1$">12.12 Exercício 4. Dividir por $n$ ou por $n-1$<a class="anchor-link" href="#12.12-Exerc%C3%ADcio-4.-Dividir-por-$n$-ou-por-$n-1$">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8838,7 +8838,7 @@ Lista inteira: média 1.87 ; livres de cárie 35.7 %
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.12-Exerc%C3%ADcio-5.-Assimetria-das-m%C3%A9dias">13.12 Exercício 5. Assimetria das médias<a class="anchor-link" href="#13.12-Exerc%C3%ADcio-5.-Assimetria-das-m%C3%A9dias">¶</a></h3>
+<h3 id="12.12-Exerc%C3%ADcio-5.-Assimetria-das-m%C3%A9dias">12.12 Exercício 5. Assimetria das médias<a class="anchor-link" href="#12.12-Exerc%C3%ADcio-5.-Assimetria-das-m%C3%A9dias">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8895,7 +8895,7 @@ Amostras de 600 : skewness 0.05
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.12-Exerc%C3%ADcio-6.-Intervalo-de-confian%C3%A7a-para-a-m%C3%A9dia">13.12 Exercício 6. Intervalo de confiança para a média<a class="anchor-link" href="#13.12-Exerc%C3%ADcio-6.-Intervalo-de-confian%C3%A7a-para-a-m%C3%A9dia">¶</a></h3>
+<h3 id="12.12-Exerc%C3%ADcio-6.-Intervalo-de-confian%C3%A7a-para-a-m%C3%A9dia">12.12 Exercício 6. Intervalo de confiança para a média<a class="anchor-link" href="#12.12-Exerc%C3%ADcio-6.-Intervalo-de-confian%C3%A7a-para-a-m%C3%A9dia">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8945,7 +8945,7 @@ Amostras de 600 : skewness 0.05
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.12-Exerc%C3%ADcio-7.-Intervalos-de-Wald-e-de-Wilson">13.12 Exercício 7. Intervalos de Wald e de Wilson<a class="anchor-link" href="#13.12-Exerc%C3%ADcio-7.-Intervalos-de-Wald-e-de-Wilson">¶</a></h3>
+<h3 id="12.12-Exerc%C3%ADcio-7.-Intervalos-de-Wald-e-de-Wilson">12.12 Exercício 7. Intervalos de Wald e de Wilson<a class="anchor-link" href="#12.12-Exerc%C3%ADcio-7.-Intervalos-de-Wald-e-de-Wilson">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9001,7 +9001,7 @@ Grave: 4.5 %; Wald 2.8 a 6.2 ; Wilson 3.1 a 6.5
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.12-Exerc%C3%ADcio-8.-Aloca%C3%A7%C3%B5es">13.12 Exercício 8. Alocações<a class="anchor-link" href="#13.12-Exerc%C3%ADcio-8.-Aloca%C3%A7%C3%B5es">¶</a></h3>
+<h3 id="12.12-Exerc%C3%ADcio-8.-Aloca%C3%A7%C3%B5es">12.12 Exercício 8. Alocações<a class="anchor-link" href="#12.12-Exerc%C3%ADcio-8.-Aloca%C3%A7%C3%B5es">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9056,7 +9056,7 @@ Igual alocação [300 300] ; EP total 0.1123 ; EP públicas 0.146 ; EP particula
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.12-Exerc%C3%ADcio-9.-Sorteando-escolas">13.12 Exercício 9. Sorteando escolas<a class="anchor-link" href="#13.12-Exerc%C3%ADcio-9.-Sorteando-escolas">¶</a></h3>
+<h3 id="12.12-Exerc%C3%ADcio-9.-Sorteando-escolas">12.12 Exercício 9. Sorteando escolas<a class="anchor-link" href="#12.12-Exerc%C3%ADcio-9.-Sorteando-escolas">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9106,7 +9106,7 @@ Igual alocação [300 300] ; EP total 0.1123 ; EP públicas 0.146 ; EP particula
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.12-Exerc%C3%ADcio-10.-Uma-amostra-por-cotas">13.12 Exercício 10. Uma amostra por cotas<a class="anchor-link" href="#13.12-Exerc%C3%ADcio-10.-Uma-amostra-por-cotas">¶</a></h3>
+<h3 id="12.12-Exerc%C3%ADcio-10.-Uma-amostra-por-cotas">12.12 Exercício 10. Uma amostra por cotas<a class="anchor-link" href="#12.12-Exerc%C3%ADcio-10.-Uma-amostra-por-cotas">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9156,7 +9156,7 @@ Igual alocação [300 300] ; EP total 0.1123 ; EP públicas 0.146 ; EP particula
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.12-Exerc%C3%ADcio-11.-Tamanhos-de-amostra">13.12 Exercício 11. Tamanhos de amostra<a class="anchor-link" href="#13.12-Exerc%C3%ADcio-11.-Tamanhos-de-amostra">¶</a></h3>
+<h3 id="12.12-Exerc%C3%ADcio-11.-Tamanhos-de-amostra">12.12 Exercício 11. Tamanhos de amostra<a class="anchor-link" href="#12.12-Exerc%C3%ADcio-11.-Tamanhos-de-amostra">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9208,7 +9208,7 @@ Igual alocação [300 300] ; EP total 0.1123 ; EP públicas 0.146 ; EP particula
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="13.12-Exerc%C3%ADcio-12.-Dois-delineamentos-com-800-crian%C3%A7as">13.12 Exercício 12. Dois delineamentos com 800 crianças<a class="anchor-link" href="#13.12-Exerc%C3%ADcio-12.-Dois-delineamentos-com-800-crian%C3%A7as">¶</a></h3>
+<h3 id="12.12-Exerc%C3%ADcio-12.-Dois-delineamentos-com-800-crian%C3%A7as">12.12 Exercício 12. Dois delineamentos com 800 crianças<a class="anchor-link" href="#12.12-Exerc%C3%ADcio-12.-Dois-delineamentos-com-800-crian%C3%A7as">¶</a></h3>
 </div>
 </div>
 </div>

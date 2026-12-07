@@ -3,7 +3,7 @@
 <html lang="pt">
 <head><meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Capítulo 4. Descrevendo uma variável</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
+<title>Capítulo 3. Descrevendo uma variável</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
 <style type="text/css">
     pre { line-height: 125%; }
 td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
@@ -7801,7 +7801,7 @@ a.anchor-link {
 .vol-bar .grow{flex:1}
 .jp-Notebook{max-width:980px;margin:0 auto}
 </style></head>
-<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><div class="vol-bar"><a href="index.html"><b>Volume 1</b></a><span>Capítulo 4. Descrevendo uma variável</span><span class="grow"></span><a href="#Parte-A.-O-caso">Parte A. O caso</a><a href="#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios">Parte B. Soluções dos exercícios</a></div>
+<body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><div class="vol-bar"><a href="index.html"><b>Volume 1</b></a><span>Capítulo 3. Descrevendo uma variável</span><span class="grow"></span><a href="#Parte-A.-O-caso">Parte A. O caso</a><a href="#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios">Parte B. Soluções dos exercícios</a></div>
 <main>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=64da297a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -7809,12 +7809,12 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Cap%C3%ADtulo-4-%C2%B7-Descrevendo-uma-vari%C3%A1vel:-caderno-complementar">Capítulo 4 · Descrevendo uma variável: caderno complementar<a class="anchor-link" href="#Cap%C3%ADtulo-4-%C2%B7-Descrevendo-uma-vari%C3%A1vel:-caderno-complementar">¶</a></h1><p><em>Ciência de Dados e Inteligência Artificial em Saúde, Volume 1</em></p>
+<h1 id="Cap%C3%ADtulo-3-%C2%B7-Descrevendo-uma-vari%C3%A1vel:-caderno-complementar">Capítulo 3 · Descrevendo uma variável: caderno complementar<a class="anchor-link" href="#Cap%C3%ADtulo-3-%C2%B7-Descrevendo-uma-vari%C3%A1vel:-caderno-complementar">¶</a></h1><p><em>Ciência de Dados e Inteligência Artificial em Saúde, Volume 1</em></p>
 <blockquote>
 <p><strong>Este caderno acompanha o capítulo do livro; não o reproduz.</strong> Definições, deduções e explicações estão no livro. Aqui você executa os cálculos do caso e confere os números. Todos os dados são <strong>sintéticos</strong> e os valores têm apenas finalidade didática.</p>
 </blockquote>
 <p>A <strong>Parte A</strong> percorre o caso do capítulo, uma coorte de 300 adultos internados com pneumonia adquirida na comunidade, pelas perguntas do autor; aparecem só as seções com cálculo (4.2, 4.4 a 4.15, 4.21, 4.22 e 4.23). O livro desenha as figuras; o caderno imprime os mesmos números. A <strong>Parte B</strong> traz a resolução escrita de todos os exercícios do capítulo (1 a 19; os enunciados estão no livro) e, nos exercícios cuja resolução precisa de cálculo (16, 17 e 19), o código e o resultado. O código é Python 3 com pandas. Execute as células em ordem.</p>
-<h2 id="Parte-A.-O-caso">Parte A. O caso<a class="anchor-link" href="#Parte-A.-O-caso">¶</a></h2><p><strong>Dados.</strong> <code>data/cohort.csv</code>: 300 linhas, uma por paciente internado em 2025, e 11 colunas: <code>patient_id</code>, <code>admitted_on</code>, <code>sex</code>, <code>age_years</code>, <code>ward</code> (medicine, respiratory, geriatrics, intensive care), <code>severity</code> (low, moderate, high), <code>comorbidities</code>, <code>sbp_mmhg</code>, <code>spo2_pct</code>, <code>crp_mg_l</code> e <code>los_days</code> (permanência). <code>data/triage.csv</code> é uma cópia do registro de triagem do Capítulo 3, usada só pelo Exercício 17. Cada célula traz o número da seção do livro a que pertence.</p>
+<h2 id="Parte-A.-O-caso">Parte A. O caso<a class="anchor-link" href="#Parte-A.-O-caso">¶</a></h2><p><strong>Dados.</strong> <code>data/cohort.csv</code>: 300 linhas, uma por paciente internado em 2025, e 11 colunas: <code>patient_id</code>, <code>admitted_on</code>, <code>sex</code>, <code>age_years</code>, <code>ward</code> (medicine, respiratory, geriatrics, intensive care), <code>severity</code> (low, moderate, high), <code>comorbidities</code>, <code>sbp_mmhg</code>, <code>spo2_pct</code>, <code>crp_mg_l</code> e <code>los_days</code> (permanência). <code>data/triage.csv</code> é uma cópia do registro de triagem do Capítulo 2, usada só pelo Exercício 17. Cada célula traz o número da seção do livro a que pertence.</p>
 </div>
 </div>
 </div>
@@ -7825,7 +7825,7 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.2-Um-primeiro-olhar-sobre-os-dados-com-o-pandas">4.2 Um primeiro olhar sobre os dados com o pandas<a class="anchor-link" href="#4.2-Um-primeiro-olhar-sobre-os-dados-com-o-pandas">¶</a></h3><p><em>Como o arquivo da coorte pode ser lido e inspecionado, e o que a biblioteca supõe sobre cada coluna?</em></p>
+<h3 id="3.2-Um-primeiro-olhar-sobre-os-dados-com-o-pandas">3.2 Um primeiro olhar sobre os dados com o pandas<a class="anchor-link" href="#3.2-Um-primeiro-olhar-sobre-os-dados-com-o-pandas">¶</a></h3><p><em>Como o arquivo da coorte pode ser lido e inspecionado, e o que a biblioteca supõe sobre cada coluna?</em></p>
 </div>
 </div>
 </div>
@@ -7924,7 +7924,7 @@ Tipo de armazenamento de los_days: int64 ; de severity: str
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.4-Distribui%C3%A7%C3%A3o-de-frequ%C3%AAncias">4.4 Distribuição de frequências<a class="anchor-link" href="#4.4-Distribui%C3%A7%C3%A3o-de-frequ%C3%AAncias">¶</a></h3><p><em>Com que frequência cada valor ocorre?</em></p>
+<h3 id="3.4-Distribui%C3%A7%C3%A3o-de-frequ%C3%AAncias">3.4 Distribuição de frequências<a class="anchor-link" href="#3.4-Distribui%C3%A7%C3%A3o-de-frequ%C3%AAncias">¶</a></h3><p><em>Com que frequência cada valor ocorre?</em></p>
 </div>
 </div>
 </div>
@@ -7978,7 +7978,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.5-Desenhando-com-o-matplotlib">4.5 Desenhando com o matplotlib<a class="anchor-link" href="#4.5-Desenhando-com-o-matplotlib">¶</a></h3><p><em>Como uma variável é desenhada em Python?</em></p>
+<h3 id="3.5-Desenhando-com-o-matplotlib">3.5 Desenhando com o matplotlib<a class="anchor-link" href="#3.5-Desenhando-com-o-matplotlib">¶</a></h3><p><em>Como uma variável é desenhada em Python?</em></p>
 </div>
 </div>
 </div>
@@ -8018,7 +8018,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.6-Gr%C3%A1fico-de-barras">4.6 Gráfico de barras<a class="anchor-link" href="#4.6-Gr%C3%A1fico-de-barras">¶</a></h3><p><em>Como as categorias devem ser mostradas em um gráfico de barras?</em></p>
+<h3 id="3.6-Gr%C3%A1fico-de-barras">3.6 Gráfico de barras<a class="anchor-link" href="#3.6-Gr%C3%A1fico-de-barras">¶</a></h3><p><em>Como as categorias devem ser mostradas em um gráfico de barras?</em></p>
 </div>
 </div>
 </div>
@@ -8058,7 +8058,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.7-Gr%C3%A1fico-de-Pareto">4.7 Gráfico de Pareto<a class="anchor-link" href="#4.7-Gr%C3%A1fico-de-Pareto">¶</a></h3><p><em>Quais motivos respondem pela maior parte dos atrasos?</em></p>
+<h3 id="3.7-Gr%C3%A1fico-de-Pareto">3.7 Gráfico de Pareto<a class="anchor-link" href="#3.7-Gr%C3%A1fico-de-Pareto">¶</a></h3><p><em>Quais motivos respondem pela maior parte dos atrasos?</em></p>
 </div>
 </div>
 </div>
@@ -8101,7 +8101,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.8-Histograma">4.8 Histograma<a class="anchor-link" href="#4.8-Histograma">¶</a></h3><p><em>Que forma a permanência toma?</em></p>
+<h3 id="3.8-Histograma">3.8 Histograma<a class="anchor-link" href="#3.8-Histograma">¶</a></h3><p><em>Que forma a permanência toma?</em></p>
 </div>
 </div>
 </div>
@@ -8143,7 +8143,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.9-Diagrama-de-ramo-e-folhas">4.9 Diagrama de ramo e folhas<a class="anchor-link" href="#4.9-Diagrama-de-ramo-e-folhas">¶</a></h3><p><em>Os próprios valores podem ser mostrados mantendo a forma?</em></p>
+<h3 id="3.9-Diagrama-de-ramo-e-folhas">3.9 Diagrama de ramo e folhas<a class="anchor-link" href="#3.9-Diagrama-de-ramo-e-folhas">¶</a></h3><p><em>Os próprios valores podem ser mostrados mantendo a forma?</em></p>
 </div>
 </div>
 </div>
@@ -8202,7 +8202,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.10-M%C3%A9dia-aritm%C3%A9tica">4.10 Média aritmética<a class="anchor-link" href="#4.10-M%C3%A9dia-aritm%C3%A9tica">¶</a></h3><p><em>Qual é o centro das permanências, medido pela média aritmética?</em></p>
+<h3 id="3.10-M%C3%A9dia-aritm%C3%A9tica">3.10 Média aritmética<a class="anchor-link" href="#3.10-M%C3%A9dia-aritm%C3%A9tica">¶</a></h3><p><em>Qual é o centro das permanências, medido pela média aritmética?</em></p>
 </div>
 </div>
 </div>
@@ -8247,7 +8247,7 @@ Média simples das médias das enfermarias: 8.44 dias; média ponderada: 7.75 di
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.11-Mediana">4.11 Mediana<a class="anchor-link" href="#4.11-Mediana">¶</a></h3><p><em>Qual é a mediana da permanência, e ela resiste a valores incomuns?</em></p>
+<h3 id="3.11-Mediana">3.11 Mediana<a class="anchor-link" href="#3.11-Mediana">¶</a></h3><p><em>Qual é a mediana da permanência, e ela resiste a valores incomuns?</em></p>
 </div>
 </div>
 </div>
@@ -8295,7 +8295,7 @@ Pacientes com permanência menor que a média: 196
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.12-Gr%C3%A1fico-de-linhas">4.12 Gráfico de linhas<a class="anchor-link" href="#4.12-Gr%C3%A1fico-de-linhas">¶</a></h3><p><em>Como as internações variaram ao longo dos doze meses?</em></p>
+<h3 id="3.12-Gr%C3%A1fico-de-linhas">3.12 Gráfico de linhas<a class="anchor-link" href="#3.12-Gr%C3%A1fico-de-linhas">¶</a></h3><p><em>Como as internações variaram ao longo dos doze meses?</em></p>
 </div>
 </div>
 </div>
@@ -8338,7 +8338,7 @@ Mediana das doze contagens mensais: 24.0
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.13-Moda">4.13 Moda<a class="anchor-link" href="#4.13-Moda">¶</a></h3><p><em>Qual valor ocorre com mais frequência?</em></p>
+<h3 id="3.13-Moda">3.13 Moda<a class="anchor-link" href="#3.13-Moda">¶</a></h3><p><em>Qual valor ocorre com mais frequência?</em></p>
 </div>
 </div>
 </div>
@@ -8381,7 +8381,7 @@ Pressão sistólica modal: [133] mmHg; mediana: 126.0 mmHg
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.14-Quantis:-quartis,-decis-e-percentis">4.14 Quantis: quartis, decis e percentis<a class="anchor-link" href="#4.14-Quantis:-quartis,-decis-e-percentis">¶</a></h3><p><em>Quais valores dividem as permanências em quartos e décimos?</em></p>
+<h3 id="3.14-Quantis:-quartis,-decis-e-percentis">3.14 Quantis: quartis, decis e percentis<a class="anchor-link" href="#3.14-Quantis:-quartis,-decis-e-percentis">¶</a></h3><p><em>Quais valores dividem as permanências em quartos e décimos?</em></p>
 </div>
 </div>
 </div>
@@ -8424,7 +8424,7 @@ Pressão sistólica modal: [133] mmHg; mediana: 126.0 mmHg
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.15-Boxplot-e-outliers">4.15 Boxplot e outliers<a class="anchor-link" href="#4.15-Boxplot-e-outliers">¶</a></h3><p><em>Quais permanências são outliers?</em></p>
+<h3 id="3.15-Boxplot-e-outliers">3.15 Boxplot e outliers<a class="anchor-link" href="#3.15-Boxplot-e-outliers">¶</a></h3><p><em>Quais permanências são outliers?</em></p>
 </div>
 </div>
 </div>
@@ -8475,7 +8475,7 @@ Permanências além da cerca superior: 23 ; além da cerca extrema: 8
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.21-Assimetria">4.21 Assimetria<a class="anchor-link" href="#4.21-Assimetria">¶</a></h3><p><em>A distribuição é simétrica?</em></p>
+<h3 id="3.21-Assimetria">3.21 Assimetria<a class="anchor-link" href="#3.21-Assimetria">¶</a></h3><p><em>A distribuição é simétrica?</em></p>
 </div>
 </div>
 </div>
@@ -8517,7 +8517,7 @@ Assimetria de sbp_mmhg: -0.06
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.22-Curtose">4.22 Curtose<a class="anchor-link" href="#4.22-Curtose">¶</a></h3><p><em>Quão pesadas são as caudas?</em></p>
+<h3 id="3.22-Curtose">3.22 Curtose<a class="anchor-link" href="#3.22-Curtose">¶</a></h3><p><em>Quão pesadas são as caudas?</em></p>
 </div>
 </div>
 </div>
@@ -8559,7 +8559,7 @@ Curtose em excesso de sbp_mmhg: -0.24
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.23-Tabela-1:-descrevendo-a-amostra">4.23 Tabela 1: descrevendo a amostra<a class="anchor-link" href="#4.23-Tabela-1:-descrevendo-a-amostra">¶</a></h3><p><em>Como a coorte inteira é descrita na primeira tabela do manuscrito?</em></p>
+<h3 id="3.23-Tabela-1:-descrevendo-a-amostra">3.23 Tabela 1: descrevendo a amostra<a class="anchor-link" href="#3.23-Tabela-1:-descrevendo-a-amostra">¶</a></h3><p><em>Como a coorte inteira é descrita na primeira tabela do manuscrito?</em></p>
 </div>
 </div>
 </div>
@@ -8628,7 +8628,7 @@ Gravidade (baixa, moderada, alta): contagens [97, 129, 74] ; porcentagens [32.3,
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-1.-Destino-de-alta">4.25 Exercício 1. Destino de alta<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-1.-Destino-de-alta">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-1.-Destino-de-alta">3.25 Exercício 1. Destino de alta<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-1.-Destino-de-alta">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8688,7 +8688,7 @@ porque mudariam com a ordem arbitrária das linhas.</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-2.-Atendimentos-no-pronto-socorro">4.25 Exercício 2. Atendimentos no pronto-socorro<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-2.-Atendimentos-no-pronto-socorro">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-2.-Atendimentos-no-pronto-socorro">3.25 Exercício 2. Atendimentos no pronto-socorro<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-2.-Atendimentos-no-pronto-socorro">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8714,7 +8714,7 @@ $(0\times12+1\times11+2\times8+3\times5+4\times3+6\times1)/40=60/40=1{,}5$ atend
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-3.-Tempos-porta-agulha">4.25 Exercício 3. Tempos porta-agulha<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-3.-Tempos-porta-agulha">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-3.-Tempos-porta-agulha">3.25 Exercício 3. Tempos porta-agulha<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-3.-Tempos-porta-agulha">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8795,7 +8795,7 @@ se os limites e a regra para as fronteiras forem declarados.</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-4.-Escolha-do-gr%C3%A1fico">4.25 Exercício 4. Escolha do gráfico<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-4.-Escolha-do-gr%C3%A1fico">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-4.-Escolha-do-gr%C3%A1fico">3.25 Exercício 4. Escolha do gráfico<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-4.-Escolha-do-gr%C3%A1fico">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8822,7 +8822,7 @@ gráfico de linhas com a mediana como referência.</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-5.-Cirurgias-canceladas">4.25 Exercício 5. Cirurgias canceladas<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-5.-Cirurgias-canceladas">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-5.-Cirurgias-canceladas">3.25 Exercício 5. Cirurgias canceladas<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-5.-Cirurgias-canceladas">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8850,7 +8850,7 @@ estabelece a melhor primeira ação.</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-6.-Quedas-mensais">4.25 Exercício 6. Quedas mensais<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-6.-Quedas-mensais">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-6.-Quedas-mensais">3.25 Exercício 6. Quedas mensais<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-6.-Quedas-mensais">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8875,7 +8875,7 @@ de sequência (run chart), com a mediana da série como linha de referência hor
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-7.-Pot%C3%A1ssio">4.25 Exercício 7. Potássio<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-7.-Pot%C3%A1ssio">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-7.-Pot%C3%A1ssio">3.25 Exercício 7. Potássio<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-7.-Pot%C3%A1ssio">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8903,7 +8903,7 @@ Registre o motivo e obtenha uma medida válida, em vez de substituí-lo pela mé
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-8.-Uma-rede-de-hospitais">4.25 Exercício 8. Uma rede de hospitais<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-8.-Uma-rede-de-hospitais">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-8.-Uma-rede-de-hospitais">3.25 Exercício 8. Uma rede de hospitais<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-8.-Uma-rede-de-hospitais">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8930,7 +8930,7 @@ leitos-dia sobre o total de altas.</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-9.-Taxa-de-ocupa%C3%A7%C3%A3o-e-leitos-dia-por-sa%C3%ADda">4.25 Exercício 9. Taxa de ocupação e leitos-dia por saída<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-9.-Taxa-de-ocupa%C3%A7%C3%A3o-e-leitos-dia-por-sa%C3%ADda">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-9.-Taxa-de-ocupa%C3%A7%C3%A3o-e-leitos-dia-por-sa%C3%ADda">3.25 Exercício 9. Taxa de ocupação e leitos-dia por saída<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-9.-Taxa-de-ocupa%C3%A7%C3%A3o-e-leitos-dia-por-sa%C3%ADda">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8960,7 +8960,7 @@ calculadas de forma válida; suas definições operacionais respondem a pergunta
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-10.-Quartis-e-cercas">4.25 Exercício 10. Quartis e cercas<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-10.-Quartis-e-cercas">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-10.-Quartis-e-cercas">3.25 Exercício 10. Quartis e cercas<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-10.-Quartis-e-cercas">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8988,7 +8988,7 @@ são os pacientes com quem o serviço mais precisa aprender.</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-11.-Uma-meta-como-percentil">4.25 Exercício 11. Uma meta como percentil<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-11.-Uma-meta-como-percentil">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-11.-Uma-meta-como-percentil">3.25 Exercício 11. Uma meta como percentil<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-11.-Uma-meta-como-percentil">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9016,7 +9016,7 @@ observações abaixo de um ponto de corte.</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-12.-Vari%C3%A2ncia-%C3%A0-m%C3%A3o">4.25 Exercício 12. Variância à mão<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-12.-Vari%C3%A2ncia-%C3%A0-m%C3%A3o">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-12.-Vari%C3%A2ncia-%C3%A0-m%C3%A3o">3.25 Exercício 12. Variância à mão<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-12.-Vari%C3%A2ncia-%C3%A0-m%C3%A3o">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9040,7 +9040,7 @@ $s^2=360/5=72$ mmHg$^2$ e $s=\sqrt{72}\approx8{,}49$ mmHg.</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-13.-Um-$%5Cpm$-amb%C3%ADguo">4.25 Exercício 13. Um $\pm$ ambíguo<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-13.-Um-$%5Cpm$-amb%C3%ADguo">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-13.-Um-$%5Cpm$-amb%C3%ADguo">3.25 Exercício 13. Um $\pm$ ambíguo<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-13.-Um-$%5Cpm$-amb%C3%ADguo">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9070,7 +9070,7 @@ variação entre os pacientes observados. Relatar um não substitui o outro.</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-14.-Precis%C3%A3o-relativa">4.25 Exercício 14. Precisão relativa<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-14.-Precis%C3%A3o-relativa">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-14.-Precis%C3%A3o-relativa">3.25 Exercício 14. Precisão relativa<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-14.-Precis%C3%A3o-relativa">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9096,7 +9096,7 @@ coeficiente muda com a unidade e não descreve nenhuma propriedade dos pacientes
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-15.-Assimetria-a-partir-de-resumos-hipot%C3%A9ticos">4.25 Exercício 15. Assimetria a partir de resumos hipotéticos<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-15.-Assimetria-a-partir-de-resumos-hipot%C3%A9ticos">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-15.-Assimetria-a-partir-de-resumos-hipot%C3%A9ticos">3.25 Exercício 15. Assimetria a partir de resumos hipotéticos<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-15.-Assimetria-a-partir-de-resumos-hipot%C3%A9ticos">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9121,7 +9121,7 @@ relevante para os leitos-dia. Sem os dados, os resumos apenas sugerem a forma.</
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-16.-Prote%C3%ADna-C-reativa">4.25 Exercício 16. Proteína C reativa<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-16.-Prote%C3%ADna-C-reativa">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-16.-Prote%C3%ADna-C-reativa">3.25 Exercício 16. Proteína C reativa<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-16.-Prote%C3%ADna-C-reativa">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9193,7 +9193,7 @@ Cerca superior: 268.875 mg/L; valores além dela: 20
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-17.-Tempos-de-espera-na-triagem">4.25 Exercício 17. Tempos de espera na triagem<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-17.-Tempos-de-espera-na-triagem">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-17.-Tempos-de-espera-na-triagem">3.25 Exercício 17. Tempos de espera na triagem<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-17.-Tempos-de-espera-na-triagem">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9221,7 +9221,7 @@ do que cerca de duas horas e meia.</p>
 <div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Tempos de espera do registro de triagem do Capítulo 3 (há uma cópia do arquivo em data/triage.csv), em minutos; atendimentos sem horário de atendimento ficam de fora</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Tempos de espera do registro de triagem do Capítulo 2 (há uma cópia do arquivo em data/triage.csv), em minutos; atendimentos sem horário de atendimento ficam de fora</span>
 <span class="n">log</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"data/triage.csv"</span><span class="p">,</span> <span class="n">parse_dates</span><span class="o">=</span><span class="p">[</span><span class="s2">"arrived_at"</span><span class="p">,</span> <span class="s2">"seen_at"</span><span class="p">])</span>
 <span class="n">wait</span> <span class="o">=</span> <span class="p">((</span><span class="n">log</span><span class="p">[</span><span class="s2">"seen_at"</span><span class="p">]</span> <span class="o">-</span> <span class="n">log</span><span class="p">[</span><span class="s2">"arrived_at"</span><span class="p">])</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">total_seconds</span><span class="p">()</span> <span class="o">/</span> <span class="mi">60</span><span class="p">)</span><span class="o">.</span><span class="n">dropna</span><span class="p">()</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Tempos de espera conhecidos:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">wait</span><span class="p">),</span> <span class="s2">"; média:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">wait</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"minutos; mediana:"</span><span class="p">,</span> <span class="n">wait</span><span class="o">.</span><span class="n">median</span><span class="p">(),</span> <span class="s2">"minutos"</span><span class="p">)</span>
@@ -9257,7 +9257,7 @@ Quartis: 36.0 e 95.0 ; cerca superior: 183.5 minutos; esperas além dela: 5 ; pe
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-18.-Corrigindo-uma-Tabela-1">4.25 Exercício 18. Corrigindo uma Tabela 1<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-18.-Corrigindo-uma-Tabela-1">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-18.-Corrigindo-uma-Tabela-1">3.25 Exercício 18. Corrigindo uma Tabela 1<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-18.-Corrigindo-uma-Tabela-1">¶</a></h3>
 </div>
 </div>
 </div>
@@ -9287,7 +9287,7 @@ métodos do estudo.</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="4.25-Exerc%C3%ADcio-19.-Acrescentando-a-enfermaria-%C3%A0-Tabela-1">4.25 Exercício 19. Acrescentando a enfermaria à Tabela 1<a class="anchor-link" href="#4.25-Exerc%C3%ADcio-19.-Acrescentando-a-enfermaria-%C3%A0-Tabela-1">¶</a></h3>
+<h3 id="3.25-Exerc%C3%ADcio-19.-Acrescentando-a-enfermaria-%C3%A0-Tabela-1">3.25 Exercício 19. Acrescentando a enfermaria à Tabela 1<a class="anchor-link" href="#3.25-Exerc%C3%ADcio-19.-Acrescentando-a-enfermaria-%C3%A0-Tabela-1">¶</a></h3>
 </div>
 </div>
 </div>
