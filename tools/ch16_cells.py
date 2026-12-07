@@ -63,7 +63,10 @@ print("Shifted population: t-test power", round(100 * t_shift / 4000, 1), "%; Ma
 
 C_CHECK = '''# 1. Skewness and the Shapiro-Wilk test for HbA1c at enrollment, events, and cost
 for name in ("hba1c_0", "events", "cost"):
-    print(name, ": skewness", round(stats.skew(df[name]), 2), "; Shapiro-Wilk p =", stats.shapiro(df[name]).pvalue)
+    w, p = stats.shapiro(df[name])
+    print(name, ": skewness", round(stats.skew(df[name]), 2), "; Shapiro-Wilk W =", round(w, 3), ", p =", p)
+w, p = stats.shapiro(np.log(df["cost"]))
+print("log of cost : Shapiro-Wilk W =", round(w, 3), ", p =", round(p, 2))
 
 # 2. The change in HbA1c in the education arm
 change = education["hba1c_6"] - education["hba1c_0"]
@@ -100,6 +103,10 @@ print("Decreases:", n_dec, "; increases:", n_inc, "; no change (dropped):", n_ze
 # 2. Sign test: binomial test of p = 1/2 among the non-zero changes
 result = stats.binomtest(n_dec, n_dec + n_inc, 0.5)
 print("Sign test: p =", result.pvalue, "; exact 95% CI for the share of decreases:", round(result.proportion_ci(method="exact").low, 2), "to", round(result.proportion_ci(method="exact").high, 2))
+
+# 3. Ties counted half and half (Dixon and Mood): the three unchanged pairs split between the signs
+for k in (47, 48):
+    print("Ties split,", k, "decreases of 60: p =", stats.binomtest(k, 60, 0.5).pvalue)
 '''
 
 C_MCNEMAR = '''# 1. Hypoglycemia before and after enrollment in the education arm
@@ -225,6 +232,12 @@ sp = stats.spearmanr(df["cost"], df["events"])
 kd = stats.kendalltau(df["cost"], df["events"])
 pe = stats.pearsonr(df["cost"], df["events"])
 print("Spearman:", round(sp.statistic, 3), "; p =", round(sp.pvalue, 4), "; Kendall:", round(kd.statistic, 3), "; p =", round(kd.pvalue, 4), "; Pearson:", round(pe.statistic, 3), "; p =", round(pe.pvalue, 4))
+
+# 1b. Kendall's tau without the correction for ties (tau-a): concordant minus discordant pairs over all pairs; scipy reports tau-b by default
+x = df["cost"].values
+y = df["events"].values
+signs = np.sign(x[:, None] - x[None, :]) * np.sign(y[:, None] - y[None, :])
+print("Kendall tau-b (scipy):", round(kd.statistic, 3), "; tau-a:", round(signs.sum() / (len(x) * (len(x) - 1)), 3))
 
 # 2. Approximate 95% interval for Spearman's rho (Fisher transformation with standard error sqrt(1.06 / (n - 3)))
 z_r = np.arctanh(sp.statistic)
@@ -437,7 +450,7 @@ def cells(lang):
     cell(LOAD)
     plan = [
      ("16.2", "What the assumptions do and how they fail", "O que os pressupostos fazem e como falham", C_ASSUME, "What do the assumptions of the t-test do, and how do they fail here?", "O que os pressupostos do teste t fazem, e como falham aqui?"),
-     ("16.3", "Checking assumptions without gatekeeping", "Verificar pressupostos sem porteiro", C_CHECK, "How should the committee look at the assumptions of the data it has?", "Como o comitê deve olhar os pressupostos dos dados que tem?"),
+     ("16.3", "Checking assumptions: describing, not deciding", "Verificar pressupostos: descrever, não decidir", C_CHECK, "How should the committee look at the assumptions of the data it has?", "Como o comitê deve olhar os pressupostos dos dados que tem?"),
      ("16.4", "Transforming the scale", "Transformar a escala", C_LOG, "Can the skewed cost be analyzed on a different scale?", "O custo assimétrico pode ser analisado em outra escala?"),
      ("16.5", "The binomial test and the sign test", "O teste binomial e o teste do sinal", C_SIGN, "Did HbA1c fall in the education arm?", "A HbA1c caiu no braço educação?"),
      ("16.6", "McNemar's test for paired proportions", "O teste de McNemar para proporções pareadas", C_MCNEMAR, "Did hypoglycemia fall in the education arm?", "A hipoglicemia caiu no braço educação?"),
