@@ -7803,7 +7803,7 @@ a.anchor-link {
 </style></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><div class="vol-bar"><a href="index.html"><b>Volume 1</b></a><span>Capítulo 8. Avaliação de testes diagnósticos e rastreamento</span><span class="grow"></span><a href="#Parte-A.-O-caso">Parte A. O caso</a><a href="#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios">Parte B. Soluções dos exercícios</a></div>
 <main>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f81a7868">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=66284040">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7813,13 +7813,13 @@ a.anchor-link {
 <blockquote>
 <p><strong>Este caderno acompanha o capítulo do livro; não o reproduz.</strong> Definições, deduções e explicações estão no livro. Aqui você executa os cálculos do caso e confere os números. Todos os dados são <strong>sintéticos</strong> e os valores têm apenas finalidade didática.</p>
 </blockquote>
-<p>A <strong>Parte A</strong> percorre o caso do capítulo, a avaliação de um teste rápido e de um biomarcador de ferida para infecção de sítio cirúrgico, pelas perguntas da diretoria de qualidade; aparecem só as seções com cálculo (8.3 a 8.7). O livro desenha as figuras; o caderno imprime os mesmos números. A <strong>Parte B</strong> traz a resolução escrita de todos os exercícios do capítulo (1 a 12; os enunciados estão no livro) e, nos exercícios cuja resolução precisa de cálculo (3, 4, 7, 8, 9, 11 e 12), o código e o resultado. O código é Python 3 com pandas, statsmodels, scikit-learn e scipy. Execute as células em ordem.</p>
+<p>A <strong>Parte A</strong> percorre o caso do capítulo, a avaliação de um teste rápido e de um biomarcador de ferida para infecção de sítio cirúrgico, pelas perguntas da diretoria de qualidade; aparecem só as seções com cálculo (8.3 a 8.13). O livro desenha as figuras; o caderno imprime os mesmos números. A <strong>Parte B</strong> traz a resolução escrita de todos os exercícios do capítulo (1 a 12; os enunciados estão no livro) e, nos exercícios cuja resolução precisa de cálculo (3, 4, 7, 8, 9, 11 e 12), o código e o resultado. O código é Python 3 com pandas, statsmodels, scikit-learn e scipy. Execute as células em ordem.</p>
 <h2 id="Parte-A.-O-caso">Parte A. O caso<a class="anchor-link" href="#Parte-A.-O-caso">¶</a></h2><p><strong>Dados.</strong> <code>data/accuracy_cohort.csv</code>: 1.200 visitas consecutivas de seguimento em 30 dias, com o biomarcador da ferida (<code>marker_ng_ml</code>), o teste rápido (<code>rapid_test</code>), a infecção verdadeira (<code>ssi</code>, o padrão de referência) e outros campos. <code>data/two_gate.csv</code>: 100 infecções profundas e 100 voluntários saudáveis. <code>data/screening_cohort.csv</code>: 10.000 mulheres acompanhadas por 20 anos, com os momentos do início pré-clínico, do diagnóstico clínico e da morte. Cada célula traz o número da seção do livro a que pertence.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fd214dab">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d46f36d5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7829,7 +7829,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d7aec21b">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4dc86b74">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7887,7 +7887,7 @@ Valor preditivo negativo: 0.971 (IC de 95% 0.959 a 0.98 )
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=43b934ef">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b767d4ca">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7897,7 +7897,7 @@ Valor preditivo negativo: 0.971 (IC de 95% 0.959 a 0.98 )
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=04fe4704">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f14aa30b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7933,7 +7933,7 @@ Prevalência 0.4 : valor preditivo positivo 0.731 ; valor preditivo negativo 0.8
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=49814c68">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c11675bc">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7943,7 +7943,7 @@ Prevalência 0.4 : valor preditivo positivo 0.731 ; valor preditivo negativo 0.8
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c302a309">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3136e75a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7988,7 +7988,7 @@ Faixa 80 a inf : infectados 20 ; não infectados 6 ; proporções 0.213 0.005 ; 
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=56345962">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e7e10b66">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7998,7 +7998,7 @@ Faixa 80 a inf : infectados 20 ; não infectados 6 ; proporções 0.213 0.005 ; 
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f6ea2b40">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cb0f2a1b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8043,7 +8043,7 @@ Pré-teste 30%, fita negativa: probabilidade pós-teste 0.13
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1953df55">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=51edd4e8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8090,7 +8090,7 @@ Leitos-dia de isolamento por mês - média: 506.6 ; máximo: 568 = 18.9 leitos e
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a22337ca">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c8df15d4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8100,7 +8100,7 @@ Leitos-dia de isolamento por mês - média: 506.6 ; máximo: 568 = 18.9 leitos e
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=76ab8739">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8a01deda">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8154,7 +8154,347 @@ Erro padrão da área: 0.0235 ; intervalo de 95%: 0.83 a 0.922
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6acbd462">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0c9b7261">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="8.8-O-%C3%ADndice-de-Youden-e-o-custo-dos-dois-erros">8.8 O índice de Youden e o custo dos dois erros<a class="anchor-link" href="#8.8-O-%C3%ADndice-de-Youden-e-o-custo-dos-dois-erros">¶</a></h3><p><em>Qual ponto de corte é o melhor, e isso depende do custo dos dois erros?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b646c10f">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. O índice de Youden em cada ponto de corte do biomarcador, e o ponto de corte que o maximiza</span>
+<span class="n">fpr</span><span class="p">,</span> <span class="n">tpr</span><span class="p">,</span> <span class="n">thr</span> <span class="o">=</span> <span class="n">roc_curve</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">x</span><span class="p">)</span>
+<span class="n">best</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">argmax</span><span class="p">(</span><span class="n">tpr</span> <span class="o">-</span> <span class="n">fpr</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Ponto de corte de Youden:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">thr</span><span class="p">[</span><span class="n">best</span><span class="p">],</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"ng/mL; sensibilidade:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">tpr</span><span class="p">[</span><span class="n">best</span><span class="p">],</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; especificidade:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">fpr</span><span class="p">[</span><span class="n">best</span><span class="p">],</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; J:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">tpr</span><span class="p">[</span><span class="n">best</span><span class="p">]</span> <span class="o">-</span> <span class="n">fpr</span><span class="p">[</span><span class="n">best</span><span class="p">],</span> <span class="mi">3</span><span class="p">))</span>
+
+<span class="c1"># 2. O ponto de corte que maximiza a sensibilidade menos w vezes (1 - especificidade), com w = (1 - prevalência) / (prevalência vezes a razão entre o custo de uma infecção perdida e o de um alarme falso)</span>
+<span class="n">prev</span> <span class="o">=</span> <span class="n">y</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">cost_ratio</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">10</span><span class="p">]:</span>
+    <span class="n">w</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">prev</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">prev</span> <span class="o">*</span> <span class="n">cost_ratio</span><span class="p">)</span>
+    <span class="n">k</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">argmax</span><span class="p">(</span><span class="n">tpr</span> <span class="o">-</span> <span class="n">w</span> <span class="o">*</span> <span class="n">fpr</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Uma infecção perdida custa"</span><span class="p">,</span> <span class="n">cost_ratio</span><span class="p">,</span> <span class="s2">"vezes um alarme falso: peso"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">w</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"; ponto de corte"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">thr</span><span class="p">[</span><span class="n">k</span><span class="p">],</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"ng/mL; sensibilidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">tpr</span><span class="p">[</span><span class="n">k</span><span class="p">],</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; especificidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">fpr</span><span class="p">[</span><span class="n">k</span><span class="p">],</span> <span class="mi">3</span><span class="p">))</span>
+
+<span class="c1"># 3. A razão de custos em que o ponto de corte de Youden é o certo: a chance contra a condição</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Razão de custos para a qual w = 1:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="mi">1</span> <span class="o">-</span> <span class="n">prev</span><span class="p">)</span> <span class="o">/</span> <span class="n">prev</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Ponto de corte de Youden: 32.3 ng/mL; sensibilidade: 0.713 ; especificidade: 0.855 ; J: 0.568
+Uma infecção perdida custa 1 vezes um alarme falso: peso 11.77 ; ponto de corte 62.7 ng/mL; sensibilidade 0.362 ; especificidade 0.987
+Uma infecção perdida custa 3 vezes um alarme falso: peso 3.92 ; ponto de corte 44.9 ng/mL; sensibilidade 0.574 ; especificidade 0.95
+Uma infecção perdida custa 10 vezes um alarme falso: peso 1.18 ; ponto de corte 32.3 ng/mL; sensibilidade 0.713 ; especificidade 0.855
+Razão de custos para a qual w = 1: 11.8
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=af9dac71">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="8.9-O-delineamento-de-um-estudo-de-acur%C3%A1cia-diagn%C3%B3stica">8.9 O delineamento de um estudo de acurácia diagnóstica<a class="anchor-link" href="#8.9-O-delineamento-de-um-estudo-de-acur%C3%A1cia-diagn%C3%B3stica">¶</a></h3><p><em>Como um estudo de acurácia diagnóstica deve ser delineado, e o que o distorce?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b96257d9">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [8]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. O estudo de dois portões: 100 pacientes com infecção profunda e 100 voluntários saudáveis, recrutados separadamente</span>
+<span class="n">tg</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"data/two_gate.csv"</span><span class="p">)</span>
+<span class="n">tg_inf</span> <span class="o">=</span> <span class="n">tg</span><span class="p">[</span><span class="s2">"ssi"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span>
+<span class="n">tg_pos</span> <span class="o">=</span> <span class="n">tg</span><span class="p">[</span><span class="s2">"rapid_test"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"positive"</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Sensibilidade de dois portões:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">tg_pos</span><span class="p">[</span><span class="n">tg_inf</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; especificidade:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="o">~</span><span class="n">tg_pos</span><span class="p">)[</span><span class="o">~</span><span class="n">tg_inf</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">3</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Pacientes consecutivos (Seção 8.3): sensibilidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">se</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; especificidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">sp</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+
+<span class="c1"># 2. Verificação parcial: o padrão de referência foi aplicado a todo paciente com teste positivo e a uma amostra dos de teste negativo</span>
+<span class="n">ver</span> <span class="o">=</span> <span class="n">d</span><span class="p">[</span><span class="s2">"verified"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span>
+<span class="n">se_naive</span> <span class="o">=</span> <span class="p">(</span><span class="n">pos</span> <span class="o">&amp;</span> <span class="n">inf</span> <span class="o">&amp;</span> <span class="n">ver</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="p">(</span><span class="n">inf</span> <span class="o">&amp;</span> <span class="n">ver</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="n">sp_naive</span> <span class="o">=</span> <span class="p">(</span><span class="o">~</span><span class="n">pos</span> <span class="o">&amp;</span> <span class="o">~</span><span class="n">inf</span> <span class="o">&amp;</span> <span class="n">ver</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="p">(</span><span class="o">~</span><span class="n">inf</span> <span class="o">&amp;</span> <span class="n">ver</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Pacientes verificados:"</span><span class="p">,</span> <span class="n">ver</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="s2">"; sensibilidade ingênua:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">se_naive</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; especificidade ingênua:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">sp_naive</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+
+<span class="c1"># 3. Ponderando cada negativo verificado pelo inverso da fração de negativos verificados (Begg e Greenes)</span>
+<span class="n">weight</span> <span class="o">=</span> <span class="p">(</span><span class="o">~</span><span class="n">pos</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="p">(</span><span class="o">~</span><span class="n">pos</span> <span class="o">&amp;</span> <span class="n">ver</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="n">tp_c</span> <span class="o">=</span> <span class="p">(</span><span class="n">pos</span> <span class="o">&amp;</span> <span class="n">inf</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="n">fp_c</span> <span class="o">=</span> <span class="p">(</span><span class="n">pos</span> <span class="o">&amp;</span> <span class="o">~</span><span class="n">inf</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="n">fn_c</span> <span class="o">=</span> <span class="p">(</span><span class="o">~</span><span class="n">pos</span> <span class="o">&amp;</span> <span class="n">inf</span> <span class="o">&amp;</span> <span class="n">ver</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">*</span> <span class="n">weight</span>
+<span class="n">tn_c</span> <span class="o">=</span> <span class="p">(</span><span class="o">~</span><span class="n">pos</span> <span class="o">&amp;</span> <span class="o">~</span><span class="n">inf</span> <span class="o">&amp;</span> <span class="n">ver</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">*</span> <span class="n">weight</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Peso:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">weight</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"; sensibilidade corrigida:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">tp_c</span> <span class="o">/</span> <span class="p">(</span><span class="n">tp_c</span> <span class="o">+</span> <span class="n">fn_c</span><span class="p">),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; especificidade corrigida:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">tn_c</span> <span class="o">/</span> <span class="p">(</span><span class="n">tn_c</span> <span class="o">+</span> <span class="n">fp_c</span><span class="p">),</span> <span class="mi">3</span><span class="p">))</span>
+
+<span class="c1"># 4. Um padrão de referência imperfeito: o avaliador de feridas A no lugar da infecção verificada</span>
+<span class="n">a</span> <span class="o">=</span> <span class="n">d</span><span class="p">[</span><span class="s2">"assessor_a"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Avaliador A contra a referência: sensibilidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">a</span> <span class="o">&amp;</span> <span class="n">inf</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="n">inf</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; especificidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="o">~</span><span class="n">a</span> <span class="o">&amp;</span> <span class="o">~</span><span class="n">inf</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="o">/</span> <span class="p">(</span><span class="o">~</span><span class="n">inf</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="mi">3</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"O teste contra o avaliador A: sensibilidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">pos</span><span class="p">[</span><span class="n">a</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; especificidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="o">~</span><span class="n">pos</span><span class="p">)[</span><span class="o">~</span><span class="n">a</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">3</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Sensibilidade de dois portões: 0.96 ; especificidade: 0.99
+Pacientes consecutivos (Seção 8.3): sensibilidade 0.713 ; especificidade 0.825
+Pacientes verificados: 517 ; sensibilidade ingênua: 0.931 ; especificidade ingênua: 0.566
+Peso: 3.66 ; sensibilidade corrigida: 0.786 ; especificidade corrigida: 0.827
+Avaliador A contra a referência: sensibilidade 0.872 ; especificidade 0.969
+O teste contra o avaliador A: sensibilidade 0.603 ; especificidade 0.825
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=76950dff">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="8.10-Tamanho-da-amostra-para-sensibilidade-e-especificidade">8.10 Tamanho da amostra para sensibilidade e especificidade<a class="anchor-link" href="#8.10-Tamanho-da-amostra-para-sensibilidade-e-especificidade">¶</a></h3><p><em>Quantos pacientes um estudo de sensibilidade e especificidade precisa?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c49faf18">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Pacientes com a condição necessários para uma semi-amplitude do intervalo de 95% da sensibilidade, e consultas a incluir com prevalência de 7,8%</span>
+<span class="n">z</span> <span class="o">=</span> <span class="mf">1.96</span>
+<span class="k">for</span> <span class="n">target</span><span class="p">,</span> <span class="n">half_width</span> <span class="ow">in</span> <span class="p">[(</span><span class="mf">0.80</span><span class="p">,</span> <span class="mf">0.07</span><span class="p">),</span> <span class="p">(</span><span class="mf">0.80</span><span class="p">,</span> <span class="mf">0.05</span><span class="p">),</span> <span class="p">(</span><span class="mf">0.90</span><span class="p">,</span> <span class="mf">0.05</span><span class="p">)]:</span>
+    <span class="n">n_need</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">ceil</span><span class="p">(</span><span class="n">z</span> <span class="o">**</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">target</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">target</span><span class="p">)</span> <span class="o">/</span> <span class="n">half_width</span> <span class="o">**</span> <span class="mi">2</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Sensibilidade próxima de"</span><span class="p">,</span> <span class="n">target</span><span class="p">,</span> <span class="s2">"com semi-amplitude de"</span><span class="p">,</span> <span class="n">half_width</span><span class="p">,</span> <span class="s2">": pacientes com a condição"</span><span class="p">,</span> <span class="n">n_need</span><span class="p">,</span> <span class="s2">"; consultas"</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">ceil</span><span class="p">(</span><span class="n">n_need</span> <span class="o">/</span> <span class="mf">0.078</span><span class="p">)))</span>
+
+<span class="c1"># 2. Pacientes sem a condição necessários para uma especificidade próxima de 0,83 com semi-amplitude de 0,03</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Especificidade próxima de 0,83 com semi-amplitude de 0,03: pacientes sem a condição"</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">ceil</span><span class="p">(</span><span class="n">z</span> <span class="o">**</span> <span class="mi">2</span> <span class="o">*</span> <span class="mf">0.83</span> <span class="o">*</span> <span class="mf">0.17</span> <span class="o">/</span> <span class="mf">0.03</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Sensibilidade próxima de 0.8 com semi-amplitude de 0.07 : pacientes com a condição 126 ; consultas 1616
+Sensibilidade próxima de 0.8 com semi-amplitude de 0.05 : pacientes com a condição 246 ; consultas 3154
+Sensibilidade próxima de 0.9 com semi-amplitude de 0.05 : pacientes com a condição 139 ; consultas 1783
+Especificidade próxima de 0,83 com semi-amplitude de 0,03: pacientes sem a condição 603
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=37c95079">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="8.11-Combinando-testes:-testes-em-s%C3%A9rie-e-em-paralelo">8.11 Combinando testes: testes em série e em paralelo<a class="anchor-link" href="#8.11-Combinando-testes:-testes-em-s%C3%A9rie-e-em-paralelo">¶</a></h3><p><em>O que a combinação de dois testes oferece?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e7f5c2e3">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. O sinal de secreção sozinho: sensibilidade e especificidade contra o padrão de referência</span>
+<span class="n">sign</span> <span class="o">=</span> <span class="n">d</span><span class="p">[</span><span class="s2">"discharge_sign"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span>
+<span class="n">se_s</span> <span class="o">=</span> <span class="n">sign</span><span class="p">[</span><span class="n">inf</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="n">sp_s</span> <span class="o">=</span> <span class="p">(</span><span class="o">~</span><span class="n">sign</span><span class="p">)[</span><span class="o">~</span><span class="n">inf</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Sinal de secreção: sensibilidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">se_s</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; especificidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">sp_s</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+
+<span class="c1"># 2. Testes em série (ambos positivos): a fórmula para testes independentes e os valores observados</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Série, testes independentes: sensibilidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">se</span> <span class="o">*</span> <span class="n">se_s</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; especificidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">sp</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">sp_s</span><span class="p">),</span> <span class="mi">3</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Série, observado: sensibilidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">pos</span> <span class="o">&amp;</span> <span class="n">sign</span><span class="p">)[</span><span class="n">inf</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; especificidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="o">~</span><span class="p">(</span><span class="n">pos</span> <span class="o">&amp;</span> <span class="n">sign</span><span class="p">))[</span><span class="o">~</span><span class="n">inf</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">3</span><span class="p">))</span>
+
+<span class="c1"># 3. Testes em paralelo (qualquer um positivo): a fórmula para testes independentes e os valores observados</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Paralelo, testes independentes: sensibilidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">se</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">se_s</span><span class="p">),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; especificidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">sp</span> <span class="o">*</span> <span class="n">sp_s</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Paralelo, observado: sensibilidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">pos</span> <span class="o">|</span> <span class="n">sign</span><span class="p">)[</span><span class="n">inf</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; especificidade"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="o">~</span><span class="p">(</span><span class="n">pos</span> <span class="o">|</span> <span class="n">sign</span><span class="p">))[</span><span class="o">~</span><span class="n">inf</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">3</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Sinal de secreção: sensibilidade 0.66 ; especificidade 0.988
+Série, testes independentes: sensibilidade 0.47 ; especificidade 0.998
+Série, observado: sensibilidade 0.532 ; especificidade 0.998
+Paralelo, testes independentes: sensibilidade 0.902 ; especificidade 0.816
+Paralelo, observado: sensibilidade 0.84 ; especificidade 0.816
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c61d2b2f">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="8.12-Rastreamento:-vi%C3%A9s-de-antecipa%C3%A7%C3%A3o,-vi%C3%A9s-de-dura%C3%A7%C3%A3o-e-sobrediagn%C3%B3stico">8.12 Rastreamento: viés de antecipação, viés de duração e sobrediagnóstico<a class="anchor-link" href="#8.12-Rastreamento:-vi%C3%A9s-de-antecipa%C3%A7%C3%A3o,-vi%C3%A9s-de-dura%C3%A7%C3%A3o-e-sobrediagn%C3%B3stico">¶</a></h3><p><em>Um aumento da sobrevida em cinco anos entre os casos detectados pelo rastreamento mostra que ele salva vidas?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cd9dff57">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [11]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. A coorte de rastreamento: 10.000 mulheres acompanhadas por 20 anos; ficam as que tiveram tumor, e as detectadas pelo rastreamento são marcadas</span>
+<span class="n">s</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"data/screening_cohort.csv"</span><span class="p">)</span>
+<span class="n">c</span> <span class="o">=</span> <span class="n">s</span><span class="p">[</span><span class="n">s</span><span class="p">[</span><span class="s2">"cancer"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"yes"</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="n">screened</span> <span class="o">=</span> <span class="n">c</span><span class="p">[</span><span class="s2">"t_screen_detected"</span><span class="p">]</span><span class="o">.</span><span class="n">notna</span><span class="p">()</span>
+<span class="n">lead</span> <span class="o">=</span> <span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="s2">"t_clinical"</span><span class="p">]</span> <span class="o">-</span> <span class="n">c</span><span class="p">[</span><span class="s2">"t_screen_detected"</span><span class="p">])[</span><span class="n">screened</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Tumores:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">c</span><span class="p">),</span> <span class="s2">"; detectados pelo rastreamento:"</span><span class="p">,</span> <span class="n">screened</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="s2">"; antecipação média:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">lead</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"anos"</span><span class="p">)</span>
+
+<span class="c1"># 2. Sobrevida em cinco anos desde o diagnóstico: sem o programa (diagnóstico na data clínica) e com ele (diagnóstico na data do rastreamento quando rastreado)</span>
+<span class="n">c</span><span class="p">[</span><span class="s2">"t_dx_program"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">screened</span><span class="p">,</span> <span class="n">c</span><span class="p">[</span><span class="s2">"t_screen_detected"</span><span class="p">],</span> <span class="n">c</span><span class="p">[</span><span class="s2">"t_clinical"</span><span class="p">])</span>
+<span class="n">alive5</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">t_dx</span><span class="p">:</span> <span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="s2">"t_death"</span><span class="p">]</span> <span class="o">-</span> <span class="n">t_dx</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">5</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Sobrevida sem o programa:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">alive5</span><span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="s2">"t_clinical"</span><span class="p">])</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%; com o programa:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">alive5</span><span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="s2">"t_dx_program"</span><span class="p">])</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Entre os detectados pelo rastreamento:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">alive5</span><span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="s2">"t_dx_program"</span><span class="p">])[</span><span class="n">screened</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%; entre os encontrados clinicamente:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">alive5</span><span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="s2">"t_dx_program"</span><span class="p">])[</span><span class="o">~</span><span class="n">screened</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
+
+<span class="c1"># 3. As datas de óbito não mudam; viés de duração: parcela detectada pelo rastreamento entre tumores lentos e rápidos</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Óbitos em 20 anos:"</span><span class="p">,</span> <span class="nb">int</span><span class="p">((</span><span class="n">c</span><span class="p">[</span><span class="s2">"t_death"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="mi">20</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Detectados pelo rastreamento entre os tumores lentos:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">screened</span><span class="p">[</span><span class="n">c</span><span class="p">[</span><span class="s2">"tumor_type"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"slow"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%; entre os tumores rápidos:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">screened</span><span class="p">[</span><span class="n">c</span><span class="p">[</span><span class="s2">"tumor_type"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"fast"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
+
+<span class="c1"># 4. O número de mulheres convidadas por óbito evitado, a partir de 43 óbitos evitados e 129 cânceres sobrediagnosticados por 10.000 mulheres convidadas (números da revisão independente do Reino Unido)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Mulheres convidadas por óbito evitado:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">10000</span> <span class="o">/</span> <span class="mi">43</span><span class="p">),</span> <span class="s2">"; cânceres sobrediagnosticados por óbito evitado:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">129</span> <span class="o">/</span> <span class="mi">43</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Tumores: 1188 ; detectados pelo rastreamento: 644 ; antecipação média: 3.1 anos
+Sobrevida sem o programa: 47.1 %; com o programa: 54.8 %
+Entre os detectados pelo rastreamento: 68.8 %; entre os encontrados clinicamente: 38.2 %
+Óbitos em 20 anos: 688
+Detectados pelo rastreamento entre os tumores lentos: 72.5 %; entre os tumores rápidos: 36.1 %
+Mulheres convidadas por óbito evitado: 233 ; cânceres sobrediagnosticados por óbito evitado: 3.0
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fd9317d3">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="8.13-Racioc%C3%ADnio-diagn%C3%B3stico-%C3%A0-beira-do-leito:-limiares-de-teste-e-de-tratamento">8.13 Raciocínio diagnóstico à beira do leito: limiares de teste e de tratamento<a class="anchor-link" href="#8.13-Racioc%C3%ADnio-diagn%C3%B3stico-%C3%A0-beira-do-leito:-limiares-de-teste-e-de-tratamento">¶</a></h3><p><em>Quando vale testar, e quando tratar?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a4a9e065">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. O limiar de tratamento: trata-se quando a probabilidade q satisfaz q * benefício &gt; (1 - q) * dano, isto é, q &gt; dano / (dano + benefício)</span>
+<span class="n">harm</span> <span class="o">=</span> <span class="mf">0.02</span>
+<span class="n">benefit</span> <span class="o">=</span> <span class="mf">0.15</span>
+<span class="n">treat_thr</span> <span class="o">=</span> <span class="n">harm</span> <span class="o">/</span> <span class="p">(</span><span class="n">harm</span> <span class="o">+</span> <span class="n">benefit</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Limiar de tratamento:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">treat_thr</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+
+<span class="c1"># 2. A probabilidade pós-teste de um paciente do seguimento (7,8%) após um teste positivo e após um negativo</span>
+<span class="n">odds</span> <span class="o">=</span> <span class="mf">0.078</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="mf">0.078</span><span class="p">)</span>
+<span class="n">post_pos</span> <span class="o">=</span> <span class="n">odds</span> <span class="o">*</span> <span class="n">lr_pos</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="n">odds</span> <span class="o">*</span> <span class="n">lr_pos</span><span class="p">)</span>
+<span class="n">post_neg</span> <span class="o">=</span> <span class="n">odds</span> <span class="o">*</span> <span class="n">lr_neg</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="n">odds</span> <span class="o">*</span> <span class="n">lr_neg</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Probabilidade pós-teste após um teste positivo:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">post_pos</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; após um teste negativo:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">post_neg</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+
+<span class="c1"># 3. O limiar de teste (a chance vezes a razão de verossimilhança positiva alcança o limiar de tratamento) e o limiar de teste-tratamento (a chance vezes a negativa ainda o supera)</span>
+<span class="n">test_thr</span> <span class="o">=</span> <span class="n">treat_thr</span> <span class="o">/</span> <span class="p">(</span><span class="n">treat_thr</span> <span class="o">+</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">treat_thr</span><span class="p">)</span> <span class="o">*</span> <span class="n">lr_pos</span><span class="p">)</span>
+<span class="n">notest_thr</span> <span class="o">=</span> <span class="n">treat_thr</span> <span class="o">/</span> <span class="p">(</span><span class="n">treat_thr</span> <span class="o">+</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">treat_thr</span><span class="p">)</span> <span class="o">*</span> <span class="n">lr_neg</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Limiar de teste:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">test_thr</span><span class="p">,</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; limiar de teste-tratamento:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">notest_thr</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Limiar de tratamento: 0.118
+Probabilidade pós-teste após um teste positivo: 0.257 ; após um teste negativo: 0.029
+Limiar de teste: 0.032 ; limiar de teste-tratamento: 0.277
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=312ed152">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8165,7 +8505,7 @@ Erro padrão da área: 0.0235 ; intervalo de 95%: 0.83 a 0.922
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f8b9919d">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6efeb77d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8176,7 +8516,7 @@ Erro padrão da área: 0.0235 ; intervalo de 95%: 0.83 a 0.922
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d13cf6be">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=68a0de85">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8206,7 +8546,7 @@ pacientes com alta seriam deixados passar.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4a1bc147">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1a829c50">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8217,7 +8557,7 @@ pacientes com alta seriam deixados passar.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d7664f3d">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=02104647">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8237,7 +8577,7 @@ mulheres com fita negativa.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=86877cc1">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=09a963fe">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8248,7 +8588,7 @@ mulheres com fita negativa.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=86e4f6be">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8d81e722">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8264,12 +8604,12 @@ total não é o número relevante.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6f76c94a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=dfb5dd7e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Intervalos de Wilson de 95% para a fita: 204 de 240 e 312 de 400</span>
@@ -8296,7 +8636,7 @@ total não é o número relevante.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c0bbc991">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cae40c05">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8307,7 +8647,7 @@ total não é o número relevante.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e83eb4eb">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b6541ec1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8329,12 +8669,12 @@ a sensibilidade e a especificidade sejam transportáveis para as duas populaçõ
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=579c35c6">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1bbbe7d9">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [8]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. A fita (sensibilidade 0,85, especificidade 0,78) em dois cenários com prevalência diferente</span>
@@ -8362,7 +8702,7 @@ Prevalência 0.1 : valor preditivo positivo 0.3 ; valor preditivo negativo 0.979
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fbef7f21">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=06f66818">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8373,7 +8713,7 @@ Prevalência 0.1 : valor preditivo positivo 0.3 ; valor preditivo negativo 0.979
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c76138b7">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f1b66773">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8392,7 +8732,7 @@ fortemente positiva (7,0) em uma única razão positiva fraca de 2,4.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a908321c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8e6b3e74">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8403,7 +8743,7 @@ fortemente positiva (7,0) em uma única razão positiva fraca de 2,4.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e03b02c2">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4c695f68">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8417,12 +8757,12 @@ obtida por $150\times0{,}040=6$ com embolia e $850\times0{,}600=510$
 sem: $6/516=0{,}0116$. Pelas chances: chance pré-teste $0{,}15/0{,}85=0{,}176$;
 multiplicada por 7,0 resulta em 1,235, probabilidade $1{,}235/2{,}235=0{,}553$; multiplicada por 0,067
 resulta em 0,0118, probabilidade 0,0116. Os dois caminhos concordam, como
-a Proposição 8.2 exige.</p>
+a Proposição 9.2 exige.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4df8a6de">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2e7f0713">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8433,7 +8773,7 @@ a Proposição 8.2 exige.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a9efb67b">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=37566e1d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8450,12 +8790,12 @@ de portadores.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=713abe47">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6befb29a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Rastrear 1.500 internações por mês para um organismo resistente (semente 8): portadores, verdadeiros positivos, falsos positivos</span>
@@ -8492,7 +8832,7 @@ Parte dos leitos-dia gerada por falsos positivos: 0.522
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c952f658">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=40372fca">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8503,7 +8843,7 @@ Parte dos leitos-dia gerada por falsos positivos: 0.522
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=437762bd">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=24c8fd77">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8523,12 +8863,12 @@ salva as duas curvas dos subgrupos em <code>figures/exercise08_roc.pdf</code>.</
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f8f34f89">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=430e8aa0">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Sensibilidade e especificidade do biomarcador em pontos de corte de 25 e 40 ng/mL (contagens e proporções)</span>
@@ -8570,7 +8910,7 @@ Diabetes no: infectados 51 ; não infectados 839 ; área 0.882 ; Mann-Whitney 0.
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=20c8e3a7">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4af36efa">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8581,7 +8921,7 @@ Diabetes no: infectados 51 ; não infectados 839 ; área 0.882 ; Mann-Whitney 0.
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=66b70937">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c983b54d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8599,12 +8939,12 @@ pouco a uma política de revisar todas.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=0b47b925">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3da93b63">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [11]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. O ponto de corte que maximiza a sensibilidade ponderada quando um falso positivo custa um quinto de um caso perdido</span>
@@ -8643,7 +8983,7 @@ Peso: 0.467 ; ponto de corte: 15.4 ; sensitivity: 1.0 ; especificidade: 0.432
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=bba022f5">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9bd9e4aa">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8654,7 +8994,7 @@ Peso: 0.467 ; ponto de corte: 15.4 ; sensitivity: 1.0 ; especificidade: 0.432
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7cb3f676">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9c4c6445">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8684,7 +9024,7 @@ do teste índice?”).</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=af2c07a5">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4698a221">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8695,7 +9035,7 @@ do teste índice?”).</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=564d5140">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b43a3c54">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8712,12 +9052,12 @@ certeza; o recrutamento efetivo dos dois grupos deve ser monitorado.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=be56a2aa">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4f8169f4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Tamanho da amostra para um teste rápido de influenza: pacientes com influenza para a sensibilidade e o recrutamento com prevalência de 12%</span>
@@ -8752,7 +9092,7 @@ Pacientes febris a recrutar com prevalência de 6%: 2284
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=beb35bd0">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=03caa633">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8763,7 +9103,7 @@ Pacientes febris a recrutar com prevalência de 6%: 2284
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a22a74cb">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=59f86087">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8803,12 +9143,12 @@ tratamento, e acima de 71%, mesmo um resultado negativo a deixa acima.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=93060a03">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=80afde3e">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Rastreamento anual na coorte sintética de 10.000 mulheres acompanhadas por 20 anos (semente 8): a cada ano, 85% dos tumores em sua fase detectável são encontrados</span>
@@ -8829,7 +9169,7 @@ tratamento, e acima de 71%, mesmo um resultado negativo a deixa acima.</p>
 <span class="c1"># 2. Tumores detectados, sua parte e o tempo de antecipação médio (anos)</span>
 <span class="n">det</span> <span class="o">=</span> <span class="o">~</span><span class="n">np</span><span class="o">.</span><span class="n">isnan</span><span class="p">(</span><span class="n">t_screen</span><span class="p">)</span>
 <span class="n">t_dx</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">det</span><span class="p">,</span> <span class="n">t_screen</span><span class="p">,</span> <span class="n">t_clin</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Tumores detectados no rastreamento:"</span><span class="p">,</span> <span class="n">det</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="s2">"; parte:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">det</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; tempo de antecipação médio:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">t_clin</span> <span class="o">-</span> <span class="n">t_screen</span><span class="p">)[</span><span class="n">det</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"anos"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Tumores detectados no rastreamento:"</span><span class="p">,</span> <span class="n">det</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="s2">"; parte:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">det</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; antecipação média:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">t_clin</span> <span class="o">-</span> <span class="n">t_screen</span><span class="p">)[</span><span class="n">det</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"anos"</span><span class="p">)</span>
 
 <span class="c1"># 3. Sobrevida além de 5 anos do diagnóstico entre os detectados no rastreamento e os detectados clinicamente, e óbitos em 20 anos</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Sobrevida além de 5 anos - detectados no rastreamento:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(((</span><span class="n">t_death</span> <span class="o">-</span> <span class="n">t_dx</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">5</span><span class="p">)[</span><span class="n">det</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; detectados clinicamente:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(((</span><span class="n">t_death</span> <span class="o">-</span> <span class="n">t_dx</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">5</span><span class="p">)[</span><span class="o">~</span><span class="n">det</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">3</span><span class="p">),</span> <span class="s2">"; óbitos em 20 anos:"</span><span class="p">,</span> <span class="nb">int</span><span class="p">((</span><span class="n">t_death</span> <span class="o">&lt;=</span> <span class="mi">20</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()))</span>
@@ -8849,7 +9189,7 @@ tratamento, e acima de 71%, mesmo um resultado negativo a deixa acima.</p>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Tumores detectados no rastreamento: 820 ; parte: 0.69 ; tempo de antecipação médio: 2.96 anos
+<pre>Tumores detectados no rastreamento: 820 ; parte: 0.69 ; antecipação média: 2.96 anos
 Sobrevida além de 5 anos - detectados no rastreamento: 0.659 ; detectados clinicamente: 0.378 ; óbitos em 20 anos: 688
 Limiar de tratamento: 0.333 ; limiar de teste com razão de verossimilhança 6: 0.077 ; com 0,2: 0.714
 </pre>
@@ -8858,7 +9198,7 @@ Limiar de tratamento: 0.333 ; limiar de teste com razão de verossimilhança 6: 
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5298850a">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=14334b21">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>

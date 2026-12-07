@@ -7803,7 +7803,7 @@ a.anchor-link {
 </style></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light"><div class="vol-bar"><a href="index.html"><b>Volume 1</b></a><span>Capítulo 3. Descrevendo uma variável</span><span class="grow"></span><a href="#Parte-A.-O-caso">Parte A. O caso</a><a href="#Parte-B.-Solu%C3%A7%C3%B5es-dos-exerc%C3%ADcios">Parte B. Soluções dos exercícios</a></div>
 <main>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=64da297a">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e61a25be">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7813,13 +7813,13 @@ a.anchor-link {
 <blockquote>
 <p><strong>Este caderno acompanha o capítulo do livro; não o reproduz.</strong> Definições, deduções e explicações estão no livro. Aqui você executa os cálculos do caso e confere os números. Todos os dados são <strong>sintéticos</strong> e os valores têm apenas finalidade didática.</p>
 </blockquote>
-<p>A <strong>Parte A</strong> percorre o caso do capítulo, uma coorte de 300 adultos internados com pneumonia adquirida na comunidade, pelas perguntas do autor; aparecem só as seções com cálculo (3.2, 3.4 a 3.15, 3.21, 3.22 e 3.23). O livro desenha as figuras; o caderno imprime os mesmos números. A <strong>Parte B</strong> traz a resolução escrita de todos os exercícios do capítulo (1 a 19; os enunciados estão no livro) e, nos exercícios cuja resolução precisa de cálculo (16, 17 e 19), o código e o resultado. O código é Python 3 com pandas. Execute as células em ordem.</p>
+<p>A <strong>Parte A</strong> percorre o caso do capítulo, uma coorte de 300 adultos internados com pneumonia adquirida na comunidade, pelas perguntas do autor; aparecem só as seções com cálculo (3.2 e 3.4 a 3.23). O livro desenha as figuras; o caderno imprime os mesmos números. A <strong>Parte B</strong> traz a resolução escrita de todos os exercícios do capítulo (1 a 19; os enunciados estão no livro) e, nos exercícios cuja resolução precisa de cálculo (16, 17 e 19), o código e o resultado. O código é Python 3 com pandas. Execute as células em ordem.</p>
 <h2 id="Parte-A.-O-caso">Parte A. O caso<a class="anchor-link" href="#Parte-A.-O-caso">¶</a></h2><p><strong>Dados.</strong> <code>data/cohort.csv</code>: 300 linhas, uma por paciente internado em 2025, e 11 colunas: <code>patient_id</code>, <code>admitted_on</code>, <code>sex</code>, <code>age_years</code>, <code>ward</code> (medicine, respiratory, geriatrics, intensive care), <code>severity</code> (low, moderate, high), <code>comorbidities</code>, <code>sbp_mmhg</code>, <code>spo2_pct</code>, <code>crp_mg_l</code> e <code>los_days</code> (permanência). <code>data/triage.csv</code> é uma cópia do registro de triagem do Capítulo 2, usada só pelo Exercício 17. Cada célula traz o número da seção do livro a que pertence.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b226467f">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6e0714b5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7829,7 +7829,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d57d24e4">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=71620ef6">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7872,7 +7872,7 @@ Enfermaria intensive care: 27 pacientes, permanência média 11.37 dias
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a31726f2">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=500da765">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7918,7 +7918,7 @@ Tipo de armazenamento de los_days: int64 ; de severity: str
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a5494181">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fa8ebb37">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7928,7 +7928,7 @@ Tipo de armazenamento de los_days: int64 ; de severity: str
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a3f3e544">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=202b849c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7972,7 +7972,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d10be08f">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=af07d75d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7982,7 +7982,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=64737cf4">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1facb6e5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8012,7 +8012,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=121df423">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f3c12eba">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8022,7 +8022,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1f4690e8">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=70c7b294">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8052,7 +8052,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9fbf702d">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a9500797">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8062,7 +8062,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=81faec55">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2d49f71d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8095,7 +8095,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3fe3db96">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=949edfdc">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8105,7 +8105,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c0067966">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8d0c6003">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8137,7 +8137,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b84724e6">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7c4bcef1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8147,7 +8147,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e223e56e">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d6e5cff3">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8196,7 +8196,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4edef734">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9933c5b7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8206,7 +8206,7 @@ Pacientes em cada classe de idade: [8, 16, 53, 77, 79, 50, 17]
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ce80139f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=1f77d698">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8241,7 +8241,7 @@ Média simples das médias das enfermarias: 8.44 dias; média ponderada: 7.75 di
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=af07a7cc">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7554545f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8251,7 +8251,7 @@ Média simples das médias das enfermarias: 8.44 dias; média ponderada: 7.75 di
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f9641b32">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b319dbc8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8289,7 +8289,7 @@ Pacientes com permanência menor que a média: 196
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0e5d0ce0">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8994a34b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8299,7 +8299,7 @@ Pacientes com permanência menor que a média: 196
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=fdd597f7">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=de021016">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8332,7 +8332,7 @@ Mediana das doze contagens mensais: 24.0
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e2dac832">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ac700457">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8342,7 +8342,7 @@ Mediana das doze contagens mensais: 24.0
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=ab50aca6">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=824b2fcd">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8375,7 +8375,7 @@ Pressão sistólica modal: [133] mmHg; mediana: 126.0 mmHg
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=87091e91">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d14e6062">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8385,7 +8385,7 @@ Pressão sistólica modal: [133] mmHg; mediana: 126.0 mmHg
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=90f4968b">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=729f4f9c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8418,7 +8418,7 @@ Pressão sistólica modal: [133] mmHg; mediana: 126.0 mmHg
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=07924b93">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=bc126df5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8428,7 +8428,7 @@ Pressão sistólica modal: [133] mmHg; mediana: 126.0 mmHg
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=da2faf06">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6b581c17">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8443,7 +8443,7 @@ Pressão sistólica modal: [133] mmHg; mediana: 126.0 mmHg
 <span class="n">iqr</span> <span class="o">=</span> <span class="n">q3</span> <span class="o">-</span> <span class="n">q1</span>
 <span class="n">upper</span> <span class="o">=</span> <span class="n">q3</span> <span class="o">+</span> <span class="mf">1.5</span> <span class="o">*</span> <span class="n">iqr</span>
 <span class="n">extreme</span> <span class="o">=</span> <span class="n">q3</span> <span class="o">+</span> <span class="mi">3</span> <span class="o">*</span> <span class="n">iqr</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Intervalo interquartil:"</span><span class="p">,</span> <span class="n">iqr</span><span class="p">,</span> <span class="s2">"dias; cerca inferior:"</span><span class="p">,</span> <span class="n">q1</span> <span class="o">-</span> <span class="mf">1.5</span> <span class="o">*</span> <span class="n">iqr</span><span class="p">,</span> <span class="s2">"dias; cerca superior:"</span><span class="p">,</span> <span class="n">upper</span><span class="p">,</span> <span class="s2">"dias; cerca extrema:"</span><span class="p">,</span> <span class="n">extreme</span><span class="p">,</span> <span class="s2">"dias"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Amplitude interquartil:"</span><span class="p">,</span> <span class="n">iqr</span><span class="p">,</span> <span class="s2">"dias; cerca inferior:"</span><span class="p">,</span> <span class="n">q1</span> <span class="o">-</span> <span class="mf">1.5</span> <span class="o">*</span> <span class="n">iqr</span><span class="p">,</span> <span class="s2">"dias; cerca superior:"</span><span class="p">,</span> <span class="n">upper</span><span class="p">,</span> <span class="s2">"dias; cerca extrema:"</span><span class="p">,</span> <span class="n">extreme</span><span class="p">,</span> <span class="s2">"dias"</span><span class="p">)</span>
 
 <span class="c1"># 2. O bigode superior e as permanências sinalizadas</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Maior permanência dentro da cerca:"</span><span class="p">,</span> <span class="n">los</span><span class="p">[</span><span class="n">los</span> <span class="o">&lt;=</span> <span class="n">upper</span><span class="p">]</span><span class="o">.</span><span class="n">max</span><span class="p">(),</span> <span class="s2">"dias"</span><span class="p">)</span>
@@ -8460,7 +8460,7 @@ Pressão sistólica modal: [133] mmHg; mediana: 126.0 mmHg
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Intervalo interquartil: 6.25 dias; cerca inferior: -6.375 dias; cerca superior: 18.625 dias; cerca extrema: 28.0 dias
+<pre>Amplitude interquartil: 6.25 dias; cerca inferior: -6.375 dias; cerca superior: 18.625 dias; cerca extrema: 28.0 dias
 Maior permanência dentro da cerca: 18 dias
 Permanências além da cerca superior: 23 ; além da cerca extrema: 8
 </pre>
@@ -8469,7 +8469,249 @@ Permanências além da cerca superior: 23 ; além da cerca extrema: 8
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4ce0630c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b89e1a04">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.16-Amplitude-e-desvio-m%C3%A9dio-absoluto">3.16 Amplitude e desvio médio absoluto<a class="anchor-link" href="#3.16-Amplitude-e-desvio-m%C3%A9dio-absoluto">¶</a></h3><p><em>Quão distantes estão as permanências?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=925565a9">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Amplitude das 300 permanências, e sem a permanência mais longa (62 dias)</span>
+<span class="n">stays</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Menor:"</span><span class="p">,</span> <span class="n">stays</span><span class="o">.</span><span class="n">min</span><span class="p">(),</span> <span class="s2">"dias; maior:"</span><span class="p">,</span> <span class="n">stays</span><span class="o">.</span><span class="n">max</span><span class="p">(),</span> <span class="s2">"dias; amplitude:"</span><span class="p">,</span> <span class="n">stays</span><span class="o">.</span><span class="n">max</span><span class="p">()</span> <span class="o">-</span> <span class="n">stays</span><span class="o">.</span><span class="n">min</span><span class="p">(),</span> <span class="s2">"dias"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Amplitude sem a permanência de 62 dias:"</span><span class="p">,</span> <span class="n">stays</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">stays</span><span class="o">.</span><span class="n">idxmax</span><span class="p">())</span><span class="o">.</span><span class="n">max</span><span class="p">()</span> <span class="o">-</span> <span class="n">stays</span><span class="o">.</span><span class="n">min</span><span class="p">(),</span> <span class="s2">"dias"</span><span class="p">)</span>
+
+<span class="c1"># 2. Amplitude interquartil com e sem essa permanência</span>
+<span class="n">q</span> <span class="o">=</span> <span class="n">stays</span><span class="o">.</span><span class="n">quantile</span><span class="p">([</span><span class="mf">0.25</span><span class="p">,</span> <span class="mf">0.75</span><span class="p">])</span>
+<span class="n">q_less</span> <span class="o">=</span> <span class="n">stays</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">stays</span><span class="o">.</span><span class="n">idxmax</span><span class="p">())</span><span class="o">.</span><span class="n">quantile</span><span class="p">([</span><span class="mf">0.25</span><span class="p">,</span> <span class="mf">0.75</span><span class="p">])</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Amplitude interquartil:"</span><span class="p">,</span> <span class="n">q</span><span class="p">[</span><span class="mf">0.75</span><span class="p">]</span> <span class="o">-</span> <span class="n">q</span><span class="p">[</span><span class="mf">0.25</span><span class="p">],</span> <span class="s2">"dias; sem a permanência de 62 dias:"</span><span class="p">,</span> <span class="n">q_less</span><span class="p">[</span><span class="mf">0.75</span><span class="p">]</span> <span class="o">-</span> <span class="n">q_less</span><span class="p">[</span><span class="mf">0.25</span><span class="p">],</span> <span class="s2">"dias"</span><span class="p">)</span>
+
+<span class="c1"># 3. Desvio médio absoluto das dez primeiras permanências (cálculo à mão) e das 300 permanências</span>
+<span class="n">ten</span> <span class="o">=</span> <span class="n">stays</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Desvios absolutos das dez permanências:"</span><span class="p">,</span> <span class="p">(</span><span class="n">ten</span> <span class="o">-</span> <span class="n">ten</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span><span class="o">.</span><span class="n">abs</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Desvio médio absoluto das dez permanências:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">ten</span> <span class="o">-</span> <span class="n">ten</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span><span class="o">.</span><span class="n">abs</span><span class="p">()</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"dias; das 300 permanências:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">((</span><span class="n">stays</span> <span class="o">-</span> <span class="n">stays</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span><span class="o">.</span><span class="n">abs</span><span class="p">()</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"dias"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Menor: 1 dias; maior: 62 dias; amplitude: 61 dias
+Amplitude sem a permanência de 62 dias: 46 dias
+Amplitude interquartil: 6.25 dias; sem a permanência de 62 dias: 6.0 dias
+Desvios absolutos das dez permanências: [4.8, 2.2, 1.8, 1.8, 5.2, 1.8, 4.8, 1.2, 5.2, 1.2]
+Desvio médio absoluto das dez permanências: 3.0 dias; das 300 permanências: 4.72 dias
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=24c6ec11">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.17-Vari%C3%A2ncia-e-desvio-padr%C3%A3o">3.17 Variância e desvio padrão<a class="anchor-link" href="#3.17-Vari%C3%A2ncia-e-desvio-padr%C3%A3o">¶</a></h3><p><em>Como os desvios em relação à média são resumidos em um número?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=577ff831">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Variância e desvio padrão das dez permanências: soma dos desvios ao quadrado dividida por n - 1 (o pandas divide por n - 1 por padrão)</span>
+<span class="n">ten</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Soma dos desvios ao quadrado:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(((</span><span class="n">ten</span> <span class="o">-</span> <span class="n">ten</span><span class="o">.</span><span class="n">mean</span><span class="p">())</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="mi">1</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Variância:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">ten</span><span class="o">.</span><span class="n">var</span><span class="p">(),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"dias ao quadrado; desvio padrão:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">ten</span><span class="o">.</span><span class="n">std</span><span class="p">(),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"dias"</span><span class="p">)</span>
+
+<span class="c1"># 2. O mesmo para as 300 permanências, e o efeito de dividir por n em vez de n - 1</span>
+<span class="n">stays</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Variância das 300 permanências:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">stays</span><span class="o">.</span><span class="n">var</span><span class="p">(),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"; desvio padrão:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">stays</span><span class="o">.</span><span class="n">std</span><span class="p">(),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"dias"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Variância das dez permanências dividindo por n:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">ten</span><span class="o">.</span><span class="n">var</span><span class="p">(</span><span class="n">ddof</span><span class="o">=</span><span class="mi">0</span><span class="p">),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"; das 300 permanências:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">stays</span><span class="o">.</span><span class="n">var</span><span class="p">(</span><span class="n">ddof</span><span class="o">=</span><span class="mi">0</span><span class="p">),</span> <span class="mi">2</span><span class="p">))</span>
+
+<span class="c1"># 3. Pressão sistólica: parcela de pacientes a um e a dois desvios padrão da média</span>
+<span class="n">sbp</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"sbp_mmhg"</span><span class="p">]</span>
+<span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">]:</span>
+    <span class="n">low</span> <span class="o">=</span> <span class="n">sbp</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">-</span> <span class="n">k</span> <span class="o">*</span> <span class="n">sbp</span><span class="o">.</span><span class="n">std</span><span class="p">()</span>
+    <span class="n">high</span> <span class="o">=</span> <span class="n">sbp</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">+</span> <span class="n">k</span> <span class="o">*</span> <span class="n">sbp</span><span class="o">.</span><span class="n">std</span><span class="p">()</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Dentro de"</span><span class="p">,</span> <span class="n">k</span><span class="p">,</span> <span class="s2">"DP:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">low</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"a"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">high</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"mmHg;"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="p">((</span><span class="n">sbp</span> <span class="o">&gt;=</span> <span class="n">low</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">sbp</span> <span class="o">&lt;=</span> <span class="n">high</span><span class="p">))</span><span class="o">.</span><span class="n">mean</span><span class="p">()),</span> <span class="s2">"</span><span class="si">% d</span><span class="s2">os pacientes"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Soma dos desvios ao quadrado: 117.6
+Variância: 13.07 dias ao quadrado; desvio padrão: 3.61 dias
+Variância das 300 permanências: 54.82 ; desvio padrão: 7.4 dias
+Variância das dez permanências dividindo por n: 11.76 ; das 300 permanências: 54.63
+Dentro de 1 DP: 107.2 a 144.9 mmHg; 67 % dos pacientes
+Dentro de 2 DP: 88.4 a 163.8 mmHg; 96 % dos pacientes
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7d2d245f">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.18-Erro-padr%C3%A3o-da-m%C3%A9dia">3.18 Erro padrão da média<a class="anchor-link" href="#3.18-Erro-padr%C3%A3o-da-m%C3%A9dia">¶</a></h3><p><em>Quanto a média mudaria em outra amostra do mesmo tamanho?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a883eeef">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Erro padrão da média das 300 permanências: desvio padrão dividido pela raiz quadrada de n</span>
+<span class="n">stays</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span>
+<span class="n">n</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">stays</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Desvio padrão:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">stays</span><span class="o">.</span><span class="n">std</span><span class="p">(),</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"dias; erro padrão:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">stays</span><span class="o">.</span><span class="n">std</span><span class="p">()</span> <span class="o">/</span> <span class="n">n</span> <span class="o">**</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"dias"</span><span class="p">)</span>
+
+<span class="c1"># 2. O mesmo desvio padrão com 1.200 pacientes: o erro padrão cai pela metade, o desvio padrão não</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Erro padrão com 1.200 pacientes da mesma dispersão:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">stays</span><span class="o">.</span><span class="n">std</span><span class="p">()</span> <span class="o">/</span> <span class="mi">1200</span> <span class="o">**</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"dias"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Desvio padrão: 7.4 dias; erro padrão: 0.43 dias
+Erro padrão com 1.200 pacientes da mesma dispersão: 0.21 dias
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9017842b">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.19-Um-intervalo-de-confian%C3%A7a-de-95%25-para-a-m%C3%A9dia">3.19 Um intervalo de confiança de 95% para a média<a class="anchor-link" href="#3.19-Um-intervalo-de-confian%C3%A7a-de-95%25-para-a-m%C3%A9dia">¶</a></h3><p><em>Como a incerteza da média é informada?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6ed51a71">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Intervalo de confiança de 95% aproximado para a permanência média: média mais ou menos 1,96 erro padrão</span>
+<span class="c1"># (1,96 é o valor que deixa 2,5% em cada cauda da distribuição normal; o Capítulo 12 mostra de onde ele vem)</span>
+<span class="n">stays</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"los_days"</span><span class="p">]</span>
+<span class="n">mean</span> <span class="o">=</span> <span class="n">stays</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="n">se</span> <span class="o">=</span> <span class="n">stays</span><span class="o">.</span><span class="n">std</span><span class="p">()</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">stays</span><span class="p">)</span> <span class="o">**</span> <span class="mf">0.5</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Permanência média:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">mean</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"dias (IC de 95%"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">mean</span> <span class="o">-</span> <span class="mf">1.96</span> <span class="o">*</span> <span class="n">se</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">"a"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">mean</span> <span class="o">+</span> <span class="mf">1.96</span> <span class="o">*</span> <span class="n">se</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="s2">")"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Permanência média: 7.75 dias (IC de 95% 6.92 a 8.59 )
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=97c8ad20">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="3.20-Coeficiente-de-varia%C3%A7%C3%A3o">3.20 Coeficiente de variação<a class="anchor-link" href="#3.20-Coeficiente-de-varia%C3%A7%C3%A3o">¶</a></h3><p><em>Como comparar a dispersão de variáveis em unidades diferentes?</em></p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=eb2c758d">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Coeficiente de variação: 100 vezes o desvio padrão dividido pela média</span>
+<span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"sbp_mmhg"</span><span class="p">,</span> <span class="s2">"los_days"</span><span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">name</span> <span class="o">+</span> <span class="s2">": média"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="n">name</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"; desvio padrão"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="n">name</span><span class="p">]</span><span class="o">.</span><span class="n">std</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"; CV"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">df</span><span class="p">[</span><span class="n">name</span><span class="p">]</span><span class="o">.</span><span class="n">std</span><span class="p">()</span> <span class="o">/</span> <span class="n">df</span><span class="p">[</span><span class="n">name</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"%"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>sbp_mmhg: média 126.1 ; desvio padrão 18.8 ; CV 14.9 %
+los_days: média 7.8 ; desvio padrão 7.4 ; CV 95.5 %
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3300fc37">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8479,12 +8721,12 @@ Permanências além da cerca superior: 23 ; além da cerca extrema: 8
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a0944f11">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=717ef0a2">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [15]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Assimetria (ajustada para amostras) de três variáveis: positiva para cauda direita mais longa, negativa para cauda esquerda mais longa</span>
@@ -8511,7 +8753,7 @@ Assimetria de sbp_mmhg: -0.06
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=45d1d105">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9594df4b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8521,12 +8763,12 @@ Assimetria de sbp_mmhg: -0.06
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=fb1061e2">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=babe54f0">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [21]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Curtose em excesso (ajustada para amostras) das mesmas três variáveis: zero para a distribuição normal</span>
@@ -8553,7 +8795,7 @@ Curtose em excesso de sbp_mmhg: -0.24
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=813e3d20">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c4396d87">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8563,12 +8805,12 @@ Curtose em excesso de sbp_mmhg: -0.24
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=90f38bda">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b87830b8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [17]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [22]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Valores não faltantes e resumo das colunas numéricas da Tabela 1</span>
@@ -8611,7 +8853,7 @@ Gravidade (baixa, moderada, alta): contagens [97, 129, 74] ; porcentagens [32.3,
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2c515e5b">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7e1ff3cb">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8622,7 +8864,7 @@ Gravidade (baixa, moderada, alta): contagens [97, 129, 74] ; porcentagens [32.3,
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1703195e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ab80700b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8633,7 +8875,7 @@ Gravidade (baixa, moderada, alta): contagens [97, 129, 74] ; porcentagens [32.3,
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=548faad8">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fe4f1965">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8682,7 +8924,7 @@ porque mudariam com a ordem arbitrária das linhas.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ab4da1e8">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=439e22f5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8693,7 +8935,7 @@ porque mudariam com a ordem arbitrária das linhas.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1fb22bb3">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=526ce835">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8708,7 +8950,7 @@ $(0\times12+1\times11+2\times8+3\times5+4\times3+6\times1)/40=60/40=1{,}5$ atend
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7f35d660">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=bcc239bc">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8719,7 +8961,7 @@ $(0\times12+1\times11+2\times8+3\times5+4\times3+6\times1)/40=60/40=1{,}5$ atend
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0138a21a">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c0212044">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8789,7 +9031,7 @@ se os limites e a regra para as fronteiras forem declarados.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=aee80c3f">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=198e5db0">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8800,7 +9042,7 @@ se os limites e a regra para as fronteiras forem declarados.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f87f34de">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=bfdf7a90">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8816,7 +9058,7 @@ gráfico de linhas com a mediana como referência.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8ded3eb6">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=97d7da6f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8827,7 +9069,7 @@ gráfico de linhas com a mediana como referência.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=daeba212">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c8754e70">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8844,7 +9086,7 @@ estabelece a melhor primeira ação.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=36f24d61">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=47ee4a90">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8855,7 +9097,7 @@ estabelece a melhor primeira ação.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=077b652b">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=05dc588a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8869,7 +9111,7 @@ de sequência (run chart), com a mediana da série como linha de referência hor
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4921dde3">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a0180780">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8880,7 +9122,7 @@ de sequência (run chart), com a mediana da série como linha de referência hor
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7c001b02">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=13342889">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8897,7 +9139,7 @@ Registre o motivo e obtenha uma medida válida, em vez de substituí-lo pela mé
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6be4dcbe">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=55e8ce91">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8908,7 +9150,7 @@ Registre o motivo e obtenha uma medida válida, em vez de substituí-lo pela mé
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=28966cb2">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d66b507c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8924,7 +9166,7 @@ leitos-dia sobre o total de altas.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8d50d662">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0ef4d997">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8935,7 +9177,7 @@ leitos-dia sobre o total de altas.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=59e0aad2">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=40fbfade">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8954,7 +9196,7 @@ calculadas de forma válida; suas definições operacionais respondem a pergunta
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=264a02f2">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=aa001ccb">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8965,7 +9207,7 @@ calculadas de forma válida; suas definições operacionais respondem a pergunta
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f3ba2207">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=79091581">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8982,7 +9224,7 @@ são os pacientes com quem o serviço mais precisa aprender.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=50a681d8">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=13f2e314">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8993,7 +9235,7 @@ são os pacientes com quem o serviço mais precisa aprender.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7c498099">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b1198180">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9010,7 +9252,7 @@ observações abaixo de um ponto de corte.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=222c43a6">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a1813dd7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9021,7 +9263,7 @@ observações abaixo de um ponto de corte.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=22216a0e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4e6f2b63">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9034,7 +9276,7 @@ $s^2=360/5=72$ mmHg$^2$ e $s=\sqrt{72}\approx8{,}49$ mmHg.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b1253d56">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=bfb1dc7a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9045,7 +9287,7 @@ $s^2=360/5=72$ mmHg$^2$ e $s=\sqrt{72}\approx8{,}49$ mmHg.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=68808059">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5c22f7d1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9064,7 +9306,7 @@ variação entre os pacientes observados. Relatar um não substitui o outro.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=5509ad51">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=049107ea">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9075,7 +9317,7 @@ variação entre os pacientes observados. Relatar um não substitui o outro.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2a320670">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=54afb7d1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9090,7 +9332,7 @@ coeficiente muda com a unidade e não descreve nenhuma propriedade dos pacientes
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=19a4aae5">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=567ba1dc">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9101,7 +9343,7 @@ coeficiente muda com a unidade e não descreve nenhuma propriedade dos pacientes
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=84ad6d2a">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d41a2489">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9115,7 +9357,7 @@ relevante para os leitos-dia. Sem os dados, os resumos apenas sugerem a forma.</
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c877e63b">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cd06bbba">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9126,7 +9368,7 @@ relevante para os leitos-dia. Sem os dados, os resumos apenas sugerem a forma.</
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=84230587">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=97aca5fc">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9142,12 +9384,12 @@ frase adequada: “A mediana da proteína C reativa na admissão foi de 73,5 mg/
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=6435675b">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8feca2bf">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [18]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [23]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Proteína C reativa: resumo, assimetria ajustada, cerca superior e valores além dela</span>
@@ -9187,7 +9429,7 @@ Cerca superior: 268.875 mg/L; valores além dela: 20
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=067d81be">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ab32f24d">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9198,7 +9440,7 @@ Cerca superior: 268.875 mg/L; valores além dela: 20
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e7b56b49">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=bf88d5c7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9213,12 +9455,12 @@ do que cerca de duas horas e meia.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a79d0a84">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b1ffe5d4">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [24]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Tempos de espera do registro de triagem do Capítulo 2 (há uma cópia do arquivo em data/triage.csv), em minutos; atendimentos sem horário de atendimento ficam de fora</span>
@@ -9251,7 +9493,7 @@ Quartis: 36.0 e 95.0 ; cerca superior: 183.5 minutos; esperas além dela: 5 ; pe
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0fffa718">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=996f41c8">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9262,7 +9504,7 @@ Quartis: 36.0 e 95.0 ; cerca superior: 183.5 minutos; esperas além dela: 5 ; pe
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d9cd265c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=628a68f2">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9281,7 +9523,7 @@ métodos do estudo.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=9b3e6f38">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d5904f99">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9292,7 +9534,7 @@ métodos do estudo.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d90aeb86">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=bc7802a7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9306,12 +9548,12 @@ outra variável foi calculada.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=44a99487">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b13272fb">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [20]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [25]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Contagens e porcentagens das enfermarias e o número de valores faltantes de enfermaria</span>
@@ -9340,7 +9582,7 @@ Valores faltantes de enfermaria: 0
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=510d9c5c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b1ca7556">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
