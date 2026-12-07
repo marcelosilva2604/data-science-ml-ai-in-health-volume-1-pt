@@ -8223,7 +8223,7 @@ Razão restrita: 0.66 ; IC de 95% 0.56 a 0.78
 <div class="jp-InputPrompt jp-InputArea-prompt">In [6]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Usar o intervalo da análise por intenção de tratar (seção 10.4.2)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. Usar o intervalo da análise por intenção de tratar (seção 9.4.2)</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Limite superior do intervalo de 95%:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">itt_upper</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"pontos percentuais"</span><span class="p">)</span>
 
 <span class="c1"># 2. Superioridade: o intervalo inteiro fica abaixo de zero</span>
@@ -8690,7 +8690,7 @@ efeito demonstrado de adesão completa.</p>
 <div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. The risks, the difference, and the ratio with their intervals (as in section 10.4.2)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. The risks, the difference, and the ratio with their intervals (as in section 9.4.2)</span>
 <span class="n">single</span> <span class="o">=</span> <span class="n">trial</span><span class="p">[</span><span class="n">trial</span><span class="p">[</span><span class="s2">"allocated"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"single pill"</span><span class="p">]</span>
 <span class="n">separate</span> <span class="o">=</span> <span class="n">trial</span><span class="p">[</span><span class="n">trial</span><span class="p">[</span><span class="s2">"allocated"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"separate tablets"</span><span class="p">]</span>
 <span class="n">a</span><span class="p">,</span> <span class="n">n</span> <span class="o">=</span> <span class="n">single</span><span class="p">[</span><span class="s2">"y"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">(),</span> <span class="nb">len</span><span class="p">(</span><span class="n">single</span><span class="p">)</span>
@@ -8904,7 +8904,7 @@ que o intervalo não se aplica a ela.</p>
 <span class="n">table</span><span class="p">[</span><span class="s2">"risk (%)"</span><span class="p">]</span> <span class="o">=</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">table</span><span class="p">[</span><span class="s2">"uncontrolled"</span><span class="p">]</span> <span class="o">/</span> <span class="n">table</span><span class="p">[</span><span class="s2">"patients"</span><span class="p">],</span> <span class="mi">1</span><span class="p">)</span>
 <span class="n">display</span><span class="p">(</span><span class="n">table</span><span class="p">)</span>
 
-<span class="c1"># 2. The Welch interval of the equal-clinic difference (as in section 10.6.1)</span>
+<span class="c1"># 2. The Welch interval of the equal-clinic difference (as in section 9.6.1)</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Diferença:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">d_clinic</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"; IC de 95%"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">d_clinic</span> <span class="o">-</span> <span class="n">cut</span> <span class="o">*</span> <span class="n">se_clinic</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"a"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">d_clinic</span> <span class="o">+</span> <span class="n">cut</span> <span class="o">*</span> <span class="n">se_clinic</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
 </pre></div>
 </div>
@@ -9124,7 +9124,7 @@ modo e de um possível atraso no efeito.</p>
 <div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. O contraste em degraus escalonados (seção 10.6.2) e a comparação por conglomerados dos meses 13-18 agrupada por paciente</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 1. O contraste em degraus escalonados (seção 9.6.2) e a comparação por conglomerados dos meses 13-18 agrupada por paciente</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Contraste em degraus escalonados:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="p">(</span><span class="n">change_late</span> <span class="o">-</span> <span class="n">change_early</span><span class="p">),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"pontos"</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Comparação por conglomerados (agrupada por paciente):"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="p">(</span><span class="n">early_first</span> <span class="o">-</span> <span class="n">late_first</span><span class="p">),</span> <span class="mi">1</span><span class="p">),</span> <span class="s2">"pontos"</span><span class="p">)</span>
 </pre></div>
